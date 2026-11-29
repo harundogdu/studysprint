@@ -2,6 +2,33 @@
   "version": 1,
   "announcements": [
     {
+      "id": "1_6_8_oneri",
+      "title": {
+        "tr": "Yeni güncelleme yolda 🦉",
+        "en": "A new update is on the way 🦉",
+        "de": "Ein neues Update ist unterwegs 🦉",
+        "es": "Llega una nueva actualización 🦉",
+        "fr": "Une nouvelle mise à jour arrive 🦉",
+        "ru": "Скоро новое обновление 🦉",
+        "pt": "Uma nova atualização está a caminho 🦉",
+        "id": "Pembaruan baru segera hadir 🦉"
+      },
+      "body": {
+        "tr": "Sprint için büyük bir güncelleme hazırlıyoruz. Görmek istediğin bir şey varsa Profil › Sıradaki ne olsun? bölümünden öner ya da support@studysprinttimer.com adresine yaz. Hepsini okuyoruz.",
+        "en": "We're working on a big update for Sprint. If there's something you'd like to see, suggest it in Profile › What's next? or write to support@studysprinttimer.com. We read every message.",
+        "de": "Wir arbeiten an einem großen Update für Sprint. Wenn du dir etwas wünschst, schlag es unter Profil › Was kommt als Nächstes? vor oder schreib an support@studysprinttimer.com. Wir lesen alles.",
+        "es": "Estamos preparando una gran actualización de Sprint. Si hay algo que te gustaría ver, propónlo en Perfil › ¿Qué viene después? o escribe a support@studysprinttimer.com. Leemos todos los mensajes.",
+        "fr": "On prépare une grosse mise à jour de Sprint. Si tu veux voir quelque chose, propose-le dans Profil › Et ensuite ? ou écris à support@studysprinttimer.com. On lit tous les messages.",
+        "ru": "Мы готовим большое обновление Sprint. Если хочешь что-то увидеть, предложи это в разделе Профиль › Что дальше? или напиши на support@studysprinttimer.com. Мы читаем все сообщения.",
+        "pt": "Estamos preparando uma grande atualização do Sprint. Se tem algo que você gostaria de ver, sugira em Perfil › O que vem depois? ou escreva para support@studysprinttimer.com. Lemos todas as mensagens.",
+        "id": "Kami sedang menyiapkan pembaruan besar untuk Sprint. Kalau ada yang ingin kamu lihat, usulkan di Profil › Apa selanjutnya? atau tulis ke support@studysprinttimer.com. Kami membaca semua pesan."
+      },
+      "action": "none",
+      "minVersion": "1.6.0",
+      "startsAt": "2026-11-29T00:00:00Z",
+      "endsAt": "2026-12-13T00:00:00Z"
+    },
+    {
       "id": "1_6_7_guncelle",
       "title": {
         "en": "New version: 1.6.7",
