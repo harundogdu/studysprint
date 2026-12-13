@@ -2,6 +2,34 @@
   "version": 1,
   "announcements": [
     {
+      "id": "1_6_8_guncelle_android",
+      "title": {
+        "en": "New version: 1.6.8",
+        "tr": "Yeni sürüm: 1.6.8",
+        "de": "Neue Version: 1.6.8",
+        "es": "Nueva versión: 1.6.8",
+        "fr": "Nouvelle version : 1.6.8",
+        "ru": "Новая версия: 1.6.8",
+        "pt": "Nova versão: 1.6.8",
+        "id": "Versi baru: 1.6.8"
+      },
+      "body": {
+        "en": "Build a shared square with your friends and start studying at the same time. Your owl has a home now, too. Tap to update.",
+        "tr": "Arkadaşlarınla ortak bir meydan kurun, aynı anda çalışmaya başlayın. Baykuşunun da artık bir evi var. Güncellemek için dokun.",
+        "de": "Baut mit Freunden einen gemeinsamen Platz und startet gleichzeitig. Deine Eule hat jetzt auch ein Zuhause. Tippe zum Aktualisieren.",
+        "es": "Construye una plaza compartida con tus amigos y empezad a estudiar a la vez. Tu búho ya tiene casa. Toca para actualizar.",
+        "fr": "Construis une place commune avec tes amis et commencez à réviser en même temps. Ton hibou a aussi une maison. Touche pour mettre à jour.",
+        "ru": "Постройте с друзьями общую площадь и начинайте заниматься одновременно. А у совы теперь есть дом. Нажми, чтобы обновить.",
+        "pt": "Monte uma praça compartilhada com seus amigos e comecem a estudar ao mesmo tempo. Sua coruja também ganhou uma casa. Toque para atualizar.",
+        "id": "Bangun alun-alun bersama teman-temanmu dan mulai belajar di waktu yang sama. Burung hantumu sekarang juga punya rumah. Ketuk untuk memperbarui."
+      },
+      "action": "update",
+      "platforms": [
+        "android"
+      ],
+      "maxVersion": "1.6.7"
+    },
+    {
       "id": "1_6_8_oneri",
       "title": {
         "tr": "Yeni güncelleme yolda 🦉",
@@ -51,7 +79,10 @@
         "id": "Timer tidak lagi macet di latar belakang, dan iPad serta tablet punya tata letak baru. Ketuk untuk memperbarui."
       },
       "action": "update",
-      "maxVersion": "1.6.6"
+      "maxVersion": "1.6.6",
+      "platforms": [
+        "ios"
+      ]
     },
     {
       "id": "1_6_5_degerlendirme",
