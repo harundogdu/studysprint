@@ -24,9 +24,7 @@
         "id": "Bangun alun-alun bersama teman-temanmu dan mulai belajar di waktu yang sama. Burung hantumu sekarang juga punya rumah. Ketuk untuk memperbarui."
       },
       "action": "update",
-      "platforms": [
-        "android"
-      ],
+      "platforms": ["android", "ios"],
       "maxVersion": "1.6.7"
     },
     {
