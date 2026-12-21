@@ -1,10 +1,18 @@
 {
-  "updatedAt": "2026-12-15T01:41:28Z",
-  "totalReviews": 47,
-  "appStoreReviews": 29,
+  "updatedAt": "2026-12-21T15:18:41Z",
+  "totalReviews": 49,
+  "appStoreReviews": 31,
   "playReviews": 18,
   "averageRating": 4.9,
   "reviews": [
+    {
+      "store": "appstore",
+      "body": "yeni güncellemeyle gelen kasaba fikrine bayıldım. çok güzel düşünülmüş ve kurgulanmış. arkadaşlarımla çalışmak beni her zaman daha çok motive etmiştir. kasaba da bunu çok keyifli getiriyor. tavsiye ederim :)",
+      "nickname": "Sunay Tazegül",
+      "territory": "TUR",
+      "rating": 5,
+      "date": "2026-12-16"
+    },
     {
       "store": "play",
       "body": "herkes odaktan bahsetmiş ama odaklanmadada yarasada daha birçok faydası var: iki gündür kullanmama rağmen ders çalışma hevesim geliyor ve seni kontrol eden bir şey olduğu için daha düzenli çalışıyorsun uzun…",
@@ -20,14 +28,6 @@
       "territory": "TUR",
       "rating": 5,
       "date": "2026-09-09"
-    },
-    {
-      "store": "appstore",
-      "body": "Uygulamayı kullanmaya başladıktan sonra günün nasıl geçtiğini değil günü nasıl değerlendirdiğimi düşünmeye başladım. Sprintleri tamamladıkça hem motivasyonum artıyor hem de “bugün zamanımı iyi kullandım”…",
-      "nickname": "Cekubalm",
-      "territory": "TUR",
-      "rating": 5,
-      "date": "2026-07-29"
     }
   ]
 }
