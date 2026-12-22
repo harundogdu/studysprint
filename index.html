@@ -2,1448 +2,339 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Study Sprint Timer: Focus, Pomodoro & Streaks</title>
-<meta name="description" content="Beat procrastination with focused study sprints. Set a timer, build daily streaks, track exam countdowns. Works offline, no account needed." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Study Sprint Timer: Study and Focus Timer for Students</title>
+<meta name="description" content="Pick a time, press start and study with your owl. Build a town with friends, count down to your exam and see every hour you put in. For iPhone, iPad, Apple Watch and Android." />
 <link rel="canonical" href="https://studysprinttimer.com/" />
-<meta name="theme-color" content="#0c0714" />
+<meta name="theme-color" content="#2b1873" />
 <meta name="apple-itunes-app" content="app-id=6788031531" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Study Sprint Timer" />
 <meta property="og:url" content="https://studysprinttimer.com/" />
-<meta property="og:title" content="Study Sprint Timer: Focus, Pomodoro & Streaks" />
-<meta property="og:description" content="Beat procrastination with focused study sprints. Set a timer, build daily streaks, track exam countdowns. Works offline, no account needed." />
+<meta property="og:title" content="Study Sprint Timer: study with your owl" />
+<meta property="og:description" content="A study timer for iPhone, iPad, Apple Watch and Android. Build a town with friends, count down to your exam and see every hour you put in." />
 <meta property="og:image" content="https://studysprinttimer.com/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Study Sprint Timer on an iPad and two phones, with the app's owl" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Study Sprint Timer: Focus, Pomodoro & Streaks" />
-<meta name="twitter:description" content="Beat procrastination with focused study sprints. Set a timer, build daily streaks, track exam countdowns. Works offline, no account needed." />
+<meta name="twitter:title" content="Study Sprint Timer: study with your owl" />
+<meta name="twitter:description" content="A study timer for iPhone, iPad, Apple Watch and Android. Build a town with friends, count down to your exam and see every hour you put in." />
 <meta name="twitter:image" content="https://studysprinttimer.com/og.png" />
 <link rel="icon" type="image/png" href="./favicon.png" />
 <link rel="apple-touch-icon" href="./icon.png" />
-<script>(function(){try{var t=localStorage.getItem('sst_theme');if(t!=='light'&&t!=='dark'){t='dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-<style>
-  :root {
-    --ease: cubic-bezier(.22,.61,.36,1);
-    /* Palet uygulamanın varsayılan Lavanta temasından geliyor (ThemeProvider):
-       açık mod = .lavenderPurple, koyu mod = .purpleDark. Dolgu rengi (--accent) iki
-       modda da app'in primary'si #b380ff; açık moddaki metin rengi (--accent-ink) #7429cc
-       mağaza görsellerinin mor yazısı, zeminde 6.7:1. Koyu modun zemin/yüzey tonları
-       app'inkinden bir tık açık: siyaha yakın #0a050f'te kartlar seçilmiyordu. */
-    --accent:#b380ff; --accent2:#cc99ff; --gold:#d9a53f;
-  }
-  :root[data-theme="dark"] {
-    --accent-ink:#c49cff; --accent2-ink:#cc99ff;
-    --accent-rgb:179,128,255; --accent2-rgb:204,153,255;
-    --bg:#0c0714; --soft:#140d1e; --surface:#1b1328; --line:rgba(255,255,255,0.08);
-    --ink:#f8f4ff; --muted:#b4a9c6; --dim:#827895;
-    --nav-bg:rgba(12,7,20,0.80);
-    --on-accent:#1d0b38;
-    --chip1-bg:rgba(var(--accent-rgb),0.13); --chip2-bg:rgba(var(--accent2-rgb),0.13);
-    --frame:#2c2140;
-    --glow:rgba(var(--accent-rgb),0.22);
-  }
-  :root[data-theme="light"] {
-    --accent-ink:#7429cc; --accent2-ink:#6a2bb8;
-    --accent-rgb:116,41,204; --accent2-rgb:106,43,184;
-    --bg:#f8f4ff; --soft:#f1e8fc; --surface:#ffffff; --line:rgba(34,25,51,0.10);
-    --ink:#1d1528; --muted:#5e556d; --dim:#8c84a0;
-    --nav-bg:rgba(250,245,255,0.84);
-    --on-accent:#1d0b38;
-    --chip1-bg:rgba(var(--accent-rgb),0.10); --chip2-bg:rgba(var(--accent2-rgb),0.10);
-    --frame:#e2d5f3;
-    --glow:rgba(var(--accent-rgb),0.14);
-  }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; overflow-x:hidden; }
-  body { font-family:'Manrope',-apple-system,sans-serif; color:var(--ink); background:var(--bg); -webkit-font-smoothing:antialiased; line-height:1.62; transition:background .3s, color .3s; overflow-x:hidden; }
-  h1,h2,h3,h4,.brand { font-family:'Space Grotesk','Manrope',sans-serif; letter-spacing:-0.028em; }
-  a { color:inherit; text-decoration:none; }
-  .wrap { max-width:1200px; margin:0 auto; padding:0 32px; }
-  .muted { color:var(--muted); }
-  @media (max-width:700px){ .wrap{ padding:0 20px; } }
-
-  /* Nav */
-  header.nav { position:sticky; top:0; z-index:60; background:var(--nav-bg); backdrop-filter:saturate(160%) blur(14px); border-bottom:1px solid var(--line); }
-  .nav-in { display:flex; align-items:center; justify-content:space-between; height:76px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:600; font-size:1.06rem; }
-  .brand img { width:30px; height:30px; border-radius:8px; }
-  nav.links { display:flex; gap:30px; }
-  nav.links a { color:var(--muted); font-weight:600; font-size:0.87rem; transition:color .22s var(--ease); }
-  nav.links a:hover, nav.links a.active { color:var(--ink); }
-  .nav-right { display:flex; align-items:center; gap:11px; }
-  .btn { display:inline-flex; align-items:center; gap:8px; border-radius:999px; padding:14px 26px; font-weight:700; font-size:0.92rem; transition:transform .24s var(--ease), box-shadow .3s var(--ease), background .25s; cursor:pointer; border:none; font-family:inherit; }
-  .btn-ic { width:18px; height:18px; flex-shrink:0; }
-  .btn:hover { transform:translateY(-2px); }
-  .btn-primary { background:var(--accent); color:var(--on-accent); box-shadow:0 12px 28px rgba(var(--accent-rgb),0.3); }
-  .btn-primary:hover { box-shadow:0 18px 36px rgba(var(--accent-rgb),0.4); }
-  .btn-ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
-  .btn-ghost:hover { border-color:var(--accent-ink); }
-  .btn.sm { padding:11px 20px; font-size:0.86rem; }
-  .theme-toggle { width:37px; height:37px; border-radius:50%; background:transparent; border:1px solid var(--line); color:var(--ink); display:grid; place-items:center; cursor:pointer; transition:transform .2s var(--ease), border-color .25s; }
-  .theme-toggle:hover { transform:translateY(-1px) rotate(12deg); border-color:var(--accent-ink); }
-  .theme-toggle svg { width:17px; height:17px; }
-  .theme-toggle .moon { display:none; }
-  :root[data-theme="dark"] .theme-toggle .sun { display:none; }
-  :root[data-theme="dark"] .theme-toggle .moon { display:block; }
-
-  /* Language switcher */
-  .lang { position:relative; }
-  .lang-btn { display:inline-flex; align-items:center; gap:7px; background:transparent; border:1px solid var(--line); border-radius:999px; padding:9px 14px; font-weight:700; font-size:0.84rem; color:var(--ink); cursor:pointer; font-family:inherit; transition:transform .2s var(--ease), border-color .25s; }
-  .lang-btn:hover { transform:translateY(-1px); border-color:var(--accent-ink); }
-  .lang-btn svg { width:16px; height:16px; }
-  .lang-btn .chev { transition:transform .2s var(--ease); }
-  .lang.open .lang-btn .chev { transform:rotate(180deg); }
-  .lang-menu { position:absolute; top:calc(100% + 8px); right:0; background:var(--surface); border:1px solid var(--line); border-radius:14px; box-shadow:0 20px 50px rgba(0,0,0,0.35); padding:6px; min-width:158px; opacity:0; visibility:hidden; transform:translateY(-6px); transition:opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; z-index:70; }
-  .lang.open .lang-menu { opacity:1; visibility:visible; transform:none; }
-  .lang-menu button { display:flex; align-items:center; gap:9px; width:100%; background:none; border:none; text-align:left; padding:10px 12px; border-radius:10px; font-family:inherit; font-size:0.9rem; font-weight:600; color:var(--ink); cursor:pointer; transition:background .18s; }
-  .lang-menu button:hover { background:var(--soft); }
-  .lang-menu button.active { color:var(--accent-ink); }
-  .lang-menu button .flag { font-size:1.05rem; }
-  @media (max-width:880px){ nav.links{ display:none; } .nav-right .btn-ghost{ display:none; } }
-
-  /* Eyebrow: kutu değil, kısa çizgi + iri harf */
-  .eyebrow { display:inline-flex; align-items:center; gap:9px; font-size:0.69rem; font-weight:800; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent-ink); }
-  .eyebrow::before { content:''; width:20px; height:1.5px; background:currentColor; border-radius:2px; flex:0 0 auto; }
-  .eyebrow.c2 { color:var(--accent2-ink); }
-  .badge-new { display:inline-block; background:var(--accent); color:var(--on-accent); font-size:0.6rem; font-weight:800; letter-spacing:0.14em; padding:4px 10px; border-radius:999px; margin-left:10px; vertical-align:2px; }
-  .badge-plat { display:inline-block; border:1px solid var(--line); color:var(--muted); font-size:0.6rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; padding:3px 8px; border-radius:999px; margin-left:8px; vertical-align:2px; white-space:nowrap; }
-
-  /* Telefon çerçevesi */
-  .device { position:relative; border-radius:38px; border:7px solid var(--frame); overflow:hidden; background:var(--soft); box-shadow:0 44px 96px -34px rgba(0,0,0,0.72); }
-  .device img { display:block; width:100%; height:auto; border-radius:inherit; }
-
-  /* Hero */
-  .hero { text-align:center; padding-top:84px; }
-  .hero h1 { font-size:clamp(2.4rem,5.6vw,4.3rem); font-weight:500; line-height:1.03; max-width:15ch; margin:22px auto 0; }
-  .hero h1 em { font-style:normal; color:var(--accent-ink); }
-  .hero p.sub { color:var(--muted); font-size:1.05rem; max-width:52ch; margin:22px auto 0; }
-  .cta-row { display:flex; gap:13px; justify-content:center; margin-top:32px; flex-wrap:wrap; }
-  .stats { display:flex; gap:0; justify-content:center; margin-top:48px; border-top:1px solid var(--line); max-width:620px; margin-left:auto; margin-right:auto; }
-  .stats > div { flex:1; padding:20px 12px 0; }
-  .stats > div + div { border-left:1px solid var(--line); }
-  .stat-v { font-family:'Space Grotesk','Manrope',sans-serif; font-weight:500; font-size:1.6rem; letter-spacing:-0.03em; }
-  .stat-l { font-size:0.77rem; color:var(--dim); }
-
-  /* Hero sahnesi: üç telefon */
-  /* 1.6.5 köy klibi: geniş, köşeleri yuvarlak; hareket azaltılmışsa yalnız poster */
-  .reel { border-radius:28px; overflow:hidden; border:1px solid var(--line); box-shadow:0 40px 90px -40px rgba(0,0,0,0.6); margin-bottom:56px; background:var(--soft); }
-  .reel video { display:block; width:100%; height:auto; aspect-ratio:1920/824; object-fit:cover; }
-  @media (max-width:700px){ .reel { border-radius:18px; margin-bottom:36px; } .reel video { aspect-ratio:4/3; object-position:52% 50%; } }
-  .scene .note { margin-top:18px; color:var(--muted); font-size:0.9rem; }
-  @media (max-width:880px){ #yeni .media { display:none; } }
-  .stage { position:relative; margin-top:60px; display:flex; align-items:flex-end; justify-content:center; gap:26px; padding-bottom:74px; }
-  .stage::before { content:''; position:absolute; left:50%; top:8%; transform:translateX(-50%); width:min(900px,96vw); height:78%; background:radial-gradient(ellipse at center, var(--glow), transparent 68%); filter:blur(10px); pointer-events:none; }
-  .stage .device { width:214px; opacity:0.62; transform:translateY(28px) scale(.94); }
-  .stage .device.main { width:280px; opacity:1; transform:none; z-index:2; }
-  @media (max-width:880px){ .stage .device:not(.main){ display:none; } .stage{ padding-bottom:56px; } }
-
-  /* Sahneler */
-  .scene { padding:100px 0; border-top:1px solid var(--line); }
-  .scene-in { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; }
-  .scene:nth-of-type(even) .media { order:2; }
-  .scene h2 { font-size:clamp(1.65rem,3.2vw,2.45rem); font-weight:500; line-height:1.12; margin-top:18px; max-width:16ch; }
-  .scene p.lede { color:var(--muted); font-size:1.02rem; margin-top:18px; max-width:44ch; }
-  .points { list-style:none; margin-top:30px; }
-  .points li { padding:15px 0 15px 22px; border-top:1px solid var(--line); position:relative; font-size:0.94rem; color:var(--muted); }
-  .points li:last-child { border-bottom:1px solid var(--line); }
-  .points li::before { content:''; position:absolute; left:0; top:23px; width:8px; height:8px; border-radius:50%; background:var(--accent-ink); opacity:0.75; }
-  .points li b { display:block; color:var(--ink); font-weight:600; margin-bottom:2px; }
-  .media { position:relative; display:flex; justify-content:center; }
-  .media::before { content:''; position:absolute; inset:-8% -12%; background:radial-gradient(circle at 50% 45%, var(--glow), transparent 66%); filter:blur(8px); }
-  .media .device { width:296px; }
-  @media (max-width:900px){
-    .scene{ padding:68px 0; }
-    .scene-in{ grid-template-columns:1fr; gap:42px; }
-    .scene:nth-of-type(even) .media{ order:0; }
-    .media .device{ width:250px; }
-  }
-
-  /* Ayrıca: kutusuz üç sütun */
-  .store { padding:100px 0; border-top:1px solid var(--line); }
-  .store h2 { font-size:clamp(1.65rem,3.2vw,2.45rem); font-weight:500; line-height:1.12; margin-top:18px; }
-  .store-row { display:flex; gap:18px; overflow-x:auto; scroll-snap-type:x mandatory; padding:36px 0 12px; -webkit-overflow-scrolling:touch; }
-  .store-row img { flex:0 0 auto; width:min(62vw,253px); height:auto; aspect-ratio:1320/2868; border-radius:22px; scroll-snap-align:start; background:var(--soft); }
-  .more { padding:100px 0; border-top:1px solid var(--line); background:var(--soft); }
-  .more-head { display:flex; justify-content:space-between; align-items:flex-end; gap:30px; flex-wrap:wrap; margin-bottom:44px; }
-  .more-head h2 { font-size:clamp(1.55rem,3vw,2.2rem); font-weight:500; margin-top:14px; }
-  .more-head p { color:var(--muted); max-width:38ch; font-size:0.95rem; }
-  .mgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:0 46px; }
-  .mitem { padding:22px 0; border-top:1px solid var(--line); }
-  .mitem h3 { font-size:0.98rem; font-weight:600; margin-bottom:6px; display:flex; align-items:center; gap:10px; }
-  .mitem h3 svg { width:17px; height:17px; stroke:var(--accent-ink); fill:none; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; flex:0 0 auto; }
-  .mitem p { color:var(--muted); font-size:0.88rem; line-height:1.55; }
-  @media (max-width:880px){ .mgrid{ grid-template-columns:1fr; } }
-
-  /* Yorumlar */
-  .revs { padding:100px 0; }
-  .rating-strip { display:inline-flex; align-items:center; gap:20px; margin:26px 0 0; padding:13px 24px; border-radius:999px; border:1px solid var(--line); }
-  .rs-score { display:flex; align-items:center; gap:9px; }
-  .rs-score b { font-size:1.5rem; font-family:'Space Grotesk','Manrope',sans-serif; font-weight:500; }
-  .rs-stars { color:var(--gold); letter-spacing:2px; font-size:.95rem; }
-  .rs-sep { width:1px; height:26px; background:var(--line); }
-  .rs-count { color:var(--muted); font-size:.93rem; }
-  .rs-count b { font-size:1.05rem; color:var(--ink); }
-  .t-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:0; margin-top:44px; text-align:left; }
-  .t-card { padding:0 34px; }
-  .t-card + .t-card { border-left:1px solid var(--line); }
-  .t-card:first-child { padding-left:0; }
-  .t-card:last-child { padding-right:0; }
-  .stars { color:var(--gold); letter-spacing:2px; font-size:0.86rem; }
-  .t-card p.q { margin:14px 0 20px; font-size:1rem; line-height:1.6; }
-  .who b { font-size:0.92rem; font-weight:700; }
-  .who span { display:block; color:var(--dim); font-size:0.78rem; }
-  @media (max-width:880px){
-    .t-grid{ grid-template-columns:1fr; }
-    .t-card{ padding:0; }
-    .t-card + .t-card{ border-left:0; border-top:1px solid var(--line); padding-top:28px; margin-top:28px; }
-  }
-
-  /* CTA */
-  .cta { position:relative; text-align:center; background:linear-gradient(135deg, var(--accent), var(--accent2)); border-radius:32px; padding:66px 28px; color:var(--on-accent); overflow:hidden; margin-bottom:86px; }
-  :root[data-theme="light"] .cta { color:#fff; }
-  .cta::after { content:''; position:absolute; inset:-42% -10% auto auto; width:350px; height:350px; background:radial-gradient(circle, rgba(255,255,255,0.2), transparent 60%); }
-  .cta h2 { font-size:clamp(1.7rem,3.2vw,2.4rem); font-weight:500; position:relative; }
-  .cta p { opacity:0.85; max-width:48ch; margin:13px auto 26px; position:relative; }
-  .cta .btn { position:relative; background:#1d0b38; color:#f8f4ff; }
-  .cta .cta-row { margin-top:0; }
-
-  /* Footer */
-  footer.ft { position:relative; overflow:hidden; background:var(--soft); border-top:1px solid var(--line); }
-  .ft-glow { position:absolute; top:-140px; right:-70px; width:440px; height:440px; background:radial-gradient(circle, var(--glow), transparent 62%); pointer-events:none; }
-  .ft-in { position:relative; display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:40px; padding:62px 0 32px; }
-  .ft p.desc { color:var(--muted); margin-top:15px; max-width:280px; font-size:0.91rem; }
-  .ft-badge { display:inline-flex; align-items:center; gap:8px; margin-top:20px; padding:9px 16px; border-radius:999px; background:var(--chip1-bg); color:var(--accent-ink); font-size:0.81rem; font-weight:700; }
-  .ft-badge .dot { width:8px; height:8px; border-radius:50%; background:var(--accent); animation:pulse 2.4s infinite; }
-  @keyframes pulse { 0%{ box-shadow:0 0 0 0 rgba(var(--accent-rgb),0.5);} 70%{ box-shadow:0 0 0 8px rgba(var(--accent-rgb),0);} 100%{ box-shadow:0 0 0 0 rgba(var(--accent-rgb),0);} }
-  .ft h5 { font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:800; margin-bottom:15px; color:var(--dim); }
-  .ft a.lnk { display:block; color:var(--muted); margin-bottom:11px; font-size:0.9rem; transition:color .25s var(--ease), transform .25s var(--ease); width:fit-content; }
-  .ft a.lnk:hover { color:var(--ink); transform:translateX(4px); }
-  .ft-bar { position:relative; border-top:1px solid var(--line); padding:22px 0 40px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; color:var(--dim); font-size:0.84rem; }
-  .socials { display:flex; gap:10px; }
-  .socials a { width:38px; height:38px; border-radius:50%; background:var(--surface); border:1px solid var(--line); display:grid; place-items:center; color:var(--muted); transition:background .25s, color .25s, transform .25s var(--ease); }
-  .socials a:hover { background:var(--accent); color:var(--on-accent); transform:translateY(-3px); }
-  .socials svg { width:17px; height:17px; }
-  @media (max-width:820px){ .ft-in{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:520px){ .ft-in{ grid-template-columns:1fr; gap:28px; } }
-
-  /* Görünürlük animasyonu */
-  .up { opacity:0; transform:translateY(22px); animation:rise .8s var(--ease) forwards; }
-  .up.d1{ animation-delay:.06s } .up.d2{ animation-delay:.14s } .up.d3{ animation-delay:.22s } .up.d4{ animation-delay:.32s }
-  @keyframes rise { to { opacity:1; transform:none; } }
-  .reveal { opacity:0; transform:translateY(26px); transition:opacity .8s var(--ease), transform .8s var(--ease); }
-  .reveal.in { opacity:1; transform:none; }
-  .reveal.d1{ transition-delay:.08s } .reveal.d2{ transition-delay:.16s } .reveal.d3{ transition-delay:.24s }
-
-  @media (prefers-reduced-motion: reduce){
-    .up, .reveal, .ft-badge .dot { animation:none !important; opacity:1 !important; transform:none !important; transition:none !important; }
-    .btn:hover, .theme-toggle:hover, .lang-btn:hover, .socials a:hover, .ft a.lnk:hover { transform:none; }
-  }
-</style>
+<link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<script>(function(){var d=document.documentElement,t=null;d.classList.add('js');try{t=localStorage.getItem('sst_theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="./assets/site.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
   "name": "Study Sprint Timer",
-  "operatingSystem": "iOS, iPadOS, watchOS, Android",
-  "applicationCategory": "EducationalApplication",
-  "description": "An offline-first Pomodoro study timer with daily streaks, exam countdowns, focus sounds and a study owl companion.",
+  "description": "A study timer with an owl for students: countdown and stopwatch, a town you build with friends, exam countdowns, progress and a weekly leaderboard.",
   "url": "https://studysprinttimer.com/",
+  "image": "https://studysprinttimer.com/icon.png",
+  "screenshot": ["https://studysprinttimer.com/assets/screens/en/focus.webp", "https://studysprinttimer.com/assets/screens/en/town.webp", "https://studysprinttimer.com/assets/screens/en/ipad-progress.webp"],
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "iOS 18 or later, iPadOS 18 or later, watchOS, Android 8 or later",
   "softwareVersion": "1.6.8",
-  "image": "https://studysprinttimer.com/og.png",
-  "installUrl": "https://apps.apple.com/app/id6788031531",
-  "sameAs": ["https://apps.apple.com/app/id6788031531", "https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer", "https://www.tiktok.com/@studysprinttimer", "https://www.instagram.com/studysprinttimer/"],
+  "inLanguage": ["en", "tr", "de", "es", "fr", "ru", "pt-BR", "id"],
+  "installUrl": ["https://apps.apple.com/app/id6788031531", "https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer"],
+  "sameAs": ["https://apps.apple.com/app/id6788031531", "https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer", "https://www.instagram.com/studysprinttimer/", "https://www.youtube.com/@studysprinttimer", "https://www.tiktok.com/@study.sprint.time"],
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "author": { "@type": "Person", "name": "Harun Doğdu" },
-  "inLanguage": ["en","tr","de","es","fr","ru","pt","id"]
+  "author": { "@type": "Person", "name": "Harun Doğdu" }
 }
 </script>
-  <noscript><style>
-    .up, .reveal { opacity:1 !important; transform:none !important; animation:none !important; }
-  </style></noscript>
 </head>
 <body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="nav">
-    <div class="wrap nav-in">
-      <a class="brand" href="./index.html"><img src="./icon.png" alt="" /> Study Sprint</a>
-      <nav class="links">
-        <a href="./index.html" class="active" data-i18n="nav_home">Home</a>
-        <a href="#okuma" data-i18n="nav_features">Features</a>
-        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <div class="nav-in">
+      <a class="brand" href="./"><img src="./icon.png" width="38" height="38" alt="" />Study Sprint Timer</a>
+      <nav class="links" aria-label="Main" data-i18n-label="nav_label">
+        <a href="./#features" data-i18n="nav_features">Features</a>
+        <a href="./#devices" data-i18n="nav_devices">Devices</a>
+        <a href="./#reviews" data-i18n="nav_reviews">Reviews</a>
         <a href="./support.html" data-i18n="nav_support">Support</a>
       </nav>
       <div class="nav-right">
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
-          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        </button>
+        <button type="button" class="icon-btn theme" id="themeToggle" aria-label="Switch between light and dark" data-i18n-label="theme_label"><svg class="sun" aria-hidden="true"><use href="./assets/icons.svg#sun"/></svg><svg class="moon" aria-hidden="true"><use href="./assets/icons.svg#moon"/></svg></button>
         <div class="lang" id="lang">
-          <button class="lang-btn" aria-haspopup="true" aria-label="Change language">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-            <span id="langCode">EN</span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="m6 9 6 6 6-6"/></svg>
-          </button>
-          <div class="lang-menu">
-            <button data-lang="en"><span class="flag">🇬🇧</span> English</button>
-            <button data-lang="tr"><span class="flag">🇹🇷</span> Türkçe</button>
-            <button data-lang="de"><span class="flag">🇩🇪</span> Deutsch</button>
-            <button data-lang="es"><span class="flag">🇪🇸</span> Español</button>
-            <button data-lang="fr"><span class="flag">🇫🇷</span> Français</button>
-            <button data-lang="ru"><span class="flag">🇷🇺</span> Русский</button><button data-lang="pt"><span class="flag">🇧🇷</span> Português</button>
-          </div>
+          <button type="button" class="lang-btn" aria-expanded="false" aria-controls="langMenu" aria-label="Language" data-i18n-label="lang_label"><svg class="globe" aria-hidden="true"><use href="./assets/icons.svg#globe"/></svg><span id="langCode">EN</span><svg class="chev" aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></button>
+          <div class="lang-menu" id="langMenu"></div>
         </div>
-        <a class="btn btn-ghost" href="./support.html" data-i18n="nav_help">Get Help</a>
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu" data-i18n-label="menu_label"><svg aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg></button>
+        <a class="btn btn-accent" href="./#get" data-i18n="nav_get">Get the app</a>
       </div>
-    </div>
-  </header>
-
-  <!-- HERO -->
-  <div class="wrap hero">
-    <span class="eyebrow up" data-i18n="hero_eyebrow">Focus App</span>
-    <h1 class="up d1" data-i18n="hero_title">Focus in timed <em>study sprints.</em></h1>
-    <p class="sub up d2" data-i18n="hero_sub">Beat procrastination with focused study sessions. Set a timer, build daily streaks, and stay motivated. Works offline, no account needed.</p>
-    <div class="cta-row up d3">
-      <a class="btn btn-primary" href="https://apps.apple.com/app/id6788031531" target="_blank" rel="noopener" data-i18n="hero_cta1"><svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.5 8.2c-.6 0-1.6.6-2.6.6s-2.1-.6-3.2-.6C4.9 8.2 3 9.9 3 13.1c0 3.3 2.4 7.4 4.2 7.4 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.6 0 3.5-3 4.1-5-2.3-.9-2.7-4.1-.4-5.5-1-1.3-2.4-1.8-3.6-1.8z"/><path d="M13.6 6.6c.7-.9.6-2 .5-2.4-1 .1-2.1.8-2.7 1.6-.6.8-.9 1.8-.7 2.7 1-.1 2.1-.9 2.9-1.9z"/></svg>Download on the App Store</a>
-      <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer" target="_blank" rel="noopener" data-i18n="hero_cta_play"><svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l15-8.5-15-8.5z"/></svg>Get it on Google Play</a>
-      <a class="btn btn-ghost" href="#okuma" data-i18n="hero_cta2">See Features</a>
-    </div>
-    <div class="stats up d4">
-      <div><div class="stat-v" data-i18n="st1_v">Offline</div><div class="stat-l" data-i18n="st1_l">still works</div></div>
-      <div><div class="stat-v">8</div><div class="stat-l" data-i18n="st2_l">languages</div></div>
-      <div><div class="stat-v">0</div><div class="stat-l" data-i18n="st3_l">accounts needed</div></div>
-    </div>
-    <div class="stage up d3">
-      <div class="device"><img data-shot165="leaderboard" data-i18n-alt="alt_leaderboard" alt="" width="660" height="1435" /></div>
-      <div class="device main"><img data-shot165="village" data-i18n-alt="alt_village" alt="" width="660" height="1435" /></div>
-      <div class="device"><img data-shot165="focus" data-i18n-alt="alt_focus" alt="" width="660" height="1435" /></div>
     </div>
   </div>
+</header>
 
-  <!-- SAHNE 0: SURUM 1.6.8 (Kasaba, Birlikte başla, baykuş evi; metin 12 Ara 2026, görsel 1.6.5 karesi). Klip: mağaza başlık animasyonu HDR-A-loop,
-       sabit kamera, katmanlar gerçek hareketle oynuyor (zoompan değil). Sessiz, döngülü. -->
-  <section class="scene" id="yeni">
-    <div class="wrap">
-      <div class="reel reveal">
-        <video autoplay muted loop playsinline preload="metadata" poster="./media/village-poster.webp" aria-hidden="true" width="1920" height="824">
-          <source src="./media/village-960.mp4" type="video/mp4" media="(max-width: 700px)" />
-          <source src="./media/village-1920.mp4" type="video/mp4" />
-        </video>
+<main id="main">
+
+  <section class="hero p-purple" id="get">
+    <div class="sky"></div>
+    <div class="wrap hero-txt fit">
+      <h1 class="hl"><span class="l1" data-i18n="hero_l1">Study with</span> <span class="l2" data-i18n="hero_l2">your owl.</span></h1>
+      <p class="lead" data-i18n="hero_lead">Pick a time and press start. As you study, your owl's home fills up and the town you share with friends grows.</p>
+      <div class="stores">
+        <a class="btn store" href="https://apps.apple.com/app/id6788031531"><svg aria-hidden="true"><use href="./assets/icons.svg#apple"/></svg>App Store</a>
+        <a class="btn store" href="https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer"><svg aria-hidden="true"><use href="./assets/icons.svg#play"/></svg>Google Play</a>
       </div>
+      <ul class="plats"><li>iPhone</li><li>iPad</li><li>Apple Watch</li><li class="br" aria-hidden="true"></li><li data-i18n="plat_android">Android phone</li><li data-i18n="plat_tablet">Android tablet</li></ul>
     </div>
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot165="room" data-i18n-alt="alt_owl" alt="" loading="lazy" width="660" height="1435" /></div></div>
-      <div>
-        <span class="eyebrow"><span data-i18n="v16">Version 1.6.8</span><span class="badge-new" data-i18n="new_badge">NEW</span></span>
-        <h2 data-i18n="n_t">Towns are here: study with your group.</h2>
-        <p class="lede" data-i18n="n_d">Build a shared square with your friends and start studying at the same time. Your owl has a home now, too.</p>
-        <ul class="points">
-          <li><b data-i18n="n_p1_t">Towns</b><span data-i18n="n_p1_d">A shared square with your group, buildings you build together and a weekly Town leaderboard.</span></li>
-          <li><b data-i18n="n_p2_t">Start together</b><span data-i18n="n_p2_d">Start at the same time as a friend from the panel in Focus. No chat, just studying.</span></li>
-          <li><b data-i18n="n_p3_t">Your owl's home</b><span data-i18n="n_p3_d">It hops when you tap it, stretches in the morning and sleeps at night.</span></li>
-          <li><b data-i18n="n_p4_t">Focus and Village</b><span data-i18n="n_p4_d">Change the Focus background and get a stamp for every study day. Exam dates are ready to add, and My Library is in the Village.</span></li>
-        </ul>
-        <p class="note" data-i18n="n_note">LGS net scores now subtract one correct answer for every 3 wrong ones.</p>
-      </div>
+    <div class="stage scene">
+      <div class="dev ipad d-ipad"><img data-screen="ipad-focus" width="1120" height="1612" fetchpriority="high" alt="Focus timer running on iPad, 19:52 left" data-i18n-alt="alt_focus" /><noscript><img src="./assets/screens/en/ipad-focus.webp" width="1120" height="1612" alt="Focus timer running on iPad, 19:52 left" loading="lazy" /></noscript></div>
+      <div class="dev iphone d-iphone"><img data-screen="home" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" loading="lazy" /></noscript></div>
+      <div class="dev android d-android"><img data-screen="android-town" width="640" height="1422" alt="A town shared by friends, on an Android phone" data-i18n-alt="alt_town" /><noscript><img src="./assets/screens/en/android-town.webp" width="640" height="1422" alt="A town shared by friends, on an Android phone" loading="lazy" /></noscript></div>
+      <img class="st owl" src="./assets/stickers/owl-brand.webp" width="535" height="466" alt="" />
+      <img class="st prop" src="./assets/stickers/hourglass.webp" width="207" height="322" alt="" />
+      <i class="star" style="--x:-70;--y:40;--s:30"></i><i class="star" style="--x:770;--y:24;--s:26;--d:.9s"></i><i class="star" style="--x:1000;--y:120;--s:32;--d:.5s"></i><i class="star" style="--x:-120;--y:330;--s:24;--d:1.4s"></i><i class="star" style="--x:1070;--y:410;--s:26;--d:1.9s"></i><i class="star" style="--x:60;--y:-260;--s:28;--d:1.1s"></i><i class="star" style="--x:910;--y:-210;--s:22;--d:.3s"></i>
     </div>
+    <svg class="wave" viewBox="0 0 1320 130" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,78 C210,12 430,128 660,70 C890,10 1115,126 1320,62 L1320,131 L0,131Z"/></svg>
   </section>
 
-  <!-- SAHNE 1: OKUMA MODU -->
-  <section class="scene" id="okuma">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="02-reading" data-i18n-alt="alt_reading" alt="" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="rd_e">Reading mode</span>
-        <h2 data-i18n="rd_t">Study Sprint can now be your reading app.</h2>
-        <p class="lede" data-i18n="rd_d">Tell the setup you're here to read more books and the whole app follows: your current book on the home screen, pages instead of study jargon.</p>
-        <ul class="points">
-          <li><b data-i18n="rd_p1_t">Start a session with a book</b><span data-i18n="rd_p1_d">Add a page goal if you want; the summary shows how far you got.</span></li>
-          <li><b data-i18n="rd_p2_t">Reading time left</b><span data-i18n="rd_p2_d">The home screen estimates how much reading time your book has left, based on your own pace.</span></li>
-          <li><b data-i18n="rd_p3_t">A yearly book goal</b><span data-i18n="rd_p3_d">Set it in Settings and watch it fill up in your library.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+  <div class="wrap facts">
+    <ul>
+      <li><svg aria-hidden="true"><use href="./assets/icons.svg#star"/></svg><span id="factScore"><b>4.9</b> from 49 reviews</span></li>
+      <li><svg aria-hidden="true"><use href="./assets/icons.svg#languages"/></svg><span data-i18n="fact_langs">In 8 languages</span></li>
+      <li><svg aria-hidden="true"><use href="./assets/icons.svg#offline"/></svg><span data-i18n="fact_offline">The timer works offline</span></li>
+      <li><svg aria-hidden="true"><use href="./assets/icons.svg#no-account"/></svg><span data-i18n="fact_account">No account needed</span></li>
+    </ul>
+  </div>
 
-  <!-- SAHNE 2: ODAK KALKANI -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="03-shield" data-i18n-alt="alt_shield" alt="" loading="lazy" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow"><span data-i18n="g15_t">Focus Shield</span><span class="badge-plat" data-i18n="plat_ios">iOS only</span></span>
-        <h2 data-i18n="s2_t">The apps that pull you away stay shut while you work.</h2>
-        <p class="lede" data-i18n="g15_d">Pick the apps that pull you away and they stay shut while a session runs. You can switch it off whenever you want, and the list never leaves your phone.</p>
-        <ul class="points">
-          <li><b data-i18n="s2_p1_t">It works while reading too</b><span data-i18n="s2_p1_d">The same shield is on during a book session, if Instagram keeps calling.</span></li>
+  <div class="wrap panels" id="features">
+
+    <section class="panel full p-green" id="town">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="town_l1">Build a town</span> <span class="l2" data-i18n="town_l2">with friends.</span></h2>
+        <p data-i18n="town_p">Everyone gets a house on the square. The days you study together build the fountain, the park and the library. Buildings open through taking part, not with money.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t1">In a town for two, you and a friend share one streak.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t2">Starting a town for five takes Premium. Joining one by invite is open to everyone.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t3">Towns race each other every week.</span></li>
         </ul>
       </div>
-    </div>
-  </section>
-
-  <!-- SAHNE 3: GÖRÜNÜM STÜDYOSU -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="04-studio" data-i18n-alt="alt_studio" alt="" loading="lazy" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="g2_t">Appearance Studio</span>
-        <h2 data-i18n="s3_t">40 themes on one screen, previewed live.</h2>
-        <p class="lede" data-i18n="g2_d">40 themes, a timer dial and an effect on one screen, with a live preview. Nothing changes until you tap Done, and the app icon follows the color you pick.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SAHNE 4: ODAK SESLERİ -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="05-sounds" data-i18n-alt="alt_sounds" alt="" loading="lazy" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="f4_t">Focus Sounds</span>
-        <h2 data-i18n="d3_d">Layer rain over a fire and set each one to its own volume.</h2>
-        <p class="lede" data-i18n="f4_d">Mix HD nature ambiances like rain, café and deep space while you study.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SAHNE 5: BAYKUŞ VE SERİ -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot165="leaderboard" data-i18n-alt="alt_leaderboard" alt="" loading="lazy" width="660" height="1435" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="g5_t">Your Study Owl</span>
-        <h2 data-i18n="s5_t">Something that adds up, and calls you back tomorrow.</h2>
-        <p class="lede" data-i18n="g5_d">Earn coins as you study and unlock rooms, outfits and achievements for your owl.</p>
-        <ul class="points">
-          <li><b data-i18n="g8_t">Streak Safety Net</b><span data-i18n="g8_d">Freeze tokens and one-day repair keep a busy day from breaking your streak.</span></li>
-          <li><b data-i18n="g9_t">Leaderboard &amp; 20 Achievements</b><span data-i18n="g9_d">Compete on weekly, monthly and all-time focus and on your streak. After your third session you are added under a random name; you can change it or leave. You can report or block a name.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- SAHNE 6: SINAVLAR VE PLAN -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="09-exam" data-i18n-alt="alt_exam" alt="" loading="lazy" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="g7_t">Exam Countdowns</span>
-        <h2 data-i18n="s6_t">See how many hours went into each exam.</h2>
-        <p class="lede" data-i18n="g7_d">Add every exam you're preparing for and see the days left on your home screen and Lock Screen.</p>
-        <ul class="points">
-          <li><b data-i18n="g12_t">Exam-Linked Sessions</b><span data-i18n="g12_d">Tie a session to an exam and see how many hours went into it. Finished sessions can go to Apple Calendar too.</span></li>
-          <li><b data-i18n="g11_t">Today's Plan</b><span data-i18n="g11_d">Set how many sprints you want per subject, then watch the day fill in as you work.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- SAHNE 7: WIDGET'LAR -->
-  <section class="scene">
-    <div class="wrap scene-in reveal">
-      <div class="media"><div class="device"><img data-shot="13-widgets" data-i18n-alt="alt_widgets" alt="" loading="lazy" width="660" height="1434" /></div></div>
-      <div>
-        <span class="eyebrow" data-i18n="g17_t">Widgets &amp; Live Activity</span>
-        <h2 data-i18n="s7_t">Your streak and your next exam, without opening the app.</h2>
-        <p class="lede" data-i18n="g17_d">Put your streak, an exam countdown or a one-tap start on the Home Screen or the Lock Screen.</p>
-        <ul class="points">
-          <li><b><span data-i18n="w_p1_t">Live Activity</span><span class="badge-plat" data-i18n="plat_ios">iOS only</span></b><span data-i18n="w_p1_d">While a sprint runs, the timer keeps counting in the Dynamic Island and on the Lock Screen.</span></li>
-          <li><b data-i18n="w_p2_t">Your theme comes along</b><span data-i18n="w_p2_d">Widgets use the accent color you picked in the app.</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- MAGAZA GALERISI (1.6.5 magaza gorselleri, A seti, lavanta) -->
-  <section class="store" id="screens">
-    <div class="wrap">
-      <div class="reveal">
-        <span class="eyebrow" data-i18n="st_e">From the store page</span>
-        <h2 data-i18n="st_t">The whole app in ten screens.</h2>
-      </div>
-      <div class="store-row reveal">
-        <img data-store="01" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="02" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="03" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="04" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="05" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="06" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="07" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="08" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="09" alt="" loading="lazy" width="506" height="1100" />
-        <img data-store="10" alt="" loading="lazy" width="506" height="1100" />
-      </div>
-    </div>
-  </section>
-
-  <!-- AYRICA -->
-  <section class="more" id="more">
-    <div class="wrap">
-      <div class="more-head reveal">
-        <div>
-          <span class="eyebrow c2" data-i18n="mo_e">Also inside</span>
-          <h2 data-i18n="mo_t">Small things you actually use every day.</h2>
+      <div class="art scene">
+        <div class="crop">
+          <div class="dev ipad d-ipad"><img data-screen="ipad-town" loading="lazy" width="1120" height="1612" alt="The same kind of town at night, on iPad" data-i18n-alt="alt_town_night" /><noscript><img src="./assets/screens/en/ipad-town.webp" width="1120" height="1612" alt="The same kind of town at night, on iPad" loading="lazy" /></noscript></div>
+          <div class="dev iphone d-iphone"><img data-screen="town" loading="lazy" width="660" height="1428" alt="Town view with friends' houses around a square, on iPhone" data-i18n-alt="alt_town" /><noscript><img src="./assets/screens/en/town.webp" width="660" height="1428" alt="Town view with friends' houses around a square, on iPhone" loading="lazy" /></noscript></div>
         </div>
-        <p data-i18n="mo_d">They are here because you reach for them, not to make the list longer.</p>
+        <img class="st owl" src="./assets/stickers/owl-terracotta.webp" width="420" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/cottage.webp" width="293" height="322" alt="" loading="lazy" />
       </div>
-      <div class="mgrid reveal">
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></svg><span data-i18n="g4_t">Works Offline</span></h3><p data-i18n="g4_d">No sign-up or password. The timer, stats and streaks work without a connection, and your study sessions stay on your phone.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg><span data-i18n="f2_t">Pomodoro Flow</span></h3><p data-i18n="f2_d">Proven focus/break cycles keep your mind fresh through long study sessions.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M9 22v-4h6v4"/></svg><span data-i18n="g6_t">Watch &amp; iPad</span><span class="badge-plat" data-i18n="plat_ios">iOS only</span></h3><p data-i18n="g6_d">Start sprints from your wrist with the Apple Watch app. Full iPad support included.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3"/></svg><span data-i18n="g16_t">Siri in Seven Languages</span><span class="badge-plat" data-i18n="plat_ios">iOS only</span></h3><p data-i18n="g16_d">Ask Siri to start a sprint in English, Turkish, German, Spanish, French, Russian or Portuguese.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><span data-i18n="g10_t">My Library</span></h3><p data-i18n="g10_d">Add the books you're reading, log pages after a session and watch each one fill up.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span data-i18n="g14_t">Find Any Setting</span></h3><p data-i18n="g14_d">Settings has a search field and shortcuts to the rows you open most, so nothing is buried three taps deep.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m4.5 16.5 15-9M4.5 7.5l15 9"/></svg><span data-i18n="g13_t">Set Up in a Minute</span></h3><p data-i18n="g13_d">Say why you're studying and the app suggests your subjects, a daily goal and an exam countdown. Change any of it later.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M10.3 21a2 2 0 0 0 3.4 0"/></svg><span data-i18n="f3_t">Gentle Reminders</span></h3><p data-i18n="f3_d">Smart study reminders help you never miss a session.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg><span data-i18n="g3_t">Progress Insights</span></h3><p data-i18n="g3_d">See completed sessions and streaks at a glance to stay motivated.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><circle cx="12" cy="12" r="2.5"/></svg><span data-i18n="pr_t">Room Scene</span></h3><p data-i18n="pr_d">Premium adds a room scene behind the focus screen that follows the time of day.</p></div>
-        <div class="mitem"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10 12 5l10 5-10 5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span data-i18n="cs_t">Cosmetic collections</span></h3><p data-i18n="cs_d">Campus Style, Pastel and Street are in the Shop.</p></div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- YORUMLAR -->
-  <section class="revs" id="reviews">
+    <section class="panel half p-cyan" id="together">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="tog_l1">Invite a friend,</span> <span class="l2" data-i18n="tog_l2">focus together.</span></h2>
+        <p data-i18n="tog_p">When everyone taps ready, the timer starts for all of you at once. There's no chat. You can wave, or send over tea and cookies.</p>
+        <p class="small" data-i18n="tog_small">In a room of 3 to 5, one of you needs Premium.</p>
+      </div>
+      <div class="art scene">
+        <div class="crop"><div class="dev iphone"><img data-screen="together" loading="lazy" width="660" height="1061" alt="Start together panel with two friends to invite" data-i18n-alt="alt_together" /><noscript><img src="./assets/screens/en/together.webp" width="660" height="1061" alt="Start together panel with two friends to invite" loading="lazy" /></noscript></div></div>
+        <img class="st owl" src="./assets/stickers/owl-coffee.webp" width="393" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/letter.webp" width="350" height="322" alt="" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="panel half mirror p-pink" id="wardrobe">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="war_l1">Dress up</span> <span class="l2" data-i18n="war_l2">your owl.</span></h2>
+        <p data-i18n="war_p">Hats, glasses, scarves, cardigans. Try things on in the mirror, then get what you like with the coins you collect as you study.</p>
+        <div class="tries" role="group" aria-label="Try a look on the phone" data-i18n-label="war_try">
+          <button type="button" data-look="wardrobe" aria-pressed="false" data-i18n="war_b1">Saved look</button>
+          <button type="button" data-look="wardrobe-street" aria-pressed="true" data-i18n="war_b2">Street set</button>
+          <button type="button" data-look="wardrobe-sweet" aria-pressed="false" data-i18n="war_b3">Sweet set</button>
+        </div>
+      </div>
+      <div class="art scene">
+        <div class="crop"><div class="dev iphone">
+          <img class="on" data-screen="wardrobe-street" loading="lazy" width="660" height="1428" alt="Wardrobe with the owl trying on an outfit" data-i18n-alt="alt_wardrobe" /><noscript><img class="on" src="./assets/screens/en/wardrobe-street.webp" width="660" height="1428" alt="Wardrobe with the owl trying on an outfit" loading="lazy" /></noscript>
+          <img data-screen="wardrobe" loading="lazy" width="660" height="1428" alt="" />
+          <img data-screen="wardrobe-sweet" loading="lazy" width="660" height="1428" alt="" />
+        </div></div>
+        <img class="st owl" src="./assets/stickers/owl-mint.webp" width="478" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/yarn.webp" width="304" height="322" alt="" loading="lazy" />
+      </div>
+    </section>
+
+    <section class="panel full flip p-mint" id="home">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="home_l1">Decorate</span> <span class="l2" data-i18n="home_l2">your home.</span></h2>
+        <p data-i18n="home_p">Your owl lives here. It hops when you tap it, stretches in the morning and sleeps at night.</p>
+        <ul class="ticks">
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t1">You pick every piece, from the desk to the rug.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t2">After a session, you give your owl a treat from the plate.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t3">On Sunday evening your weekly letter lands in the mailbox.</span></li>
+        </ul>
+      </div>
+      <div class="art scene">
+        <div class="crop">
+          <div class="dev android d-android"><img data-screen="android-home" loading="lazy" width="640" height="1422" alt="The owl's room on an Android phone" data-i18n-alt="alt_room" /><noscript><img src="./assets/screens/en/android-home.webp" width="640" height="1422" alt="The owl's room on an Android phone" loading="lazy" /></noscript></div>
+          <div class="dev iphone d-iphone"><img data-screen="home" loading="lazy" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" loading="lazy" /></noscript></div>
+        </div>
+        <img class="st owl" src="./assets/stickers/owl-lilac.webp" width="313" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/lamp.webp" width="255" height="322" alt="" loading="lazy" />
+        <span class="pill" data-i18n="home_pill">10/20 achievements</span>
+      </div>
+    </section>
+
+    <section class="panel half mirror p-blue" id="progress">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="prog_l1">Track your effort</span> <span class="l2" data-i18n="prog_l2">day by day.</span></h2>
+        <p data-i18n="prog_p">See how many hours you studied, which subject got them and when you focus best. Every day with a 10 minute session puts a stamp on your card.</p>
+      </div>
+      <div class="art scene">
+        <div class="crop"><div class="dev iphone"><img data-screen="progress" loading="lazy" width="660" height="1428" alt="Weekly progress: 11 h 40 min and a chart of the days" data-i18n-alt="alt_progress" /><noscript><img src="./assets/screens/en/progress.webp" width="660" height="1428" alt="Weekly progress: 11 h 40 min and a chart of the days" loading="lazy" /></noscript></div></div>
+        <img class="st owl" src="./assets/stickers/owl-sand.webp" width="411" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/calendar.webp" width="299" height="322" alt="" loading="lazy" />
+        <span class="pill" data-i18n="prog_pill">11 h 40 min</span>
+      </div>
+    </section>
+
+    <section class="panel half p-gold" id="leaderboard">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="lead_l1">Reach the top</span> <span class="l2" data-i18n="lead_l2">of the week.</span></h2>
+        <p data-i18n="lead_p">After your first 10 minute session you join with a random name. Change it or leave whenever you like. Every Monday everyone starts from zero.</p>
+        <p class="small" data-i18n="lead_small">Rather race yourself? Your shadow week tells you if you're ahead of your last four weeks.</p>
+      </div>
+      <div class="art scene">
+        <div class="crop"><div class="dev iphone"><img data-screen="leaderboard" loading="lazy" width="660" height="1428" alt="Weekly leaderboard with a podium" data-i18n-alt="alt_leaderboard" /><noscript><img src="./assets/screens/en/leaderboard.webp" width="660" height="1428" alt="Weekly leaderboard with a podium" loading="lazy" /></noscript></div></div>
+        <img class="st owl" src="./assets/stickers/owl-midnight.webp" width="388" height="466" alt="" loading="lazy" />
+        <img class="st prop" src="./assets/stickers/trophy.webp" width="280" height="322" alt="" loading="lazy" />
+        <span class="pill" data-i18n="lead_pill">You're #14</span>
+      </div>
+    </section>
+
+    <section class="panel full p-orange" id="devices">
+      <div class="sky"></div>
+      <div class="txt fit reveal">
+        <h2 class="hl"><span class="l1" data-i18n="dev_l1">Phone, tablet</span> <span class="l2" data-i18n="dev_l2">or watch.</span></h2>
+        <p data-i18n="dev_p">The owl and the timer are the same everywhere. On a tablet, Village and Library open in two columns.</p>
+        <dl class="rows">
+          <div><svg aria-hidden="true"><use href="./assets/icons.svg#tablet"/></svg><dt data-i18n="dev_ios">iPhone and iPad</dt><dd data-i18n="dev_ios_d">iOS and iPadOS 18 or later. Live Activities, Siri, Apple Calendar and Apple Health.</dd></div>
+          <div><svg aria-hidden="true"><use href="./assets/icons.svg#watch"/></svg><dt>Apple Watch</dt><dd data-i18n="dev_watch_d">Has its own timer, so you can start from your wrist.</dd></div>
+          <div><svg aria-hidden="true"><use href="./assets/icons.svg#phone"/></svg><dt data-i18n="dev_and">Android phone and tablet</dt><dd data-i18n="dev_and_d">Android 8 or later. Exam and streak widgets for the home screen.</dd></div>
+        </dl>
+      </div>
+      <div class="art scene">
+        <div class="crop">
+          <div class="dev ipad d-ipad"><img data-screen="ipad-progress" loading="lazy" width="1120" height="1612" alt="Weekly progress on iPad" data-i18n-alt="alt_ipad_progress" /><noscript><img src="./assets/screens/en/ipad-progress.webp" width="1120" height="1612" alt="Weekly progress on iPad" loading="lazy" /></noscript></div>
+          <div class="dev android d-android"><img data-screen="android-home" loading="lazy" width="640" height="1422" alt="The owl's room on an Android phone" data-i18n-alt="alt_room" /><noscript><img src="./assets/screens/en/android-home.webp" width="640" height="1422" alt="The owl's room on an Android phone" loading="lazy" /></noscript></div>
+        </div>
+        <div class="dev watch d-watch"><img src="./assets/screens/watch.webp" loading="lazy" width="416" height="496" alt="Focus timer on Apple Watch, 19:51 left" data-i18n-alt="alt_watch" /></div>
+        <img class="st owl" src="./assets/stickers/owl-navy.webp" width="456" height="466" alt="" loading="lazy" />
+      </div>
+    </section>
+  </div>
+
+  <section class="section" id="more">
     <div class="wrap">
-      <div class="reveal">
-        <span class="eyebrow" data-i18n="r_eyebrow">From the App Store and Google Play</span>
-        <h2 style="font-size:clamp(1.65rem,3.2vw,2.4rem);font-weight:500;margin-top:14px;" data-i18n="r_title">Study Companions, Not Chores</h2>
-      </div>
-      <div class="rating-strip reveal" id="ratingStrip" hidden>
-        <div class="rs-score"><b id="rsAvg">5.0</b><span class="rs-stars">★★★★★</span></div>
-        <div class="rs-sep"></div>
-        <div class="rs-count"><b id="rsCount">0</b> <span data-i18n="rs_label">App Store and Google Play reviews</span></div>
-      </div>
-      <div class="t-grid">
-        <div class="t-card reveal"><div class="stars">★★★★★</div><p class="q" data-q="1">"In the first week of using it, I watched my study output double."</p><div class="who"><b>Umeyr musab</b><span data-role="1">App Store review</span></div></div>
-        <div class="t-card reveal d1"><div class="stars">★★★★★</div><p class="q" data-q="2">"The app turned out really nice and practical, and the owl mascot is adorable."</p><div class="who"><b>Sunay Tazegül</b><span data-role="2">App Store review</span></div></div>
-        <div class="t-card reveal d2"><div class="stars">★★★★★</div><p class="q" data-q="3">"Seeing how much you have worked lifts your output. The motivational lines keep you going too."</p><div class="who"><b>Akın Çömlek</b><span data-role="3">App Store review</span></div></div>
+      <h2 data-i18n="more_h">The studying part is covered too.</h2>
+      <div class="cards">
+        <article class="card wide reveal"><h3 data-i18n="c_exam_h">How many days to your exam?</h3><p data-i18n="c_exam_p">SAT, ACT, AP, A levels and GCSEs come ready to add. When a date turns official, your countdown fixes itself. Keep your mock exam results in the same place.</p><img src="./assets/stickers/medal.webp" width="222" height="322" alt="" loading="lazy" /></article>
+        <article class="card wide reveal"><h3 data-i18n="c_books_h">Your books are in here too</h3><p data-i18n="c_books_p">Note your page, your quotes and a daily reading goal. The books you finish line up in your library in the Village.</p><img src="./assets/stickers/books.webp" width="354" height="322" alt="" loading="lazy" /></article>
+        <article class="card reveal"><h3 data-i18n="c_plan_h">Plan your week</h3><p data-i18n="c_plan_p">Spread your subjects over the days. Today's plan is waiting for you in Focus.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_sound_h">20 focus sounds</h3><p data-i18n="c_sound_p">Rain, café, fireplace, waves. Ten are open to everyone, ten come with Premium.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_look_h">40 themes, 15 timers</h3><p data-i18n="c_look_p">See it live, then pick. 12 themes and 6 timers are open to everyone, the rest come with Premium.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_shield_h">Focus Shield</h3><p data-i18n="c_shield_p">The apps you choose stay closed while a session runs. On iPhone and iPad, with Premium.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_widget_h">On your home screen</h3><p data-i18n="c_widget_p">The days left to your exam and your streak sit there as widgets.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_csv_h">Take your history with you</h3><p data-i18n="c_csv_p">With Premium you can export every session as a CSV file.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- CTA -->
+  <section class="section" id="new">
+    <div class="wrap">
+      <div class="news reveal">
+        <div class="news-l">
+          <h2 data-i18n="news_h">New in 1.6.8</h2>
+          <p data-i18n="news_p">The version on the App Store and Google Play today.</p>
+        </div>
+        <ul>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_1">Towns are here: a shared square with your group, buildings you build together and a weekly Town leaderboard.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_2">Start at the same time as a friend from the Start together panel in Focus. No chat.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_3">Your owl has a home now; it hops when you tap it, stretches in the morning and sleeps at night.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_4">Change the Focus background, get a stamp for every study day, exam dates ready to add, and My Library in the Village.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="rev-head">
+        <div><h2 data-i18n="rev_h">What people say</h2><p class="rev-note" data-i18n="rev_note">Shown in the language they were written in.</p></div>
+        <div class="score"><b id="scoreNum">4.9</b><div><div class="stars" aria-hidden="true"><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg></div><span id="scoreText">Average of 49 reviews</span></div></div>
+      </div>
+      <!-- Kartların içeriği reviews.json'dan gelir (haftalık iş tazeler); dosya okunamazsa buradakiler kalır. -->
+      <div class="revs" id="revs">
+        <figure class="rev"><blockquote lang="tr">yeni güncellemeyle gelen kasaba fikrine bayıldım. çok güzel düşünülmüş ve kurgulanmış. arkadaşlarımla çalışmak beni her zaman daha çok motive etmiştir. kasaba da bunu çok keyifli getiriyor. tavsiye ederim :)</blockquote><figcaption><span class="av" aria-hidden="true">S</span><span><b>Sunay T.</b><small>App Store</small></span></figcaption></figure>
+        <figure class="rev"><blockquote lang="tr">herkes odaktan bahsetmiş ama odaklanmadada yarasada daha birçok faydası var: iki gündür kullanmama rağmen ders çalışma hevesim geliyor ve seni kontrol eden bir şey olduğu için daha düzenli çalışıyorsun uzun…</blockquote><figcaption><span class="av" aria-hidden="true">A</span><span><b>Ayşenur</b><small>Google Play</small></span></figcaption></figure>
+        <figure class="rev"><blockquote lang="tr">Kullanım amacını belirlemek için sunulan filtrelemeler sayesinde kişisel planımı oluşturabildim. Odaklanmamı kolaylaştırıp ders sürecinden verim almamı sağladı. Pratik bir uygulama, ben çok beğendim</blockquote><figcaption><span class="av" aria-hidden="true">E</span><span><b>eminegk</b><small>App Store</small></span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="outro p-purple">
+    <div class="sky"></div>
+    <div class="wrap in fit reveal">
+      <h2 class="hl"><span class="l1" data-i18n="out_l1">Twelve owls</span> <span class="l2" data-i18n="out_l2">are waiting for you.</span></h2>
+      <p data-i18n="out_p">You start with the brown one. Every day with a 10 minute session brings the next one closer, and the days don't have to be in a row.</p>
+      <div class="stores">
+        <a class="btn store" href="https://apps.apple.com/app/id6788031531"><svg aria-hidden="true"><use href="./assets/icons.svg#apple"/></svg>App Store</a>
+        <a class="btn store" href="https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer"><svg aria-hidden="true"><use href="./assets/icons.svg#play"/></svg>Google Play</a>
+      </div>
+    </div>
+    <ul class="flock" id="flock">
+      <li><img src="./assets/stickers/owl-brand.webp" width="535" height="466" alt="" loading="lazy" /><span data-i18n="owl_start">Day 1</span></li>
+      <li><img src="./assets/stickers/owl-snow.webp" width="351" height="466" alt="" loading="lazy" /><span data-day="14">Day 14</span></li>
+      <li><img src="./assets/stickers/owl-mint.webp" width="478" height="466" alt="" loading="lazy" /><span data-day="21">Day 21</span></li>
+      <li><img src="./assets/stickers/owl-midnight.webp" width="388" height="466" alt="" loading="lazy" /><span data-day="30">Day 30</span></li>
+      <li><img src="./assets/stickers/owl-smoke.webp" width="422" height="466" alt="" loading="lazy" /><span data-day="30" data-premium>Day 30, Premium</span></li>
+      <li><img src="./assets/stickers/owl-sand.webp" width="411" height="466" alt="" loading="lazy" /><span data-day="45">Day 45</span></li>
+      <li><img src="./assets/stickers/owl-rose.webp" width="376" height="466" alt="" loading="lazy" /><span data-day="60">Day 60</span></li>
+      <li><img src="./assets/stickers/owl-navy.webp" width="456" height="466" alt="" loading="lazy" /><span data-day="75">Day 75</span></li>
+      <li><img src="./assets/stickers/owl-forest.webp" width="407" height="466" alt="" loading="lazy" /><span data-day="90">Day 90</span></li>
+      <li><img src="./assets/stickers/owl-coffee.webp" width="393" height="466" alt="" loading="lazy" /><span data-day="105">Day 105</span></li>
+      <li><img src="./assets/stickers/owl-lilac.webp" width="313" height="466" alt="" loading="lazy" /><span data-day="120">Day 120</span></li>
+      <li><img src="./assets/stickers/owl-terracotta.webp" width="420" height="466" alt="" loading="lazy" /><span data-day="150">Day 150</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
   <div class="wrap">
-    <div class="cta reveal">
-      <h2 data-i18n="cta_title">Turn Scattered Hours into Focused Sprints</h2>
-      <p data-i18n="cta_sub">Study Sprint Timer is on the App Store and Google Play. Simple, offline, and built to help you focus.</p>
-      <div class="cta-row">
-        <a class="btn" href="https://apps.apple.com/app/id6788031531" target="_blank" rel="noopener" data-i18n="cta_btn"><svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.5 8.2c-.6 0-1.6.6-2.6.6s-2.1-.6-3.2-.6C4.9 8.2 3 9.9 3 13.1c0 3.3 2.4 7.4 4.2 7.4 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.6 0 3.5-3 4.1-5-2.3-.9-2.7-4.1-.4-5.5-1-1.3-2.4-1.8-3.6-1.8z"/><path d="M13.6 6.6c.7-.9.6-2 .5-2.4-1 .1-2.1.8-2.7 1.6-.6.8-.9 1.8-.7 2.7 1-.1 2.1-.9 2.9-1.9z"/></svg>Download on the App Store</a>
-        <a class="btn" href="https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer" target="_blank" rel="noopener" data-i18n="cta_btn_play"><svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l15-8.5-15-8.5z"/></svg>Get it on Google Play</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- FOOTER -->
-  <footer class="ft">
-    <span class="ft-glow"></span>
-    <div class="wrap">
-      <div class="ft-in reveal">
-        <div>
-          <a class="brand" href="./index.html"><img src="./icon.png" alt="" style="width:32px;height:32px;border-radius:9px;" /> Study Sprint</a>
-          <p class="desc" data-i18n="ft_desc">Focus, Pomodoro & streaks: a simple offline study timer for everyday focus.</p>
-          <span class="ft-badge"><span class="dot"></span> <span data-i18n="ft_badge">Version 1.6 is out</span></span>
-        </div>
-        <div>
-          <h5 data-i18n="ft_productH">Product</h5>
-          <a class="lnk" href="#okuma" data-i18n="ft_features">Features</a>
-          <a class="lnk" href="#more" data-i18n="ft_how">How It Works</a>
-          <a class="lnk" href="#reviews" data-i18n="ft_reviews">Reviews</a>
-        </div>
-        <div>
-          <h5 data-i18n="ft_supportH">Support</h5>
-          <a class="lnk" href="./support.html" data-i18n="ft_help">Help Center</a>
-          <a class="lnk" href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Contact Us</a>
-        </div>
-        <div>
-          <h5 data-i18n="ft_legalH">Legal</h5>
-          <a class="lnk" href="./privacy.html" data-i18n="ft_privacy">Privacy Policy</a>
-          <a class="lnk" href="./terms.html" data-i18n="ft_terms">Terms of Service</a>
-        </div>
-      </div>
-      <div class="ft-bar">
-        <span data-i18n="ft_copy">© 2026 Study Sprint Timer · Harun Doğdu</span>
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="./"><img src="./icon.png" width="38" height="38" alt="" />Study Sprint Timer</a>
+        <p class="desc" data-i18n="ft_desc">A study timer with an owl, for iPhone, iPad, Apple Watch and Android.</p>
         <div class="socials">
-          <a href="https://www.tiktok.com/@studysprinttimer" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5 2.6 2.6 0 0 1-2.6-2.6 2.6 2.6 0 0 1 3.37-2.48V9.66a5.68 5.68 0 0 0-.77-.05 5.69 5.69 0 1 0 5.69 5.69V9.01a7.34 7.34 0 0 0 4.3 1.38V7.3s-1.88.09-3.25-1.48Z"/></svg></a>
-          <a href="https://www.instagram.com/studysprinttimer/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
-          <a href="mailto:support@studysprinttimer.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
-          <a href="#" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a>
+          <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
+          <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
+          <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
         </div>
       </div>
+      <nav aria-labelledby="ftApp"><h2 id="ftApp" data-i18n="ft_app">App</h2><a href="./#features" data-i18n="nav_features">Features</a><a href="./#devices" data-i18n="nav_devices">Devices</a><a href="./#new" data-i18n="ft_new">What's new</a><a href="./#reviews" data-i18n="nav_reviews">Reviews</a></nav>
+      <nav aria-labelledby="ftHelp"><h2 id="ftHelp" data-i18n="ft_help">Help</h2><a href="./support.html" data-i18n="ft_faq">Questions and answers</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Write to us</a></nav>
+      <nav aria-labelledby="ftLegal"><h2 id="ftLegal" data-i18n="ft_legal">Legal</h2><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
     </div>
-  </footer>
+    <p class="foot-note" data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</p>
+    <div class="foot-bar"><span>© 2026 Study Sprint Timer · Harun Doğdu</span><span data-i18n="ft_version">Latest version 1.6.8</span></div>
+  </div>
+</footer>
 
-  <script>
-    var I18N_EXTRA = {
-      en: { st1_v:`Offline`, hero_eyebrow:`Focus App`, hero_title:`Focus in timed <em>study sprints.</em>`, st1_l:`still works`, st2_l:`languages`, st3_l:`accounts needed`,
-            sc_eyebrow:`Inside the App`, sc_title:`Every Screen, Built for Focus`, sc_sub:`From the timer to your study owl: a quick tour of what you'll use every day.`,
-            sh1:`Timer & exam countdown`, sh2:`Focus sounds`, sh3:`Your study owl`, sh4:`Streak calendar`, sh5:`Statistics`, sh6:`Daily quests` },
-      tr: { st1_v:`Çevrimdışı`, hero_eyebrow:`Odaklanma Uygulaması`, hero_title:`Zamanlı sprint'lerle <em>derin odağa</em> gir.`, st1_l:`da çalışır`, st2_l:`dil`, st3_l:`hesap gerekir`,
-            sc_eyebrow:`Uygulamanın İçinden`, sc_title:`Her Ekran Odak İçin Tasarlandı`, sc_sub:`Zamanlayıcıdan çalışma baykuşuna: her gün kullanacağın ekranlara hızlı bir bakış.`,
-            sh1:`Zamanlayıcı ve sınav geri sayımı`, sh2:`Odak sesleri`, sh3:`Çalışma baykuşun`, sh4:`Seri takvimi`, sh5:`İstatistikler`, sh6:`Günlük görevler` },
-      de: { st1_v:`Offline`, hero_eyebrow:`Fokus-App`, hero_title:`Fokussiert lernen in <em>getakteten Sprints.</em>`, st1_l:`funktioniert trotzdem`, st2_l:`Sprachen`, st3_l:`Konten nötig`,
-            sc_eyebrow:`Ein Blick in die App`, sc_title:`Jeder Bildschirm, gebaut für Fokus`, sc_sub:`Vom Timer bis zur Lern-Eule: eine kurze Tour durch das, was du täglich nutzt.`,
-            sh1:`Timer & Prüfungs-Countdown`, sh2:`Fokus-Sounds`, sh3:`Deine Lern-Eule`, sh4:`Serien-Kalender`, sh5:`Statistiken`, sh6:`Tagesaufgaben` },
-      es: { st1_v:`Sin conexión`, hero_eyebrow:`App de concentración`, hero_title:`Concéntrate en <em>sprints cronometrados.</em>`, st1_l:`también funciona`, st2_l:`idiomas`, st3_l:`cuentas necesarias`,
-            sc_eyebrow:`Dentro de la app`, sc_title:`Cada pantalla, hecha para concentrarte`, sc_sub:`Del temporizador a tu búho de estudio: un recorrido rápido por lo que usarás cada día.`,
-            sh1:`Temporizador y cuenta atrás`, sh2:`Sonidos de enfoque`, sh3:`Tu búho de estudio`, sh4:`Calendario de rachas`, sh5:`Estadísticas`, sh6:`Misiones diarias` },
-      fr: { st1_v:`Hors ligne`, hero_eyebrow:`App de concentration`, hero_title:`Concentrez-vous par <em>sprints minutés.</em>`, st1_l:`ça marche aussi`, st2_l:`langues`, st3_l:`compte requis`,
-            sc_eyebrow:`Au cœur de l'appli`, sc_title:`Chaque écran, conçu pour la concentration`, sc_sub:`Du minuteur à votre chouette d'étude : un tour rapide de ce que vous utiliserez chaque jour.`,
-            sh1:`Minuteur et compte à rebours`, sh2:`Sons de concentration`, sh3:`Votre chouette d'étude`, sh4:`Calendrier des séries`, sh5:`Statistiques`, sh6:`Quêtes quotidiennes` },
-      ru: { st1_v:`Офлайн`, hero_eyebrow:`Приложение для фокуса`, hero_title:`Фокус в <em>таймерных спринтах.</em>`, st1_l:`тоже работает`, st2_l:`языков`, st3_l:`аккаунтов нужно`,
-            sc_eyebrow:`Внутри приложения`, sc_title:`Каждый экран создан для фокуса`, sc_sub:`От таймера до учебной совы: короткая экскурсия по тому, чем вы будете пользоваться каждый день.`,
-            sh1:`Таймер и отсчёт до экзамена`, sh2:`Звуки фокуса`, sh3:`Ваша учебная сова`, sh4:`Календарь серий`, sh5:`Статистика`, sh6:`Ежедневные задания` },
-      pt: {
-        pr_t:`Cena de quarto`, pr_d:`No Premium, uma cena de quarto que acompanha a hora do dia aparece atrás da tela de foco.`, cs_t:`Coleções cosméticas`, cs_d:`Na Loja estão Estilo Campus, Pastel e Urbano.`,
-        st_e:`Da página da loja`, st_t:`O app inteiro em dez telas.`,
-        st1_v:`Offline`,
-        hero_eyebrow:`App de foco`,
-        hero_title:`Foco em <em>sprints de estudo</em> cronometrados.`,
-        st1_l:`também funciona`,
-        st2_l:`idiomas`,
-        st3_l:`contas necessárias`,
-        sc_eyebrow:`Por dentro do app`,
-        sc_title:`Cada tela, feita para focar`,
-        sc_sub:`Do cronômetro à sua coruja de estudo: um passeio rápido pelo que você usa todo dia.`,
-        sh1:`Cronômetro e contagem para a prova`,
-        sh2:`Sons de foco`,
-        sh3:`Sua coruja de estudo`,
-        sh4:`Calendário de sequência`,
-        sh5:`Estatísticas`,
-        sh6:`Missões diárias`,
-      }
-    };
-    // Mağaza rozet ikonları: buton metniyle aynı I18N akışından geçmesi için
-    // (JS her dil değişiminde innerHTML'i baştan yazıyor) metnin önüne eklenen
-    // sabit HTML parçaları, ayrı bir DOM düğümü değil.
-    var APPLE_IC = '<svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.5 8.2c-.6 0-1.6.6-2.6.6s-2.1-.6-3.2-.6C4.9 8.2 3 9.9 3 13.1c0 3.3 2.4 7.4 4.2 7.4 1 0 1.4-.6 2.6-.6s1.5.6 2.6.6c1.6 0 3.5-3 4.1-5-2.3-.9-2.7-4.1-.4-5.5-1-1.3-2.4-1.8-3.6-1.8z"/><path d="M13.6 6.6c.7-.9.6-2 .5-2.4-1 .1-2.1.8-2.7 1.6-.6.8-.9 1.8-.7 2.7 1-.1 2.1-.9 2.9-1.9z"/></svg>';
-    var PLAY_IC = '<svg class="btn-ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17l15-8.5-15-8.5z"/></svg>';
-    var I18N = {
-      en: {
-        n_note:`LGS net scores now subtract one correct answer for every 3 wrong ones.`, alt_village:`Village screen with the owl's room, the current village project and tasks`, alt_focus:`Focus screen at night with the timer running`, alt_leaderboard:`Weekly focus leaderboard with the podium and your rank`,
-        pr_t:`Room Scene`, pr_d:`Premium adds a room scene behind the focus screen that follows the time of day.`, cs_t:`Cosmetic collections`, cs_d:`Campus Style, Pastel and Street are in the Shop.`,
-        st_e:`From the store page`, st_t:`The whole app in ten screens.`,
-        v16:`Version 1.6.8`, new_badge:`NEW`, n_t:`Towns are here: study with your group.`, n_d:`Build a shared square with your friends and start studying at the same time. Your owl has a home now, too.`, n_p1_t:`Towns`, n_p1_d:`A shared square with your group, buildings you build together and a weekly Town leaderboard.`, n_p2_t:`Start together`, n_p2_d:`Start at the same time as a friend from the panel in Focus. No chat, just studying.`, n_p3_t:`Your owl's home`, n_p3_d:`It hops when you tap it, stretches in the morning and sleeps at night.`, n_p4_t:`Focus and Village`, n_p4_d:`Change the Focus background and get a stamp for every study day. Exam dates are ready to add, and My Library is in the Village.`, 
-        d_eyebrow:`See It Move`, d_title:`The App, Actually Running`, d_sub:`Short clips recorded straight from the app. No mockups, no edits.`, d1_t:`A sprint in progress`, d1_d:`The dial fills as the minutes pass, and your owl waits at the bottom.`, d2_t:`Themes, previewed live`, d2_d:`Pick a colour and the phone above shows it before you commit.`, d3_t:`Sounds you can mix`, d3_d:`Layer rain over a fire and set each one to its own volume.`,
-        rs_label:`App Store and Google Play reviews`,
-        nav_home:`Home`, nav_features:`Features`, nav_reviews:`Reviews`, nav_support:`Support`, nav_help:`Get Help`,
-        hero_sub:`Beat procrastination with focused study sessions. Set a timer, build daily streaks, and stay motivated. Works offline, no account needed.`,
-        hero_cta1:APPLE_IC+`Download on the App Store`, hero_cta_play:PLAY_IC+`Get it on Google Play`, hero_cta2:`See Features`,
-        p_eyebrow:`The Struggle`, p_title:`Studying Without Structure Feels Hard`,
-        p_sub:`Focus is easy to lose and hard to rebuild. Most study tools are cluttered, online-only, or simply get in the way.`,
-        p1_t:`Endless Distractions`, p1_d:`Notifications and open tabs pull your attention away the moment you sit down to study.`,
-        p2_t:`Lost Motivation`, p2_d:`Without visible progress, it's hard to stay consistent day after day.`,
-        p3_t:`Complex Tools`, p3_d:`Many apps feel heavy and clinical, turning a simple study session into a chore.`,
-        f_eyebrow:`Smart & Simple`, f_title:`Everything You Need to Focus`,
-        f_sub:`A clean, distraction-free timer that turns scattered hours into focused sprints, one session at a time.`,
-        f1_t:`Focused Sprints`, f1_d:`Pick 20, 40, or a custom duration and start a distraction-free session instantly.`,
-        f2_t:`Pomodoro Flow`, f2_d:`Proven focus/break cycles keep your mind fresh through long study sessions.`,
-        f3_t:`Gentle Reminders`, f3_d:`Smart study reminders help you never miss a session.`,
-        f4_t:`Focus Sounds`, f4_d:`Mix HD nature ambiances like rain, café and deep space while you study.`,
-        g_eyebrow:`Smart Features`, g_title:`Designed for Simple Daily Study`,
-        g_sub:`Every feature nudges you along, so study time turns into clear progress and a habit that sticks.`,
-        g1_t:`Daily Streaks`, g1_d:`Build a study habit that lasts. Watch your streak grow one day at a time.`,
-        g2_t:`Appearance Studio`, g2_d:`40 themes, a timer dial and an effect on one screen, with a live preview. Nothing changes until you tap Done, and the app icon follows the color you pick.`,
-        g3_t:`Progress Insights`, g3_d:`See completed sessions and streaks at a glance to stay motivated.`,
-        g4_t:`Works Offline`, g4_d:`No sign-up or password. The timer, stats and streaks work without a connection, and your study sessions stay on your phone.`,
-        g5_t:`Your Study Owl`, g5_d:`Earn coins as you study and unlock rooms, outfits and achievements for your owl.`,
-        g6_t:`Watch & iPad`, g6_d:`Start sprints from your wrist with the Apple Watch app. Full iPad support included.`,
-        g17_t:`Widgets & Live Activity`, g17_d:`Put your streak, an exam countdown or a one-tap start on the Home Screen or the Lock Screen.`,
-        s7_t:`Your streak and your next exam, without opening the app.`,
-        w_p1_t:`Live Activity`, w_p1_d:`While a sprint runs, the timer keeps counting in the Dynamic Island and on the Lock Screen.`,
-        w_p2_t:`Your theme comes along`, w_p2_d:`Widgets use the accent color you picked in the app.`,
-        g7_t:`Exam Countdowns`, g7_d:`Add every exam you're preparing for and see the days left on your home screen and Lock Screen.`,
-        g8_t:`Streak Safety Net`, g8_d:`Freeze tokens and one-day repair keep a busy day from breaking your streak.`,
-        g9_t:`Leaderboard & 20 Achievements`, g9_d:`Compete on weekly, monthly and all-time focus and on your streak. After your third session you are added under a random name; you can change it or leave. You can report or block a name.`,
-        g10_t:`My Library`, g10_d:`Add the books you're reading, log pages after a session and watch each one fill up.`,
-        g11_t:`Today's Plan`, g11_d:`Set how many sprints you want per subject, then watch the day fill in as you work. Plan shows your week, lets you move a missed task to another day, and keeps your exams and reminders.`,
-        g12_t:`Exam-Linked Sessions`, g12_d:`Tie a session to an exam and see how many hours went into it. Finished sessions can go to Apple Calendar too.`,
-        g13_t:`Set Up in a Minute`, g13_d:`Say why you're studying and the app suggests your subjects, a daily goal and an exam countdown. Change any of it later.`,
-        g14_t:`Find Any Setting`, g14_d:`Settings has a search field and shortcuts to the rows you open most, so nothing is buried three taps deep.`,
-        g15_t:`Focus Shield`, g15_d:`Pick the apps that pull you away and they stay shut while a session runs. You can switch it off whenever you want, and the list never leaves your phone.`,
-        g16_t:`Siri in Seven Languages`, g16_d:`Ask Siri to start a sprint in English, Turkish, German, Spanish, French, Russian or Portuguese.`,
-        r_eyebrow:`From the App Store and Google Play`, r_title:`Study Companions, Not Chores`,
-        q1:`"In the first week of using it, I watched my study output double."`, q1_role:`App Store review`, play_role:`Google Play review`,
-        q2:`"The app turned out really nice and practical, and the owl mascot is adorable."`, q2_role:`App Store review`,
-        q3:`"Seeing how much you have worked lifts your output. The motivational lines keep you going too."`, q3_role:`App Store review`,
-        cta_title:`Turn Scattered Hours into Focused Sprints`, cta_sub:`Study Sprint Timer is on the App Store and Google Play. Simple, offline, and built to help you focus.`, cta_btn:APPLE_IC+`Download on the App Store`, cta_btn_play:PLAY_IC+`Get it on Google Play`,
-        ft_desc:`Focus, Pomodoro & streaks: a simple offline study timer for everyday focus.`, ft_badge:`Version 1.6 is out`,
-        ft_productH:`Product`, ft_supportH:`Support`, ft_legalH:`Legal`,
-        ft_features:`Features`, ft_how:`How It Works`, ft_reviews:`Reviews`, ft_help:`Help Center`, ft_contact:`Contact Us`, ft_privacy:`Privacy Policy`, ft_terms:`Terms of Service`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Reading mode`,
-        plat_ios:`iOS only`,
-        rd_t:`Study Sprint can now be your reading app.`,
-        rd_d:`Tell the setup you're here to read more books and the whole app follows: your current book on the home screen, pages instead of study jargon.`,
-        rd_p1_t:`Start a session with a book`,
-        rd_p1_d:`Add a page goal if you want; the summary shows how far you got.`,
-        rd_p2_t:`Reading time left`,
-        rd_p2_d:`The home screen estimates how much reading time your book has left, based on your own pace.`,
-        rd_p3_t:`A yearly book goal`,
-        rd_p3_d:`Set one in your Library and watch it fill up.`,
-        s2_t:`The apps that pull you away stay shut while you work.`,
-        s2_p1_t:`It works while reading too`,
-        s2_p1_d:`The same shield is on during a book session, if Instagram keeps calling.`,
-        s3_t:`40 themes on one screen, previewed live.`,
-        s5_t:`A reason to come back tomorrow.`,
-        s6_t:`See how many hours went into each exam.`,
-        mo_e:`Also inside`,
-        mo_t:`Small things you actually use every day.`,
-        mo_d:`Nine more things that come up in a normal week.`,
-        alt_home:`Home screen: daily goal ring, current streak and today's plan`,
-        alt_reading:`Reading mode home screen with the current book, page progress and reading time left`,
-        alt_shield:`Focus Shield settings with the list of blocked apps`,
-        alt_studio:`Appearance Studio with the theme palette and a live preview`,
-        alt_sounds:`Focus sounds mixer with rain, cafe and deep space layers`,
-        alt_owl:`The study owl's room with coins, achievements and the shop`,
-        alt_exam:`Exam countdown screen listing exams and the days left`,
-        alt_widgets:`Home screen with the Study Sprint widgets: streak, exam countdown and one-tap start`
-      },
-      tr: {
-        n_note:`LGS netleri artık 3 yanlış 1 doğruyu götürecek şekilde hesaplanıyor.`, alt_village:`Köy ekranı: baykuşun odası, sıradaki köy projesi ve görevler`, alt_focus:`Gece ambiyansında, sayaç çalışırken Odak ekranı`, alt_leaderboard:`Haftalık odak sıralaması: kürsü ve senin yerin`,
-        pr_t:`Oda sahnesi`, pr_d:`Premium'da odak ekranının arkasında günün saatine göre oda sahnesi var.`, cs_t:`Kozmetik koleksiyonlar`, cs_d:`Dükkân'da Kampüs Stili, Pastel ve Sokak var.`,
-        st_e:`Mağaza sayfasından`, st_t:`Uygulamanın tamamı on ekranda.`,
-        v16:`Sürüm 1.6.8`, new_badge:`YENİ`, n_t:`Kasaba geldi: ekibinle birlikte çalış.`, n_d:`Arkadaşlarınla ortak bir meydan kurun, aynı anda çalışmaya başlayın. Baykuşunun da artık bir evi var.`, n_p1_t:`Kasaba`, n_p1_d:`Ekibinle ortak bir meydan, birlikte kurduğunuz yapılar ve haftalık Kasaba sıralaması.`, n_p2_t:`Birlikte başla`, n_p2_d:`Odak'taki panelden arkadaşınla aynı anda başla. Sohbet yok, yalnız çalışma.`, n_p3_t:`Baykuşunun evi`, n_p3_d:`Dokununca zıplıyor, sabah geriniyor, gece uyuyor.`, n_p4_t:`Odak ve Köy`, n_p4_d:`Odak'ta arka planı değiştir, çalıştığın her güne damga al. YKS/LGS/KPSS/DGS tarihleri hazır, Köy'de Kütüphanem var.`, 
-        d_eyebrow:`Hareket Hâlinde`, d_title:`Uygulamanın Kendisi, Çalışırken`, d_sub:`Doğrudan uygulamadan alınmış kısa kayıtlar. Tasarım maketi yok, kurgu yok.`, d1_t:`Süren işlerken`, d1_d:`Dakikalar geçtikçe kadran doluyor, baykuşun aşağıda seni bekliyor.`, d2_t:`Temalar, anında önizlemeli`, d2_d:`Bir renk seç, yukarıdaki telefon onaylamadan önce sana göstersin.`, d3_t:`Sesleri karıştır`, d3_d:`Yağmuru ateşin üstüne koy, her birinin sesini ayrı ayarla.`,
-        rs_label:`App Store ve Google Play yorumu`,
-        nav_home:`Ana Sayfa`, nav_features:`Özellikler`, nav_reviews:`Yorumlar`, nav_support:`Destek`, nav_help:`Yardım Al`,
-        hero_sub:`Odaklı çalışma seanslarıyla erteleme alışkanlığını yen. Zamanlayıcıyı kur, günlük seriler oluştur ve motive kal, çevrimdışı çalışır, hesap gerekmez.`,
-        hero_cta1:APPLE_IC+`App Store'dan İndir`, hero_cta_play:PLAY_IC+`Google Play'den İndir`, hero_cta2:`Özellikleri Gör`,
-        p_eyebrow:`Zorluk`, p_title:`Düzensiz Çalışmak Zor Geliyor`,
-        p_sub:`Odak kolayca kaybolur, yeniden kurmak zordur. Çoğu çalışma aracı karmaşık, yalnızca çevrimiçi ya da yolunda engeldir.`,
-        p1_t:`Bitmeyen Dikkat Dağınıklığı`, p1_d:`Çalışmaya oturduğun an bildirimler ve açık sekmeler dikkatini dağıtır.`,
-        p2_t:`Kaybolan Motivasyon`, p2_d:`Görülebilir ilerleme olmadan gün be gün istikrarlı kalmak zordur.`,
-        p3_t:`Karmaşık Araçlar`, p3_d:`Birçok uygulama ağır ve klinik gelir; basit bir çalışma seansını yüke dönüştürür.`,
-        f_eyebrow:`Akıllı ve Basit`, f_title:`Odaklanmak İçin İhtiyacın Olan Her Şey`,
-        f_sub:`Dağınık saatleri odaklı sprint'lere çeviren, sade ve dikkat dağıtmayan bir zamanlayıcı, her seferinde tek seans.`,
-        f1_t:`Odaklı Sprint'ler`, f1_d:`20, 40 veya özel bir süre seç ve anında dikkat dağıtmayan bir seans başlat.`,
-        f2_t:`Pomodoro Akışı`, f2_d:`Kanıtlanmış odak/mola döngüleri uzun seanslarda zihnini zinde tutar.`,
-        f3_t:`Nazik Hatırlatıcılar`, f3_d:`Akıllı çalışma hatırlatıcıları hiçbir seansı kaçırmamanı sağlar.`,
-        f4_t:`Odak Sesleri`, f4_d:`Çalışırken HD doğa ambiyanslarını karıştır, yağmur, kafe, derin uzay.`,
-        g_eyebrow:`Akıllı Özellikler`, g_title:`Basit Günlük Çalışma İçin Tasarlandı`,
-        g_sub:`Her özellik seni nazikçe yönlendirir, çalışma zamanını net ilerlemeye ve kalıcı bir alışkanlığa dönüştürür.`,
-        g1_t:`Günlük Seriler`, g1_d:`Kalıcı bir çalışma alışkanlığı oluştur. Serini her gün büyürken izle.`,
-        g2_t:`Görünüm Stüdyosu`, g2_d:`40 tema, gösterge ve efekt tek ekranda, canlı önizlemeyle. Sen Tamam'a basana kadar hiçbir şey değişmiyor; uygulama ikonu da seçtiğin renge geçiyor.`,
-        g3_t:`İlerleme Görünümü`, g3_d:`Tamamlanan seansları ve serileri tek bakışta gör, motive kal.`,
-        g4_t:`Çevrimdışı Çalışır`, g4_d:`Kayıt ya da şifre yok. Sayaç, istatistikler ve seri bağlantı olmadan çalışır, çalışma oturumların telefonunda kalır.`,
-        g5_t:`Çalışma Baykuşun`, g5_d:`Çalıştıkça coin kazan, baykuşun için odalar, kostümler ve başarımlar aç.`,
-        g6_t:`Watch ve iPad`, g6_d:`Apple Watch uygulamasıyla sprintleri bileğinden başlat, artık tam iPad desteğiyle.`,
-        g17_t:`Widget'lar ve Live Activity`, g17_d:`Çalışma serini, sınav geri sayımını ya da tek dokunuşla başlatmayı ana ekrana veya kilit ekranına koy.`,
-        s7_t:`Çalışma serin ve sıradaki sınavın, uygulamayı açmadan.`,
-        w_p1_t:`Live Activity`, w_p1_d:`Sprint sürerken sayaç Dynamic Island'da ve kilit ekranında işlemeye devam ediyor.`,
-        w_p2_t:`Temanı da götürüyor`, w_p2_d:`Widget'lar uygulamada seçtiğin vurgu rengini kullanıyor.`,
-        g7_t:`Sınav Geri Sayımı`, g7_d:`Hazırlandığın her sınavı ekle; kalan günleri ana ekranda ve kilit ekranında gör.`,
-        g8_t:`Seri Güvencesi`, g8_d:`Dondurma jetonu ve tek günlük telafi, yoğun bir günün çalışma serini bozmasına izin vermez.`,
-        g9_t:`Lider Tablosu ve 20 Başarım`, g9_d:`Haftalık, aylık ve tüm zamanların odak dakikasında ve seride yarış. Üçüncü oturumundan sonra rastgele bir adla eklenirsin; adı değiştirebilir ya da tablodan çıkabilirsin. Bir adı bildirebilir ya da engelleyebilirsin.`,
-        g10_t:`Kitaplığım`, g10_d:`Okuduğun kitapları ekle, oturumdan sonra sayfa gir ve her birinin dolmasını izle.`,
-        g11_t:`Bugünün Planı`, g11_d:`Her ders için kaç sprint istediğini belirle, gün çalıştıkça dolsun. Plan'da haftanı görür, kaçan görevi başka güne taşır, sınavlarını ve hatırlatmalarını kurarsın.`,
-        g12_t:`Sınava Bağlı Oturumlar`, g12_d:`Oturumu bir sınava bağla, o sınav için kaç saat harcadığını gör. Biten oturumlar istersen Apple Takvim'e de yazılır.`,
-        g13_t:`Bir Dakikada Kurulum`, g13_d:`Neden çalıştığını söyle, uygulama sana dersleri, günlük hedefi ve sınav geri sayımını önersin. Hepsini sonradan değiştirebilirsin.`,
-        g14_t:`Aradığın Ayarı Bul`, g14_d:`Ayarlar'da arama alanı ve en çok açtığın satırların kısayolu var; hiçbir şey üç dokunuş derinde kalmıyor.`,
-        g15_t:`Odak Kalkanı`, g15_d:`Seni çeken uygulamaları seç, oturum sürdüğü sürece kapalı kalsınlar. İstediğin an kapatabilirsin, liste telefonundan çıkmıyor.`,
-        g16_t:`Yedi Dilde Siri`, g16_d:`Siri'ye sprint başlatmasını söyle: Türkçe, İngilizce, Almanca, İspanyolca, Fransızca, Rusça ve Portekizce çalışıyor.`,
-        r_eyebrow:`App Store ve Google Play'den`, r_title:`Yük Değil, Çalışma Arkadaşı`,
-        q1:`"Kullanmaya başladığım ilk haftada çalışmamdaki verimin iki kat arttığını görüyorum."`, q1_role:`App Store yorumu`, play_role:`Google Play yorumu`,
-        q2:`"Uygulama gerçekten güzel ve kullanışlı olmuş. Baykuş maskotu da çok tatlı."`, q2_role:`App Store yorumu`,
-        q3:`"Ne kadar çalıştığınızı takip etmek verimi artırıyor. Motivasyon cümleleri de insanı daha çok çalışmaya motive ediyor."`, q3_role:`App Store yorumu`,
-        cta_title:`Dağınık Saatleri Odaklı Sprint'lere Çevir`, cta_sub:`Study Sprint Timer App Store ve Google Play'de. Basit, çevrimdışı ve odaklanmana yardımcı olacak şekilde tasarlandı.`, cta_btn:APPLE_IC+`App Store'dan İndir`, cta_btn_play:PLAY_IC+`Google Play'den İndir`,
-        ft_desc:`Odak, Pomodoro ve seriler, günlük odak için basit, çevrimdışı bir çalışma zamanlayıcısı.`, ft_badge:`Sürüm 1.6 yayında`,
-        ft_productH:`Ürün`, ft_supportH:`Destek`, ft_legalH:`Yasal`,
-        ft_features:`Özellikler`, ft_how:`Nasıl Çalışır`, ft_reviews:`Yorumlar`, ft_help:`Yardım Merkezi`, ft_contact:`Bize Ulaşın`, ft_privacy:`Gizlilik Politikası`, ft_terms:`Kullanım Şartları`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Okuma modu`,
-        plat_ios:`Yalnız iOS`,
-        rd_t:`Study Sprint artık kitap uygulaman da olabilir.`,
-        rd_d:`Kurulumda kitap okumak için geldiğini söyle; ana ekranda okuduğun kitap durur, uygulama ders dili yerine sayfa dili konuşur.`,
-        rd_p1_t:`Kitapla oturum başlat`,
-        rd_p1_d:`İstersen sayfa hedefi koy; özet ekranı ne kadar yol aldığını söylüyor.`,
-        rd_p2_t:`Kalan okuma süresi`,
-        rd_p2_d:`Ana ekran senin hızına bakıp kitabın ne kadar okuma süresi kaldığını tahmin ediyor.`,
-        rd_p3_t:`Yıllık kitap hedefi`,
-        rd_p3_d:`Kitaplık'ta koy, dolmasını izle.`,
-        s2_t:`Seni çeken uygulamalar sen çalışırken kapalı.`,
-        s2_p1_t:`Okurken de çalışıyor`,
-        s2_p1_d:`Kitap oturumunda da aynı kalkan devrede; Instagram çağırıp duruyorsa kilitle.`,
-        s3_t:`40 tema tek ekranda, canlı önizlemeyle.`,
-        s5_t:`Yarın yine açmak için bir sebep.`,
-        s6_t:`Hangi sınava kaç saat verdiğini gör.`,
-        mo_e:`Ayrıca`,
-        mo_t:`Küçük ama her gün işine yarayanlar.`,
-        mo_d:`Normal bir haftada karşına çıkan dokuz şey daha.`,
-        alt_home:`Ana ekran: günlük hedef halkası, mevcut seri ve bugünün planı`,
-        alt_reading:`Okuma modunda ana ekran: okunan kitap, sayfa ilerlemesi ve kalan okuma süresi`,
-        alt_shield:`Odak Kalkanı ayarları ve engellenecek uygulamalar listesi`,
-        alt_studio:`Görünüm Stüdyosu: tema paleti ve canlı önizleme`,
-        alt_sounds:`Odak sesleri karıştırıcısı: yağmur, kafe ve derin uzay katmanları`,
-        alt_owl:`Çalışma baykuşunun odası: coin, başarımlar ve dükkân`,
-        alt_exam:`Sınav geri sayımı ekranı: eklenen sınavlar ve kalan günler`,
-        alt_widgets:`Ana ekranda Study Sprint widget'ları: seri, sınav geri sayımı ve tek dokunuşla başlatma`
-      },
-      de: {
-        n_note:`LGS-Netto: 3 falsche Antworten ziehen jetzt 1 richtige ab.`, alt_village:`Dorf-Bildschirm mit dem Zimmer der Eule, dem aktuellen Dorfprojekt und Aufgaben`, alt_focus:`Fokus-Bildschirm bei Nacht mit laufendem Timer`, alt_leaderboard:`Wöchentliche Fokus-Rangliste mit Podest und deinem Platz`,
-        pr_t:`Raumszene`, pr_d:`Mit Premium liegt hinter dem Fokus-Bildschirm eine Raumszene, die der Tageszeit folgt.`, cs_t:`Kosmetik-Kollektionen`, cs_d:`Im Laden gibt es Campus-Stil, Pastell und Street.`,
-        st_e:`Von der Store-Seite`, st_t:`Die ganze App in zehn Screens.`,
-        v16:`Version 1.6.8`, new_badge:`NEU`, n_t:`Städtchen sind da: lerne mit deiner Gruppe.`, n_d:`Baut mit Freunden einen gemeinsamen Platz und startet gleichzeitig. Deine Eule hat jetzt auch ein Zuhause.`, n_p1_t:`Städtchen`, n_p1_d:`Ein gemeinsamer Platz mit deiner Gruppe, Gebäude, die ihr zusammen baut, und eine wöchentliche Rangliste.`, n_p2_t:`Gemeinsam starten`, n_p2_d:`Starte über das Panel im Fokus gleichzeitig mit einem Freund. Kein Chat, nur Lernen.`, n_p3_t:`Das Zuhause deiner Eule`, n_p3_d:`Sie hüpft beim Antippen, streckt sich morgens und schläft nachts.`, n_p4_t:`Fokus und Dorf`, n_p4_d:`Wechsle den Fokus-Hintergrund und hol dir einen Stempel für jeden Lerntag. Prüfungstermine sind zum Hinzufügen bereit, deine Bibliothek steht im Dorf.`, 
-        d_eyebrow:`In Bewegung`, d_title:`Die App, im laufenden Betrieb`, d_sub:`Kurze Aufnahmen direkt aus der App. Keine Mockups, kein Schnitt.`, d1_t:`Ein laufender Sprint`, d1_d:`Der Ring füllt sich mit den Minuten, deine Eule wartet unten.`, d2_t:`Themes in der Live-Vorschau`, d2_d:`Wähle eine Farbe und das Handy oben zeigt sie dir vor dem Übernehmen.`, d3_t:`Klänge zum Mischen`, d3_d:`Leg Regen über ein Feuer und regle beide getrennt.`,
-        rs_label:`App-Store- und Google-Play-Rezensionen`,
-        nav_home:`Start`, nav_features:`Funktionen`, nav_reviews:`Bewertungen`, nav_support:`Support`, nav_help:`Hilfe`,
-        hero_sub:`Überwinde Aufschieberei mit fokussierten Lernsessions. Timer stellen, tägliche Serien aufbauen und motiviert bleiben, funktioniert offline, kein Konto nötig.`,
-        hero_cta1:APPLE_IC+`Jetzt im App Store laden`, hero_cta_play:PLAY_IC+`Jetzt bei Google Play laden`, hero_cta2:`Funktionen ansehen`,
-        p_eyebrow:`Die Herausforderung`, p_title:`Lernen ohne Struktur fällt schwer`,
-        p_sub:`Fokus geht leicht verloren und ist schwer wiederherzustellen. Die meisten Lern-Tools sind überladen, nur online oder einfach im Weg.`,
-        p1_t:`Endlose Ablenkungen`, p1_d:`Benachrichtigungen und offene Tabs ziehen deine Aufmerksamkeit ab, sobald du dich hinsetzt.`,
-        p2_t:`Verlorene Motivation`, p2_d:`Ohne sichtbaren Fortschritt ist es schwer, Tag für Tag dranzubleiben.`,
-        p3_t:`Komplexe Tools`, p3_d:`Viele Apps wirken schwer und klinisch und machen aus einer einfachen Lernsession eine Last.`,
-        f_eyebrow:`Smart & Einfach`, f_title:`Alles, was du zum Fokussieren brauchst`,
-        f_sub:`Ein klarer, ablenkungsfreier Timer, der verstreute Stunden in fokussierte Sprints verwandelt, eine Session nach der anderen.`,
-        f1_t:`Fokussierte Sprints`, f1_d:`Wähle 20, 40 oder eine eigene Dauer und starte sofort eine ablenkungsfreie Session.`,
-        f2_t:`Pomodoro-Flow`, f2_d:`Bewährte Fokus-/Pausen-Zyklen halten deinen Kopf auch bei langen Sessions frisch.`,
-        f3_t:`Sanfte Erinnerungen`, f3_d:`Smarte Lern-Erinnerungen sorgen dafür, dass du keine Session verpasst.`,
-        f4_t:`Fokus-Sounds`, f4_d:`Mische HD-Naturambiente (Regen, Café, Weltall) während du lernst.`,
-        g_eyebrow:`Smarte Funktionen`, g_title:`Für einfaches tägliches Lernen gemacht`,
-        g_sub:`Jede Funktion leitet dich sanft, sie macht Lernzeit zu klarem Fortschritt und einer bleibenden Gewohnheit.`,
-        g1_t:`Tägliche Serien`, g1_d:`Baue eine dauerhafte Lerngewohnheit auf. Sieh deiner Serie beim Wachsen zu.`,
-        g2_t:`Darstellungs-Studio`, g2_d:`40 Themes, Timer-Anzeige und Effekt auf einem Bildschirm, mit Live-Vorschau. Nichts ändert sich, bis du auf Fertig tippst, und das App-Symbol übernimmt deine Farbe.`,
-        g3_t:`Fortschritts-Einblicke`, g3_d:`Sieh abgeschlossene Sessions und Serien auf einen Blick und bleib motiviert.`,
-        g4_t:`Funktioniert offline`, g4_d:`Keine Anmeldung, kein Passwort. Timer, Statistik und Serie laufen ohne Verbindung, und deine Lernsitzungen bleiben auf deinem Handy.`,
-        g5_t:`Deine Lern-Eule`, g5_d:`Verdiene Coins beim Lernen, schalte Räume, Outfits und Erfolge für deine Eule frei.`,
-        g6_t:`Watch & iPad`, g6_d:`Starte Sprints mit der Apple-Watch-App vom Handgelenk, jetzt mit voller iPad-Unterstützung.`,
-        g17_t:`Widgets & Live Activity`, g17_d:`Leg deine Serie, einen Prüfungs-Countdown oder den Start mit einem Tipp auf Start- oder Sperrbildschirm.`,
-        s7_t:`Deine Serie und die nächste Prüfung, ohne die App zu öffnen.`,
-        w_p1_t:`Live Activity`, w_p1_d:`Während eines Sprints läuft der Timer in der Dynamic Island und auf dem Sperrbildschirm weiter.`,
-        w_p2_t:`Dein Thema kommt mit`, w_p2_d:`Widgets übernehmen die Akzentfarbe, die du in der App gewählt hast.`,
-        g7_t:`Prüfungs-Countdown`, g7_d:`Füge jede Prüfung hinzu und sieh die verbleibenden Tage auf Start- und Sperrbildschirm.`,
-        g8_t:`Serien-Schutz`, g8_d:`Einfrier-Token und die Ein-Tages-Reparatur verhindern, dass ein voller Tag deine Serie beendet.`,
-        g9_t:`Bestenliste und 20 Erfolge`, g9_d:`Miss dich bei Lernminuten pro Woche, Monat und insgesamt und bei deiner Serie. Nach deiner dritten Sitzung nehmen wir dich mit einem zufälligen Namen auf; du kannst ihn ändern oder austreten. Namen kannst du melden oder blockieren.`,
-        g10_t:`Meine Bibliothek`, g10_d:`Trag die Bücher ein, die du liest, halte nach einer Session die Seiten fest und sieh jedes Buch voller werden.`,
-        g11_t:`Plan für heute`, g11_d:`Leg fest, wie viele Sprints du pro Fach schaffen willst, und sieh den Tag beim Arbeiten voller werden. In Plan siehst du deine Woche, verschiebst eine verpasste Aufgabe auf einen anderen Tag und verwaltest Prüfungen und Erinnerungen.`,
-        g12_t:`Sitzungen mit Prüfungsbezug`, g12_d:`Verknüpf eine Session mit einer Prüfung und sieh, wie viele Stunden hineingeflossen sind. Beendete Sessions können auch in Apple Kalender wandern.`,
-        g13_t:`In einer Minute eingerichtet`, g13_d:`Sag, wofür du lernst, und die App schlägt dir Fächer, ein Tagesziel und einen Prüfungs-Countdown vor. Alles lässt sich später ändern.`,
-        g14_t:`Jede Einstellung finden`, g14_d:`Die Einstellungen haben ein Suchfeld und Kurzbefehle für die Zeilen, die du am häufigsten öffnest. Nichts liegt drei Tipps tief vergraben.`,
-        g15_t:`Fokus-Schild`, g15_d:`Wähle die Apps, die dich wegziehen. Sie bleiben zu, solange eine Sitzung läuft. Du kannst ihn jederzeit ausschalten, und die Liste bleibt auf deinem Handy.`,
-        g16_t:`Siri in sieben Sprachen`, g16_d:`Bitte Siri, einen Sprint zu starten: auf Deutsch, Englisch, Türkisch, Spanisch, Französisch, Russisch oder Portugiesisch.`,
-        r_eyebrow:`Aus dem App Store und von Google Play`, r_title:`Lernbegleiter statt Pflicht`,
-        q1:`„In der ersten Woche habe ich gesehen, wie sich mein Lernpensum verdoppelt hat."`, q1_role:`App-Store-Rezension`, play_role:`Google-Play-Rezension`,
-        q2:`„Die App ist wirklich schön und praktisch geworden, und das Eulen-Maskottchen ist zuckersüß."`, q2_role:`App-Store-Rezension`,
-        q3:`„Zu sehen, wie viel man gearbeitet hat, steigert die Leistung. Die Motivationssprüche spornen zusätzlich an."`, q3_role:`App-Store-Rezension`,
-        cta_title:`Mach aus verstreuten Stunden fokussierte Sprints`, cta_sub:`Study Sprint Timer gibt es im App Store und bei Google Play. Einfach, offline und fürs Fokussieren gemacht.`, cta_btn:APPLE_IC+`Jetzt im App Store laden`, cta_btn_play:PLAY_IC+`Jetzt bei Google Play laden`,
-        ft_desc:`Fokus, Pomodoro & Serien, ein einfacher, offline Lern-Timer für den Alltag.`, ft_badge:`Version 1.6 ist da`,
-        ft_productH:`Produkt`, ft_supportH:`Support`, ft_legalH:`Rechtliches`,
-        ft_features:`Funktionen`, ft_how:`So funktioniert's`, ft_reviews:`Bewertungen`, ft_help:`Hilfe-Center`, ft_contact:`Kontakt`, ft_privacy:`Datenschutz`, ft_terms:`Nutzungsbedingungen`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Lesemodus`,
-        plat_ios:`Nur iOS`,
-        rd_t:`Study Sprint kann jetzt deine Lese-App sein.`,
-        rd_d:`Sag beim Einrichten, dass du mehr lesen willst, und die App richtet sich danach: dein aktuelles Buch auf dem Startbildschirm, Seiten statt Lernvokabular.`,
-        rd_p1_t:`Session mit einem Buch starten`,
-        rd_p1_d:`Wenn du willst, mit einem Seitenziel; die Zusammenfassung zeigt, wie weit du gekommen bist.`,
-        rd_p2_t:`Verbleibende Lesezeit`,
-        rd_p2_d:`Der Startbildschirm schätzt aus deinem eigenen Tempo, wie viel Lesezeit dein Buch noch hat.`,
-        rd_p3_t:`Ein Jahresziel für Bücher`,
-        rd_p3_d:`Setz es in der Bibliothek und sieh zu, wie es sich füllt.`,
-        s2_t:`Die Apps, die dich wegziehen, bleiben zu, während du arbeitest.`,
-        s2_p1_t:`Wirkt auch beim Lesen`,
-        s2_p1_d:`Derselbe Schild ist in einer Buch-Session an, falls Instagram ruft.`,
-        s3_t:`40 Themes auf einem Bildschirm, live in der Vorschau.`,
-        s5_t:`Ein Grund, morgen wieder aufzumachen.`,
-        s6_t:`Sieh, wie viele Stunden in jede Prüfung geflossen sind.`,
-        mo_e:`Außerdem in der App`,
-        mo_t:`Kleinigkeiten, die du wirklich jeden Tag nutzt.`,
-        mo_d:`Neun weitere Dinge, die in einer normalen Woche vorkommen.`,
-        alt_home:`Startbildschirm: Tagesziel-Ring, aktuelle Serie und der Plan für heute`,
-        alt_reading:`Startbildschirm im Lesemodus mit aktuellem Buch, Seitenfortschritt und verbleibender Lesezeit`,
-        alt_shield:`Einstellungen des Fokus-Schilds mit der Liste gesperrter Apps`,
-        alt_studio:`Aussehen-Studio mit Theme-Palette und Live-Vorschau`,
-        alt_sounds:`Mixer für Fokus-Sounds mit Regen, Cafe und Weltraum`,
-        alt_owl:`Das Zimmer der Lern-Eule mit Münzen, Erfolgen und Shop`,
-        alt_exam:`Prüfungs-Countdown mit den eingetragenen Prüfungen und den verbleibenden Tagen`,
-        alt_widgets:`Startbildschirm mit den Study-Sprint-Widgets: Serie, Prüfungs-Countdown und Schnellstart`
-      },
-      es: {
-        n_note:`Las notas netas de LGS ahora restan una respuesta correcta por cada 3 incorrectas.`, alt_village:`Pantalla de la aldea con la sala del búho, el proyecto actual y las tareas`, alt_focus:`Pantalla de enfoque de noche con el temporizador en marcha`, alt_leaderboard:`Clasificación semanal de enfoque con el podio y tu puesto`,
-        pr_t:`Escena de habitación`, pr_d:`Con Premium, detrás de la pantalla de concentración hay una escena de habitación que sigue la hora del día.`, cs_t:`Colecciones cosméticas`, cs_d:`En la Tienda están Estilo Campus, Pastel y Urbano.`,
-        st_e:`De la página de la tienda`, st_t:`Toda la app en diez pantallas.`,
-        v16:`Versión 1.6.8`, new_badge:`NUEVO`, n_t:`Llegan los pueblos: estudia con tu grupo.`, n_d:`Construye una plaza compartida con tus amigos y empezad a estudiar a la vez. Tu búho ya tiene casa.`, n_p1_t:`Pueblos`, n_p1_d:`Una plaza compartida con tu grupo, edificios que construís juntos y una clasificación semanal del pueblo.`, n_p2_t:`Empezar juntos`, n_p2_d:`Empieza a la vez que un amigo desde el panel de Enfoque. Sin chat, solo estudio.`, n_p3_t:`La casa de tu búho`, n_p3_d:`Salta cuando lo tocas, se estira por la mañana y duerme por la noche.`, n_p4_t:`Enfoque y aldea`, n_p4_d:`Cambia el fondo de Enfoque y consigue un sello por cada día de estudio. Las fechas de examen están listas para añadir y Mi biblioteca está en la aldea.`, 
-        d_eyebrow:`En movimiento`, d_title:`La app, funcionando de verdad`, d_sub:`Clips cortos grabados directamente de la app. Sin maquetas ni montajes.`, d1_t:`Un sprint en marcha`, d1_d:`El círculo se llena con los minutos y tu búho espera abajo.`, d2_t:`Temas con vista previa en vivo`, d2_d:`Elige un color y el teléfono de arriba te lo muestra antes de aplicarlo.`, d3_t:`Sonidos que puedes mezclar`, d3_d:`Pon lluvia sobre un fuego y ajusta el volumen de cada uno.`,
-        rs_label:`reseñas de App Store y Google Play`,
-        nav_home:`Inicio`, nav_features:`Funciones`, nav_reviews:`Opiniones`, nav_support:`Soporte`, nav_help:`Ayuda`,
-        hero_sub:`Vence la procrastinación con sesiones de estudio enfocadas. Pon un temporizador, crea rachas diarias y mantén la motivación, funciona sin conexión, sin cuenta.`,
-        hero_cta1:APPLE_IC+`Descargar en la App Store`, hero_cta_play:PLAY_IC+`Descargar en Google Play`, hero_cta2:`Ver funciones`,
-        p_eyebrow:`El reto`, p_title:`Estudiar sin estructura se hace difícil`,
-        p_sub:`La concentración se pierde fácil y cuesta recuperarla. La mayoría de apps son recargadas, solo en línea o simplemente estorban.`,
-        p1_t:`Distracciones sin fin`, p1_d:`Las notificaciones y las pestañas abiertas roban tu atención en cuanto te sientas a estudiar.`,
-        p2_t:`Motivación perdida`, p2_d:`Sin progreso visible, es difícil mantener la constancia día tras día.`,
-        p3_t:`Herramientas complejas`, p3_d:`Muchas apps se sienten pesadas y clínicas, convirtiendo una simple sesión en una carga.`,
-        f_eyebrow:`Inteligente y simple`, f_title:`Todo lo que necesitas para concentrarte`,
-        f_sub:`Un temporizador limpio y sin distracciones que convierte horas dispersas en sprints enfocados, una sesión a la vez.`,
-        f1_t:`Sprints enfocados`, f1_d:`Elige 20, 40 o una duración personalizada y empieza al instante sin distracciones.`,
-        f2_t:`Flujo Pomodoro`, f2_d:`Ciclos probados de enfoque/descanso mantienen tu mente fresca en sesiones largas.`,
-        f3_t:`Recordatorios suaves`, f3_d:`Recordatorios inteligentes te ayudan a no perder ninguna sesión.`,
-        f4_t:`Sonidos de enfoque`, f4_d:`Mezcla ambientes HD de naturaleza (lluvia, café, espacio) mientras estudias.`,
-        g_eyebrow:`Funciones inteligentes`, g_title:`Diseñada para estudiar a diario con simplicidad`,
-        g_sub:`Cada función te guía con suavidad, convierte el tiempo de estudio en progreso claro y un hábito que perdura.`,
-        g1_t:`Rachas diarias`, g1_d:`Crea un hábito de estudio duradero. Mira crecer tu racha día a día.`,
-        g2_t:`Estudio de apariencia`, g2_d:`40 temas, la esfera del temporizador y el efecto en una pantalla, con vista previa en vivo. Nada cambia hasta que tocas Listo, y el icono adopta tu color.`,
-        g3_t:`Perspectivas de progreso`, g3_d:`Ve tus sesiones completadas y rachas de un vistazo para mantener la motivación.`,
-        g4_t:`Funciona sin conexión`, g4_d:`Sin registro ni contraseña. El temporizador, las estadísticas y la racha funcionan sin conexión, y tus sesiones de estudio se quedan en tu teléfono.`,
-        g5_t:`Tu búho de estudio`, g5_d:`Gana monedas al estudiar, desbloquea salas, atuendos y logros para tu búho.`,
-        g6_t:`Watch y iPad`, g6_d:`Inicia sprints desde tu muñeca con la app de Apple Watch, ahora con soporte completo para iPad.`,
-        g17_t:`Widgets y Live Activity`, g17_d:`Pon tu racha, una cuenta atrás de examen o el inicio con un toque en la pantalla de inicio o la de bloqueo.`,
-        s7_t:`Tu racha y tu próximo examen, sin abrir la app.`,
-        w_p1_t:`Live Activity`, w_p1_d:`Mientras corre un sprint, el temporizador sigue en la Dynamic Island y en la pantalla bloqueada.`,
-        w_p2_t:`Tu tema va contigo`, w_p2_d:`Los widgets usan el color de acento que elegiste en la app.`,
-        g7_t:`Cuenta atrás de exámenes`, g7_d:`Añade cada examen que preparas y ve los días restantes en la pantalla de inicio y la de bloqueo.`,
-        g8_t:`Red de seguridad para tu racha`, g8_d:`Los tokens de congelación y la reparación de un día evitan que un día ocupado rompa tu racha.`,
-        g9_t:`Clasificación y 20 logros`, g9_d:`Compite por tus minutos de enfoque de la semana, del mes y totales y por tu racha. Después de tu tercera sesión te añadimos con un nombre aleatorio; puedes cambiarlo o salir. Puedes denunciar o bloquear un nombre.`,
-        g10_t:`Mi biblioteca`, g10_d:`Añade los libros que estás leyendo, anota las páginas al terminar una sesión y ve cómo se van llenando.`,
-        g11_t:`Plan de hoy`, g11_d:`Decide cuántos sprints quieres por asignatura y mira cómo se completa el día mientras trabajas. En Plan ves tu semana, mueves una tarea que se te pasó a otro día y guardas tus exámenes y recordatorios.`,
-        g12_t:`Sesiones ligadas a un examen`, g12_d:`Vincula una sesión a un examen y consulta cuántas horas le has dedicado. Las sesiones terminadas también pueden ir a Calendario de Apple.`,
-        g13_t:`Configúrala en un minuto`, g13_d:`Di por qué estudias y la app te propone tus asignaturas, una meta diaria y una cuenta atrás para el examen. Todo se puede cambiar después.`,
-        g14_t:`Encuentra cualquier ajuste`, g14_d:`Ajustes tiene un campo de búsqueda y accesos directos a las filas que más abres. Nada queda enterrado a tres toques.`,
-        g15_t:`Escudo de enfoque`, g15_d:`Elige las apps que te apartan y quedarán cerradas mientras dura la sesión. Puedes desactivarlo cuando quieras y la lista se queda en tu teléfono.`,
-        g16_t:`Siri en siete idiomas`, g16_d:`Pídele a Siri que inicie un sprint en español, inglés, turco, alemán, francés, ruso o portugués.`,
-        r_eyebrow:`Del App Store y Google Play`, r_title:`Compañeros de estudio, no tareas`,
-        q1:`"En la primera semana de uso vi que mi rendimiento al estudiar se duplicaba."`, q1_role:`Reseña de App Store`, play_role:`Reseña de Google Play`,
-        q2:`"La app quedó muy bonita y práctica, y la mascota búho es adorable."`, q2_role:`Reseña de App Store`,
-        q3:`"Ver cuánto has trabajado aumenta el rendimiento. Las frases de motivación también animan a seguir."`, q3_role:`Reseña de App Store`,
-        cta_title:`Convierte horas dispersas en sprints enfocados`, cta_sub:`Study Sprint Timer está en la App Store y en Google Play. Simple, sin conexión y hecho para ayudarte a concentrarte.`, cta_btn:APPLE_IC+`Descargar en la App Store`, cta_btn_play:PLAY_IC+`Descargar en Google Play`,
-        ft_desc:`Enfoque, Pomodoro y rachas, un temporizador de estudio simple y sin conexión para el día a día.`, ft_badge:`Ya está la versión 1.6`,
-        ft_productH:`Producto`, ft_supportH:`Soporte`, ft_legalH:`Legal`,
-        ft_features:`Funciones`, ft_how:`Cómo funciona`, ft_reviews:`Opiniones`, ft_help:`Centro de ayuda`, ft_contact:`Contáctanos`, ft_privacy:`Política de privacidad`, ft_terms:`Términos del servicio`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Modo lectura`,
-        plat_ios:`Solo iOS`,
-        rd_t:`Study Sprint ya puede ser tu app de lectura.`,
-        rd_d:`Dile en la configuración que vienes a leer más libros y la app entera se adapta: tu libro actual en la pantalla de inicio, páginas en lugar de jerga de estudio.`,
-        rd_p1_t:`Empieza una sesión con un libro`,
-        rd_p1_d:`Si quieres, con una meta de páginas; el resumen te dice hasta dónde llegaste.`,
-        rd_p2_t:`Tiempo de lectura restante`,
-        rd_p2_d:`La pantalla de inicio calcula cuánto tiempo de lectura le queda a tu libro, según tu propio ritmo.`,
-        rd_p3_t:`Una meta anual de libros`,
-        rd_p3_d:`Ponla en la Biblioteca y mírala llenarse.`,
-        s2_t:`Las apps que te distraen quedan cerradas mientras trabajas.`,
-        s2_p1_t:`También funciona mientras lees`,
-        s2_p1_d:`El mismo escudo está activo en una sesión de lectura, por si Instagram insiste.`,
-        s3_t:`40 temas en una pantalla, con vista previa en vivo.`,
-        s5_t:`Una razón para volver mañana.`,
-        s6_t:`Mira cuántas horas fueron a cada examen.`,
-        mo_e:`También en la app`,
-        mo_t:`Cosas pequeñas que de verdad usas cada día.`,
-        mo_d:`Nueve cosas más que aparecen en una semana normal.`,
-        alt_home:`Pantalla de inicio: anillo de meta diaria, racha actual y plan de hoy`,
-        alt_reading:`Pantalla de inicio en modo lectura con el libro actual, el progreso de páginas y el tiempo de lectura restante`,
-        alt_shield:`Ajustes del Escudo de enfoque con la lista de apps bloqueadas`,
-        alt_studio:`Estudio de apariencia con la paleta de temas y vista previa en vivo`,
-        alt_sounds:`Mezclador de sonidos de enfoque con lluvia, cafe y espacio profundo`,
-        alt_owl:`La habitación del búho de estudio con monedas, logros y tienda`,
-        alt_exam:`Pantalla de cuenta atrás con los exámenes añadidos y los días que quedan`,
-        alt_widgets:`Pantalla de inicio con los widgets de Study Sprint: racha, cuenta atrás de examen e inicio rápido`
-      },
-      fr: {
-        n_note:`Les notes nettes du LGS retirent désormais une bonne réponse pour 3 mauvaises.`, alt_village:`Écran du village avec la pièce du hibou, le projet en cours et les tâches`, alt_focus:`Écran de concentration de nuit, minuteur en cours`, alt_leaderboard:`Classement hebdomadaire de focus avec le podium et ta place`,
-        pr_t:`Scène de pièce`, pr_d:`Avec Premium, une scène de pièce suit l’heure de la journée derrière l’écran de concentration.`, cs_t:`Collections cosmétiques`, cs_d:`La Boutique propose Style Campus, Pastel et Street.`,
-        st_e:`Depuis la page de l’App Store`, st_t:`Toute l’app en dix écrans.`,
-        v16:`Version 1.6.8`, new_badge:`NOUVEAU`, n_t:`Les bourgs arrivent : révise avec ton groupe.`, n_d:`Construis une place commune avec tes amis et commencez à réviser en même temps. Ton hibou a aussi une maison.`, n_p1_t:`Bourgs`, n_p1_d:`Une place commune avec ton groupe, des bâtiments que vous construisez ensemble et un classement hebdomadaire du bourg.`, n_p2_t:`Commencer ensemble`, n_p2_d:`Commence en même temps qu'un ami depuis le panneau de Concentration. Pas de chat, juste des révisions.`, n_p3_t:`La maison de ton hibou`, n_p3_d:`Il sautille quand tu le touches, s'étire le matin et dort la nuit.`, n_p4_t:`Concentration et village`, n_p4_d:`Change le fond de Concentration et obtiens un tampon pour chaque jour de révision. Les dates d'examen sont prêtes à ajouter et Ma bibliothèque est au village.`, 
-        d_eyebrow:`En mouvement`, d_title:`L'appli, vraiment en marche`, d_sub:`De courts extraits enregistrés directement depuis l'appli. Sans maquette ni montage.`, d1_t:`Une session en cours`, d1_d:`Le cadran se remplit au fil des minutes et votre hibou attend en bas.`, d2_t:`Les thèmes en aperçu direct`, d2_d:`Choisissez une couleur : le téléphone du haut vous la montre avant validation.`, d3_t:`Des sons à mélanger`, d3_d:`Posez la pluie sur un feu et réglez le volume de chacun.`,
-        rs_label:`avis App Store et Google Play`,
-        nav_home:`Accueil`, nav_features:`Fonctionnalités`, nav_reviews:`Avis`, nav_support:`Support`, nav_help:`Aide`,
-        hero_sub:`Vainquez la procrastination avec des sessions d'étude concentrées. Lancez un minuteur, bâtissez des séries quotidiennes et restez motivé, fonctionne hors ligne, sans compte.`,
-        hero_cta1:APPLE_IC+`Télécharger sur l'App Store`, hero_cta_play:PLAY_IC+`Télécharger sur Google Play`, hero_cta2:`Voir les fonctionnalités`,
-        p_eyebrow:`Le défi`, p_title:`Étudier sans structure, c'est difficile`,
-        p_sub:`La concentration se perd vite et se reconstruit mal. La plupart des outils sont surchargés, uniquement en ligne ou tout simplement gênants.`,
-        p1_t:`Distractions sans fin`, p1_d:`Notifications et onglets ouverts détournent votre attention dès que vous vous asseyez.`,
-        p2_t:`Motivation perdue`, p2_d:`Sans progrès visible, difficile de rester régulier jour après jour.`,
-        p3_t:`Outils complexes`, p3_d:`Beaucoup d'applis semblent lourdes et cliniques, transformant une simple session en corvée.`,
-        f_eyebrow:`Malin & simple`, f_title:`Tout ce qu'il faut pour se concentrer`,
-        f_sub:`Un minuteur épuré et sans distraction qui transforme des heures éparpillées en sprints concentrés, une session à la fois.`,
-        f1_t:`Sprints concentrés`, f1_d:`Choisissez 20, 40 ou une durée personnalisée et démarrez aussitôt sans distraction.`,
-        f2_t:`Flux Pomodoro`, f2_d:`Des cycles concentration/pause éprouvés gardent l'esprit frais sur les longues sessions.`,
-        f3_t:`Rappels bienveillants`, f3_d:`Des rappels d'étude malins vous évitent de manquer une session.`,
-        f4_t:`Sons de concentration`, f4_d:`Mixez des ambiances nature en HD (pluie, café, espace) pendant que vous étudiez.`,
-        g_eyebrow:`Fonctions malines`, g_title:`Conçue pour une étude quotidienne simple`,
-        g_sub:`Chaque fonction vous guide en douceur, elle transforme le temps d'étude en progrès clair et en habitude durable.`,
-        g1_t:`Séries quotidiennes`, g1_d:`Installez une habitude d'étude durable. Regardez votre série grandir jour après jour.`,
-        g2_t:`Studio d'apparence`, g2_d:`40 thèmes, le cadran du minuteur et l'effet sur un seul écran, avec aperçu en direct. Rien ne change tant que vous n'avez pas touché Terminé, et l'icône prend votre couleur.`,
-        g3_t:`Aperçu des progrès`, g3_d:`Voyez sessions terminées et séries d'un coup d'œil pour rester motivé.`,
-        g4_t:`Fonctionne hors ligne`, g4_d:`Ni inscription ni mot de passe. Le minuteur, les statistiques et la série marchent sans connexion, et vos sessions d'étude restent sur votre téléphone.`,
-        g5_t:`Votre chouette d'étude`, g5_d:`Gagnez des pièces en étudiant, débloquez salles, tenues et succès pour votre chouette.`,
-        g6_t:`Watch et iPad`, g6_d:`Lancez des sprints depuis votre poignet avec l'app Apple Watch, désormais avec prise en charge complète de l'iPad.`,
-        g17_t:`Widgets et Live Activity`, g17_d:`Placez votre série, un compte à rebours d'examen ou le démarrage en un geste sur l'écran d'accueil ou l'écran verrouillé.`,
-        s7_t:`Votre série et votre prochain examen, sans ouvrir l'app.`,
-        w_p1_t:`Live Activity`, w_p1_d:`Pendant un sprint, le minuteur continue dans la Dynamic Island et sur l'écran verrouillé.`,
-        w_p2_t:`Votre thème suit`, w_p2_d:`Les widgets reprennent la couleur d'accent choisie dans l'app.`,
-        g7_t:`Comptes à rebours d'examens`, g7_d:`Ajoutez chaque examen que vous préparez et voyez les jours restants sur l'écran d'accueil et l'écran verrouillé.`,
-        g8_t:`Filet de sécurité pour votre série`, g8_d:`Les jetons de gel et la réparation d'un jour évitent qu'une journée chargée ne brise votre série.`,
-        g9_t:`Classement et 20 succès`, g9_d:`Mesurez-vous sur vos minutes de concentration de la semaine, du mois et au total, et sur votre série. Après votre troisième session, nous vous ajoutons sous un nom aléatoire ; vous pouvez le changer ou quitter le classement. Vous pouvez signaler ou bloquer un nom.`,
-        g10_t:`Ma bibliothèque`, g10_d:`Ajoutez les livres que vous lisez, notez les pages après une session et voyez chacun se remplir.`,
-        g11_t:`Plan du jour`, g11_d:`Choisissez combien de sprints vous voulez par matière, puis regardez la journée se remplir. Dans Plan, vous voyez votre semaine, déplacez une tâche manquée vers un autre jour et gérez vos examens et vos rappels.`,
-        g12_t:`Sessions liées à un examen`, g12_d:`Reliez une session à un examen et voyez combien d'heures vous y avez consacrées. Les sessions terminées peuvent aussi rejoindre Calendrier Apple.`,
-        g13_t:`Configurée en une minute`, g13_d:`Dites pourquoi vous révisez et l'app vous propose vos matières, un objectif quotidien et un compte à rebours d'examen. Tout reste modifiable ensuite.`,
-        g14_t:`Trouvez n'importe quel réglage`, g14_d:`Les Réglages ont un champ de recherche et des raccourcis vers les lignes que vous ouvrez le plus. Rien n'est enfoui à trois touches.`,
-        g15_t:`Bouclier de concentration`, g15_d:`Choisissez les apps qui vous détournent : elles restent fermées pendant la session. Vous pouvez le désactiver quand vous voulez et la liste ne quitte pas votre téléphone.`,
-        g16_t:`Siri en sept langues`, g16_d:`Demandez à Siri de lancer un sprint en français, anglais, turc, allemand, espagnol, russe ou portugais.`,
-        r_eyebrow:`Depuis l'App Store et Google Play`, r_title:`Des compagnons d'étude, pas des corvées`,
-        q1:`« Dès la première semaine, j'ai vu mon rendement de travail doubler. »`, q1_role:`Avis App Store`, play_role:`Avis Google Play`,
-        q2:`« L'appli est vraiment réussie et pratique, et la mascotte hibou est adorable. »`, q2_role:`Avis App Store`,
-        q3:`« Voir combien vous avez travaillé augmente le rendement. Les phrases de motivation donnent envie de continuer. »`, q3_role:`Avis App Store`,
-        cta_title:`Transformez des heures éparpillées en sprints concentrés`, cta_sub:`Study Sprint Timer est sur l'App Store et Google Play. Simple, hors ligne et conçu pour vous aider à vous concentrer.`, cta_btn:APPLE_IC+`Télécharger sur l'App Store`, cta_btn_play:PLAY_IC+`Télécharger sur Google Play`,
-        ft_desc:`Concentration, Pomodoro & séries, un minuteur d'étude simple et hors ligne pour tous les jours.`, ft_badge:`La version 1.6 est sortie`,
-        ft_productH:`Produit`, ft_supportH:`Support`, ft_legalH:`Légal`,
-        ft_features:`Fonctionnalités`, ft_how:`Comment ça marche`, ft_reviews:`Avis`, ft_help:`Centre d'aide`, ft_contact:`Nous contacter`, ft_privacy:`Politique de confidentialité`, ft_terms:`Conditions d'utilisation`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Mode lecture`,
-        plat_ios:`iOS uniquement`,
-        rd_t:`Study Sprint peut maintenant être ton app de lecture.`,
-        rd_d:`Dis à la configuration que tu viens lire plus de livres et toute l'app suit : ton livre en cours sur l'écran d'accueil, des pages au lieu du vocabulaire scolaire.`,
-        rd_p1_t:`Lance une session avec un livre`,
-        rd_p1_d:`Avec un objectif de pages si tu veux ; le résumé montre le chemin parcouru.`,
-        rd_p2_t:`Temps de lecture restant`,
-        rd_p2_d:`L'écran d'accueil estime le temps de lecture qu'il reste à ton livre, d'après ton propre rythme.`,
-        rd_p3_t:`Un objectif annuel de livres`,
-        rd_p3_d:`Fixe-le dans la Bibliothèque et regarde-le se remplir.`,
-        s2_t:`Les apps qui t'attirent restent fermées pendant que tu travailles.`,
-        s2_p1_t:`Ça marche aussi pendant la lecture`,
-        s2_p1_d:`Le même bouclier est actif pendant une session de lecture, si Instagram insiste.`,
-        s3_t:`40 thèmes sur un écran, en aperçu direct.`,
-        s5_t:`Une raison de revenir demain.`,
-        s6_t:`Vois combien d'heures sont allées à chaque examen.`,
-        mo_e:`Aussi dans l'app`,
-        mo_t:`De petites choses que tu utilises vraiment tous les jours.`,
-        mo_d:`Neuf autres choses qui reviennent dans une semaine normale.`,
-        alt_home:`Écran d'accueil : anneau d'objectif quotidien, série en cours et plan du jour`,
-        alt_reading:`Écran d'accueil en mode lecture avec le livre en cours, la progression des pages et le temps de lecture restant`,
-        alt_shield:`Réglages du Bouclier de concentration avec la liste des apps bloquées`,
-        alt_studio:`Studio d'apparence avec la palette de thèmes et l'aperçu direct`,
-        alt_sounds:`Mixeur de sons de concentration avec pluie, cafe et espace profond`,
-        alt_owl:`La chambre de la chouette d'étude avec pièces, succès et boutique`,
-        alt_exam:`Écran de compte à rebours listant les examens et les jours restants`,
-        alt_widgets:`Écran d'accueil avec les widgets Study Sprint : série, compte à rebours d'examen et démarrage rapide`
-      },
-      ru: {
-        n_note:`В баллах LGS теперь 3 неверных ответа отнимают 1 верный.`, alt_village:`Экран деревни: комната совы, текущий проект и задания`, alt_focus:`Экран фокуса ночью с запущенным таймером`, alt_leaderboard:`Недельный рейтинг фокуса: пьедестал и твоё место`,
-        pr_t:`Сцена комнаты`, pr_d:`В Premium за экраном фокуса появилась сцена комнаты, которая меняется вместе со временем суток.`, cs_t:`Косметические коллекции`, cs_d:`В Магазине есть Кампусный стиль, «Пастель» и «Улица».`,
-        st_e:`Со страницы в магазине`, st_t:`Всё приложение на десяти экранах.`,
-        v16:`Версия 1.6.8`, new_badge:`НОВОЕ`, n_t:`Появились городки: учись вместе с группой.`, n_d:`Постройте с друзьями общую площадь и начинайте заниматься одновременно. А у совы теперь есть дом.`, n_p1_t:`Городки`, n_p1_d:`Общая площадь с твоей группой, здания, которые вы строите вместе, и еженедельный рейтинг городка.`, n_p2_t:`Начать вместе`, n_p2_d:`Начинай одновременно с другом через панель в Фокусе. Без чата, только учёба.`, n_p3_t:`Дом совы`, n_p3_d:`Она подпрыгивает от касания, потягивается утром и спит ночью.`, n_p4_t:`Фокус и деревня`, n_p4_d:`Меняй фон Фокуса и получай штамп за каждый день учёбы. Даты экзаменов готовы к добавлению, а Моя библиотека теперь в деревне.`, 
-        d_eyebrow:`В движении`, d_title:`Приложение в действии`, d_sub:`Короткие записи прямо из приложения. Без макетов и монтажа.`, d1_t:`Отрезок в процессе`, d1_d:`Круг заполняется минута за минутой, а сова ждёт внизу.`, d2_t:`Темы с живым предпросмотром`, d2_d:`Выберите цвет: телефон сверху покажет его ещё до применения.`, d3_t:`Звуки можно смешивать`, d3_d:`Наложите дождь на огонь и задайте каждому свою громкость.`,
-        rs_label:`отзывов в App Store и Google Play`,
-        nav_home:`Главная`, nav_features:`Функции`, nav_reviews:`Отзывы`, nav_support:`Поддержка`, nav_help:`Помощь`,
-        hero_sub:`Победите прокрастинацию с помощью сфокусированных учебных сессий. Ставьте таймер, набирайте ежедневные серии и оставайтесь мотивированными, работает офлайн, без аккаунта.`,
-        hero_cta1:APPLE_IC+`Загрузить в App Store`, hero_cta_play:PLAY_IC+`Загрузить в Google Play`, hero_cta2:`Смотреть функции`,
-        p_eyebrow:`Проблема`, p_title:`Учиться без структуры тяжело`,
-        p_sub:`Концентрацию легко потерять и трудно восстановить. Большинство инструментов перегружены, работают только онлайн или просто мешают.`,
-        p1_t:`Бесконечные отвлечения`, p1_d:`Уведомления и открытые вкладки крадут внимание, как только вы садитесь за учёбу.`,
-        p2_t:`Потеря мотивации`, p2_d:`Без видимого прогресса трудно сохранять постоянство день за днём.`,
-        p3_t:`Сложные инструменты`, p3_d:`Многие приложения кажутся тяжёлыми и клиническими, превращая простую сессию в обузу.`,
-        f_eyebrow:`Умно и просто`, f_title:`Всё, что нужно для фокуса`,
-        f_sub:`Чистый таймер без отвлечений, который превращает разрозненные часы в сфокусированные спринты, по одной сессии за раз.`,
-        f1_t:`Сфокусированные спринты`, f1_d:`Выберите 20, 40 минут или свою длительность и мгновенно начните сессию без отвлечений.`,
-        f2_t:`Поток Pomodoro`, f2_d:`Проверенные циклы фокус/перерыв сохраняют ясность ума в долгих сессиях.`,
-        f3_t:`Мягкие напоминания`, f3_d:`Умные напоминания об учёбе помогают не пропустить сессию.`,
-        f4_t:`Звуки фокуса`, f4_d:`Смешивайте HD-эмбиенты природы (дождь, кафе, космос) пока занимаетесь.`,
-        g_eyebrow:`Умные функции`, g_title:`Создано для простой ежедневной учёбы`,
-        g_sub:`Каждая функция мягко направляет вас, превращает время учёбы в понятный прогресс и стойкую привычку.`,
-        g1_t:`Ежедневные серии`, g1_d:`Формируйте стойкую привычку к учёбе. Наблюдайте, как растёт ваша серия день за днём.`,
-        g2_t:`Студия оформления`, g2_d:`40 тем, циферблат таймера и эффект на одном экране, с живым предпросмотром. Ничего не меняется, пока ты не нажмёшь «Готово», а иконка подхватывает выбранный цвет.`,
-        g3_t:`Обзор прогресса`, g3_d:`Видите завершённые сессии и серии с одного взгляда, чтобы оставаться мотивированными.`,
-        g4_t:`Работает офлайн`, g4_d:`Без регистрации и пароля. Таймер, статистика и серия работают без интернета, а ваши учебные сессии остаются на телефоне.`,
-        g5_t:`Ваша учебная сова`, g5_d:`Зарабатывайте монеты за учёбу, открывайте комнаты, наряды и достижения для совы.`,
-        g6_t:`Watch и iPad`, g6_d:`Запускайте спринты с запястья через приложение для Apple Watch, теперь с полной поддержкой iPad.`,
-        g17_t:`Виджеты и Live Activity`, g17_d:`Разместите серию, обратный отсчёт до экзамена или запуск в одно касание на главном экране или экране блокировки.`,
-        s7_t:`Серия и ближайший экзамен, не открывая приложение.`,
-        w_p1_t:`Live Activity`, w_p1_d:`Во время спринта таймер продолжает идти в Dynamic Island и на экране блокировки.`,
-        w_p2_t:`Тема переезжает с вами`, w_p2_d:`Виджеты используют акцентный цвет, выбранный в приложении.`,
-        g7_t:`Обратный отсчёт до экзаменов`, g7_d:`Добавьте каждый экзамен и следите за оставшимися днями на главном экране и экране блокировки.`,
-        g8_t:`Защита серии`, g8_d:`Жетоны заморозки и восстановление пропущенного дня не дадут загруженному дню оборвать вашу серию.`,
-        g9_t:`Рейтинг и 20 достижений`, g9_d:`Соревнуйся по минутам фокуса за неделю, месяц и всё время и по серии. После третьего занятия мы добавляем тебя под случайным именем; его можно сменить, а из рейтинга можно выйти. На имя можно пожаловаться или заблокировать его.`,
-        g10_t:`Моя библиотека`, g10_d:`Добавляйте книги, которые читаете, отмечайте страницы после сессии и следите, как каждая заполняется.`,
-        g11_t:`План на день`, g11_d:`Задайте, сколько спринтов хотите по каждому предмету, и наблюдайте, как день заполняется. В Плане видна вся неделя: пропущенную задачу можно перенести на другой день, там же экзамены и напоминания.`,
-        g12_t:`Сессии, привязанные к экзамену`, g12_d:`Привяжите сессию к экзамену и смотрите, сколько часов на него ушло. Завершённые сессии могут уходить и в Календарь Apple.`,
-        g13_t:`Настройка за минуту`, g13_d:`Скажи, ради чего ты занимаешься, и приложение предложит предметы, дневную цель и обратный отсчёт до экзамена. Всё можно поменять позже.`,
-        g14_t:`Найди любую настройку`, g14_d:`В настройках есть поиск и быстрые ссылки на строки, которые ты открываешь чаще всего. Ничего не спрятано на три касания вглубь.`,
-        g15_t:`Щит фокуса`, g15_d:`Выбери приложения, которые уводят тебя, и они останутся закрытыми, пока идёт сессия. Отключить можно в любой момент, а список остаётся в телефоне.`,
-        g16_t:`Siri на семи языках`, g16_d:`Попроси Siri начать спринт на русском, английском, турецком, немецком, испанском, французском или португальском.`,
-        r_eyebrow:`Из App Store и Google Play`, r_title:`Спутники в учёбе, а не рутина`,
-        q1:`«За первую неделю моя продуктивность выросла вдвое.»`, q1_role:`Отзыв в App Store`, play_role:`Отзыв в Google Play`,
-        q2:`«Приложение получилось по-настоящему красивым и удобным, а совёнок-маскот очень милый.»`, q2_role:`Отзыв в App Store`,
-        q3:`«Видеть, сколько ты позанимался, повышает отдачу. Мотивирующие фразы тоже подталкивают продолжать.»`, q3_role:`Отзыв в App Store`,
-        cta_title:`Превратите разрозненные часы в сфокусированные спринты`, cta_sub:`Study Sprint Timer уже в App Store и Google Play. Просто, офлайн и создано, чтобы помочь вам сосредоточиться.`, cta_btn:APPLE_IC+`Загрузить в App Store`, cta_btn_play:PLAY_IC+`Загрузить в Google Play`,
-        ft_desc:`Фокус, Pomodoro и серии, простой офлайн-таймер для ежедневной учёбы.`, ft_badge:`Вышла версия 1.6`,
-        ft_productH:`Продукт`, ft_supportH:`Поддержка`, ft_legalH:`Правовое`,
-        ft_features:`Функции`, ft_how:`Как это работает`, ft_reviews:`Отзывы`, ft_help:`Центр помощи`, ft_contact:`Связаться`, ft_privacy:`Политика конфиденциальности`, ft_terms:`Условия использования`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Режим чтения`,
-        plat_ios:`Только iOS`,
-        rd_t:`Study Sprint теперь может быть и читательским приложением.`,
-        rd_d:`Скажи при настройке, что пришёл читать больше книг, и приложение перестроится: текущая книга на главном экране, страницы вместо учебных формулировок.`,
-        rd_p1_t:`Начинай сессию с книгой`,
-        rd_p1_d:`Если хочешь, с целью по страницам; итог покажет, сколько ты прошёл.`,
-        rd_p2_t:`Сколько чтения осталось`,
-        rd_p2_d:`Главный экран считает по твоему собственному темпу, сколько времени чтения осталось до конца книги.`,
-        rd_p3_t:`Годовая цель по книгам`,
-        rd_p3_d:`Поставь её в Библиотеке и следи, как она заполняется.`,
-        s2_t:`Приложения, которые тебя отвлекают, закрыты, пока ты работаешь.`,
-        s2_p1_t:`Работает и во время чтения`,
-        s2_p1_d:`Тот же щит включён в книжной сессии, если Instagram зовёт.`,
-        s3_t:`40 тем на одном экране, с живым превью.`,
-        s5_t:`Повод открыть приложение и завтра.`,
-        s6_t:`Смотри, сколько часов ушло на каждый экзамен.`,
-        mo_e:`Ещё в приложении`,
-        mo_t:`Мелочи, которыми ты правда пользуешься каждый день.`,
-        mo_d:`Ещё девять вещей, которые всплывают за обычную неделю.`,
-        alt_home:`Главный экран: кольцо дневной цели, текущая серия и план на сегодня`,
-        alt_reading:`Главный экран в режиме чтения: текущая книга, прогресс по страницам и оставшееся время чтения`,
-        alt_shield:`Настройки Щита фокуса со списком заблокированных приложений`,
-        alt_studio:`Студия оформления с палитрой тем и живым превью`,
-        alt_sounds:`Микшер звуков фокуса: дождь, кафе и открытый космос`,
-        alt_owl:`Комната учебной совы с монетами, достижениями и магазином`,
-        alt_exam:`Экран отсчёта до экзаменов со списком экзаменов и оставшимися днями`,
-        alt_widgets:`Главный экран с виджетами Study Sprint: серия, отсчёт до экзамена и быстрый старт`
-      },
-      pt: {
-        n_note:`As notas líquidas do LGS agora descontam uma resposta certa a cada 3 erradas.`, alt_village:`Tela da vila com o cômodo da coruja, o projeto atual e as tarefas`, alt_focus:`Tela de foco à noite com o cronômetro rodando`, alt_leaderboard:`Ranking semanal de foco com o pódio e a sua posição`,
-        pr_t:`Cena de quarto`, pr_d:`No Premium, uma cena de quarto que acompanha a hora do dia aparece atrás da tela de foco.`, cs_t:`Coleções cosméticas`, cs_d:`Na Loja estão Estilo Campus, Pastel e Urbano.`,
-        st_e:`Da página da loja`, st_t:`O app inteiro em dez telas.`,
-        v16:`Versão 1.6.8`, new_badge:`NOVO`, n_t:`Chegaram as cidadezinhas: estude com seu grupo.`, n_d:`Monte uma praça compartilhada com seus amigos e comecem a estudar ao mesmo tempo. Sua coruja também ganhou uma casa.`, n_p1_t:`Cidadezinha`, n_p1_d:`Uma praça compartilhada com seu grupo, construções que vocês fazem juntos e um ranking semanal da cidadezinha.`, n_p2_t:`Começar juntos`, n_p2_d:`Comece ao mesmo tempo que um amigo pelo painel do Foco. Sem chat, só estudo.`, n_p3_t:`A casa da sua coruja`, n_p3_d:`Ela pula quando você toca, se espreguiça de manhã e dorme à noite.`, n_p4_t:`Foco e vila`, n_p4_d:`Troque o fundo do Foco e ganhe um carimbo a cada dia de estudo. As datas de prova estão prontas para adicionar e Minha biblioteca está na vila.`, 
-        d_eyebrow:`Veja funcionando`,
-        d_title:`O app, rodando de verdade`,
-        d_sub:`Clipes curtos gravados direto do app. Sem mockup, sem edição.`,
-        d1_t:`Um sprint em andamento`,
-        d1_d:`O círculo se preenche conforme os minutos passam, e sua coruja espera embaixo.`,
-        d2_t:`Temas com prévia ao vivo`,
-        d2_d:`Escolha uma cor e o celular acima mostra antes de você confirmar.`,
-        d3_t:`Sons que dá para misturar`,
-        d3_d:`Coloque chuva por cima de uma lareira e ajuste o volume de cada uma.`,
-        rs_label:`avaliações na App Store e no Google Play`,
-        nav_home:`Início`,
-        nav_features:`Recursos`,
-        nav_reviews:`Avaliações`,
-        nav_support:`Suporte`,
-        nav_help:`Ajuda`,
-        hero_sub:`Vença a procrastinação com sessões de estudo focadas. Ligue o cronômetro, construa sequências diárias e mantenha a motivação. Funciona offline, sem conta.`,
-        hero_cta1:APPLE_IC+`Baixar na App Store`,
-        hero_cta_play:PLAY_IC+`Disponível no Google Play`,
-        hero_cta2:`Ver recursos`,
-        p_eyebrow:`O desafio`,
-        p_title:`Estudar sem estrutura é difícil`,
-        p_sub:`O foco se perde fácil e custa a voltar. A maioria dos apps de estudo é cheia de coisa, só funciona online ou simplesmente atrapalha.`,
-        p1_t:`Distração sem fim`,
-        p1_d:`Notificações e abas abertas puxam sua atenção assim que você senta para estudar.`,
-        p2_t:`Motivação perdida`,
-        p2_d:`Sem progresso visível, é difícil manter a constância dia após dia.`,
-        p3_t:`Ferramentas complicadas`,
-        p3_d:`Muitos apps são pesados e frios, e transformam uma sessão simples em obrigação.`,
-        f_eyebrow:`Esperto e simples`,
-        f_title:`Tudo que você precisa para focar`,
-        f_sub:`Um cronômetro limpo, sem distração, que transforma horas soltas em sprints focados, uma sessão de cada vez.`,
-        f1_t:`Sprints focados`,
-        f1_d:`Escolha 20, 40 ou a duração que quiser e comece na hora, sem distração.`,
-        f2_t:`Fluxo Pomodoro`,
-        f2_d:`Ciclos de foco e pausa que funcionam mantêm sua cabeça fresca em sessões longas.`,
-        f3_t:`Lembretes gentis`,
-        f3_d:`Lembretes espertos ajudam você a não perder nenhuma sessão.`,
-        f4_t:`Sons de foco`,
-        f4_d:`Misture ambientes HD de chuva, café e espaço profundo enquanto estuda.`,
-        g_eyebrow:`Recursos espertos`,
-        g_title:`Feito para estudar todo dia, sem complicação`,
-        g_sub:`Cada recurso te empurra um pouco, então o tempo de estudo vira progresso claro e um hábito que fica.`,
-        g1_t:`Sequências diárias`,
-        g1_d:`Construa um hábito de estudo que dura. Veja sua sequência crescer um dia por vez.`,
-        g2_t:`Estúdio de aparência`,
-        g2_d:`40 temas, o mostrador do cronômetro e o efeito numa tela só, com prévia ao vivo. Nada muda até você tocar em Concluir, e o ícone do app segue a cor que você escolher.`,
-        g3_t:`Visão do progresso`,
-        g3_d:`Veja num relance as sessões concluídas e as sequências para manter a motivação.`,
-        g4_t:`Funciona offline`,
-        g4_d:`Sem cadastro nem senha. O cronômetro, as estatísticas e a sequência funcionam sem conexão, e suas sessões de estudo ficam no seu celular.`,
-        g5_t:`Sua coruja de estudo`,
-        g5_d:`Ganhe moedas estudando e libere cômodos, roupas e conquistas para sua coruja.`,
-        g6_t:`Watch e iPad`,
-        g6_d:`Comece sprints do pulso com o app do Apple Watch. Suporte completo a iPad incluído.`,
-        g17_t:`Widgets e Live Activity`,
-        g17_d:`Coloque sua sequência, a contagem para a prova ou o início com um toque na tela de início ou na tela bloqueada.`,
-        s7_t:`Sua sequência e sua próxima prova, sem abrir o app.`,
-        w_p1_t:`Live Activity`,
-        w_p1_d:`Enquanto o sprint corre, o cronômetro continua na Dynamic Island e na tela bloqueada.`,
-        w_p2_t:`Seu tema vai junto`,
-        w_p2_d:`Os widgets usam a cor de destaque que você escolheu no app.`,
-        g7_t:`Contagem para as provas`,
-        g7_d:`Adicione cada prova que você está preparando e veja os dias que faltam na tela de início e na tela bloqueada.`,
-        g8_t:`Rede de proteção da sequência`,
-        g8_d:`Congelamentos e o conserto de um dia impedem que um dia corrido quebre sua sequência.`,
-        g9_t:`Ranking e 20 conquistas`,
-        g9_d:`Dispute os minutos de foco da semana, do mês e de todos os tempos e a sequência. Depois da sua terceira sessão, você entra com um nome aleatório; dá para mudar o nome ou sair. Dá para denunciar ou bloquear um nome.`,
-        g10_t:`Minha biblioteca`,
-        g10_d:`Adicione os livros que está lendo, anote as páginas depois da sessão e veja cada um se encher.`,
-        g11_t:`Plano de hoje`,
-        g11_d:`Defina quantos sprints quer por matéria e veja o dia se preencher enquanto você trabalha. No Plano você vê sua semana, passa uma tarefa perdida para outro dia e guarda suas provas e lembretes.`,
-        g12_t:`Sessões ligadas à prova`,
-        g12_d:`Ligue uma sessão a uma prova e veja quantas horas foram para ela. Sessões concluídas também podem ir para o Calendário da Apple.`,
-        g13_t:`Configure em um minuto`,
-        g13_d:`Diga por que você estuda e o app sugere suas matérias, uma meta diária e uma contagem para a prova. Dá para mudar tudo depois.`,
-        g14_t:`Ache qualquer ajuste`,
-        g14_d:`Ajustes tem campo de busca e atalhos para as linhas que você mais abre, então nada fica enterrado a três toques.`,
-        g15_t:`Escudo de foco`,
-        g15_d:`Escolha os apps que te tiram do sério e eles ficam fechados enquanto a sessão corre. Você desliga quando quiser, e a lista nunca sai do seu celular.`,
-        g16_t:`Siri em sete idiomas`,
-        g16_d:`Peça para a Siri começar um sprint em inglês, turco, alemão, espanhol, francês, russo ou português.`,
-        r_eyebrow:`Da App Store e do Google Play`,
-        r_title:`Companheiros de estudo, não tarefas`,
-        q1:`"Na primeira semana usando, vi meu rendimento nos estudos dobrar."`,
-        q1_role:`Avaliação na App Store`, play_role:`Avaliação no Google Play`,
-        q2:`"O app ficou muito bonito e prático, e a mascote coruja é uma graça."`,
-        q2_role:`Avaliação na App Store`,
-        q3:`"Ver o quanto você trabalhou aumenta o rendimento. As frases de motivação também dão gás."`,
-        q3_role:`Avaliação na App Store`,
-        cta_title:`Transforme horas soltas em sprints focados`,
-        cta_sub:`O Study Sprint Timer está na App Store e no Google Play. Simples, offline e feito para ajudar você a focar.`,
-        cta_btn:APPLE_IC+`Baixar na App Store`,
-        cta_btn_play:PLAY_IC+`Disponível no Google Play`,
-        ft_desc:`Foco, Pomodoro e sequências: um cronômetro de estudo simples e offline para o dia a dia.`,
-        ft_badge:`A versão 1.6 chegou`,
-        ft_productH:`Produto`,
-        ft_supportH:`Suporte`,
-        ft_legalH:`Jurídico`,
-        ft_features:`Recursos`,
-        ft_how:`Como funciona`,
-        ft_reviews:`Avaliações`,
-        ft_help:`Central de ajuda`,
-        ft_contact:`Fale com a gente`,
-        ft_privacy:`Política de Privacidade`,
-        ft_terms:`Termos de Serviço`,
-        ft_copy:`© 2026 Study Sprint Timer · Harun Doğdu`,
-        rd_e:`Modo leitura`,
-        plat_ios:`Só no iOS`,
-        rd_t:`O Study Sprint agora pode ser seu app de leitura.`,
-        rd_d:`Diga na configuração que você veio para ler mais livros e o app inteiro acompanha: seu livro atual na tela de início, páginas no lugar do jargão de estudo.`,
-        rd_p1_t:`Comece uma sessão com um livro`,
-        rd_p1_d:`Coloque uma meta de páginas se quiser; o resumo mostra até onde você foi.`,
-        rd_p2_t:`Tempo de leitura restante`,
-        rd_p2_d:`A tela de início estima quanto tempo de leitura falta no seu livro, com base no seu próprio ritmo.`,
-        rd_p3_t:`Uma meta anual de livros`,
-        rd_p3_d:`Defina uma na Biblioteca e veja ela se encher.`,
-        s2_t:`Os apps que te tiram do sério ficam fechados enquanto você trabalha.`,
-        s2_p1_t:`Funciona na leitura também`,
-        s2_p1_d:`O mesmo escudo fica ligado numa sessão de livro, se o Instagram insistir.`,
-        s3_t:`40 temas numa tela só, com prévia ao vivo.`,
-        s5_t:`Um motivo para voltar amanhã.`,
-        s6_t:`Veja quantas horas foram para cada prova.`,
-        mo_e:`Também no app`,
-        mo_t:`Coisas pequenas que você usa mesmo, todo dia.`,
-        mo_d:`Mais nove coisas que aparecem numa semana normal.`,
-        alt_home:`Tela de início: anel da meta diária, sequência atual e plano de hoje`,
-        alt_reading:`Tela de início no modo leitura com o livro atual, o progresso de páginas e o tempo de leitura restante`,
-        alt_shield:`Ajustes do Escudo de foco com a lista de apps bloqueados`,
-        alt_studio:`Estúdio de aparência com a paleta de temas e prévia ao vivo`,
-        alt_sounds:`Mixer de sons de foco com camadas de chuva, café e espaço profundo`,
-        alt_owl:`O cômodo da coruja de estudo com moedas, conquistas e a loja`,
-        alt_exam:`Tela de contagem regressiva listando as provas e os dias que faltam`,
-        alt_widgets:`Tela de início com os widgets do Study Sprint: sequência, contagem para a prova e início com um toque`,
-      }
-    };
-    Object.keys(I18N_EXTRA).forEach(function(l){ Object.assign(I18N[l], I18N_EXTRA[l]); });
-
-
-
-    // Not: sayfada artık <video> yok. Eski klipler (clips/) yalnız İngilizce arayüzü
-    // gösteriyordu; sayfa altı dile göre ekran görüntüsü seçtiği için kaldırıldılar.
-    // Dosyalar repoda duruyor: klipler altı dilde yeniden kaydedilirse geri gelirler.
-
-    // ——— App Store yorumları ———
-    // reviews.json'u haftalık bir GitHub Actions işi tazeliyor (scripts/fetch_reviews.py).
-    // Dosya yoksa ya da ağ yoksa HTML'de gömülü duran son kartlar olduğu gibi kalır.
-    var REVIEWS = null;
-
-    var TERRITORY = {
-      TUR:{en:'Türkiye',tr:'Türkiye',de:'Türkei',es:'Turquía',fr:'Turquie',ru:'Турция'},
-      USA:{en:'United States',tr:'ABD',de:'USA',es:'EE. UU.',fr:'États-Unis',ru:'США'},
-      GBR:{en:'United Kingdom',tr:"Birleşik Krallık",de:'Vereinigtes Königreich',es:'Reino Unido',fr:'Royaume-Uni',ru:'Великобритания'},
-      DEU:{en:'Germany',tr:'Almanya',de:'Deutschland',es:'Alemania',fr:'Allemagne',ru:'Германия'},
-      FRA:{en:'France',tr:'Fransa',de:'Frankreich',es:'Francia',fr:'France',ru:'Франция'},
-      ESP:{en:'Spain',tr:'İspanya',de:'Spanien',es:'España',fr:'Espagne',ru:'Испания'},
-      RUS:{en:'Russia',tr:'Rusya',de:'Russland',es:'Rusia',fr:'Russie',ru:'Россия'},
-      AZE:{en:'Azerbaijan',tr:'Azerbaycan',de:'Aserbaidschan',es:'Azerbaiyán',fr:'Azerbaïdjan',ru:'Азербайджан'}
-    };
-
-
-    // Puan şeridi: değerler reviews.json'dan, sayım ekrana girince başlar.
-    function fillRatingStrip(){
-      if (!REVIEWS || !REVIEWS.totalReviews) return;
-      var strip = document.getElementById('ratingStrip');
-      if (!strip) return;
-      strip.hidden = false;
-      var avgEl = document.getElementById('rsAvg'), cntEl = document.getElementById('rsCount');
-      var avg = REVIEWS.averageRating != null ? REVIEWS.averageRating : 5;
-      avgEl.textContent = avg.toFixed(1);
-      var target = REVIEWS.totalReviews, started = false;
-      function countUp(){
-        if (started) return; started = true;
-        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { cntEl.textContent = target; return; }
-        var t0 = null, dur = 900;
-        function step(ts){
-          if (!t0) t0 = ts;
-          var k = Math.min((ts - t0) / dur, 1);
-          cntEl.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
-          if (k < 1) requestAnimationFrame(step);
-        }
-        requestAnimationFrame(step);
-      }
-      if (!('IntersectionObserver' in window)) { cntEl.textContent = target; return; }
-      new IntersectionObserver(function(es, o){
-        es.forEach(function(e){ if (e.isIntersecting) { countUp(); o.disconnect(); } });
-      }, {threshold: 0.5}).observe(strip);
-    }
-
-    function renderReviews(l){
-      var d = I18N[l] || I18N.en;
-      var cards = document.querySelectorAll('.t-card');
-      if (!REVIEWS || !REVIEWS.reviews) {
-        // Yedek: gömülü metinler i18n'den gelsin
-        cards.forEach(function(card){
-          var q = card.querySelector('[data-q]'), r = card.querySelector('[data-role]');
-          if (q && d['q' + q.getAttribute('data-q')]) q.textContent = d['q' + q.getAttribute('data-q')];
-          if (r && d['q' + r.getAttribute('data-role') + '_role']) r.textContent = d['q' + r.getAttribute('data-role') + '_role'];
-        });
-        return;
-      }
-      REVIEWS.reviews.forEach(function(rev, i){
-        var card = cards[i];
-        if (!card) return;
-        var q = card.querySelector('.q');
-        var name = card.querySelector('.who b');
-        var role = card.querySelector('[data-role]');
-        var av = card.querySelector('.av');
-        if (q) q.textContent = '"' + rev.body + '"';
-        if (name) name.textContent = rev.nickname;
-        if (av) av.textContent = (rev.nickname || '?').trim().charAt(0).toUpperCase();
-        if (role) {
-          // Play yorumunda ülke yok; mağaza adı yeter.
-          var place = (TERRITORY[rev.territory] || {})[l];
-          var label = rev.store === 'play' ? (d.play_role || I18N.en.play_role) : d.q1_role;
-          role.textContent = place ? place + ' · ' + label : label;
-        }
-      });
-    }
-
-    fetch('./reviews.json', {cache:'no-cache'})
-      .then(function(r){ return r.ok ? r.json() : null; })
-      .then(function(j){
-        if (j && j.reviews && j.reviews.length) {
-          REVIEWS = j;
-          renderReviews(document.documentElement.lang || 'en');
-          fillRatingStrip();
-        }
-      })
-      .catch(function(){});
-
-    function applyLang(l){
-      var d = I18N[l] || I18N.en;
-      document.querySelectorAll('[data-i18n]').forEach(function(el){
-        var k = el.getAttribute('data-i18n');
-        if (d[k] != null) el.innerHTML = d[k];
-      });
-      document.documentElement.lang = l;
-      var code = document.getElementById('langCode');
-      if (code) code.textContent = l.toUpperCase();
-      document.querySelectorAll('.lang-menu button').forEach(function(b){ b.classList.toggle('active', b.getAttribute('data-lang') === l); });
-      try { localStorage.setItem('sst_lang', l); } catch(e){}
-      renderReviews(l);
-      // Ekran goruntusunun alt metni de cevrilir: gorseldeki arayuz zaten o dilde.
-      document.querySelectorAll('[data-i18n-alt]').forEach(function(el){
-        var k = el.getAttribute('data-i18n-alt');
-        if (d[k] != null) el.setAttribute('alt', d[k]);
-      });
-      // Gorseller dile bagli; dil degisince kaynaklarin da degismesi gerekiyor.
-      applyShots();
-    }
-
-    (function(){
-      var saved = null; try { saved = localStorage.getItem('sst_lang'); } catch(e){}
-      var nav = (navigator.language || 'en').slice(0,2).toLowerCase();
-      var init = I18N[saved] ? saved : (I18N[nav] ? nav : 'en');
-      var lang = document.getElementById('lang');
-      var btn = lang.querySelector('.lang-btn');
-      btn.addEventListener('click', function(e){ e.stopPropagation(); lang.classList.toggle('open'); });
-      document.addEventListener('click', function(){ lang.classList.remove('open'); });
-      lang.querySelectorAll('.lang-menu button').forEach(function(b){
-        b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); lang.classList.remove('open'); });
-      });
-      applyLang(init);
-    })();
-
-    // Ekran goruntuleri DILE ve TEMAYA gore secilir:
-    //   shots/<dil>/<tema>-<ekran>.webp
-    // Kaynaklar HTML'de YOK, ilk kez burada kuruluyor. Sebebi olculdu: src'yi koyu
-    // varlikla yazinca acik modu secen ziyaretci once koyu dosyalari indiriyor, sonra
-    // ayni sayida acigi (bosa trafik + goz kirpmasi). loading="lazy" bunu engellemiyor,
-    // tarayici ayristirma aninda cekiyor. Boyutlar img'de sabit, kaynak sonradan gelse
-    // de yer kaymiyor.
-    // Liste fonksiyonun ICINDE: applyLang acilista applyShots'u cagiriyor ve o an
-    // bu satirin altindaki bir `var` HENUZ atanmamis oluyor (hoisting ile tanimli ama
-    // undefined). Disarida durdugunda ilk cagri TypeError atiyor ve script blogunun
-    // geri kalani hic kosmuyordu: alt metinleri cevriliyor, gorseller bos kaliyordu.
-    function applyStore() {
-      var L = ['en','tr','de','es','fr','ru','pt'];
-      var ALT = {"en": ["Grow your owl.", "Put your phone down.", "Reach the podium.", "Furnish every room your way.", "Ready by exam day?", "Plan your day in minutes.", "Cut the noise, stay calm.", "Don't break your streak.", "Every page you read, on record.", "Race your shadow."], "tr": ["Baykuşunu büyüt.", "Telefonu bırak.", "Kürsüye çık.", "Her odayı kendin döşe.", "Sınava yetişecek misin?", "Gününü dakikalar içinde planla.", "Gürültüyü kes, sakin kal.", "Serini bozma.", "Okuduğun her sayfa kayıtta.", "Gölgenle yarış."], "de": ["Lass deine Eule wachsen.", "Leg das Handy weg.", "Ab aufs Podest.", "Richte jedes Zimmer selbst ein.", "Bereit für die Prüfung?", "Plane deinen Tag in Minuten.", "Lärm aus, Ruhe an.", "Halt deine Serie am Leben.", "Jede gelesene Seite zählt.", "Tritt gegen deinen Schatten an."], "es": ["Haz crecer tu búho.", "Deja el móvil.", "Sube al podio.", "Decora cada habitación a tu gusto.", "¿Llegarás a tiempo al examen?", "Planifica tu día en minutos.", "Corta el ruido, mantén la calma.", "No rompas tu racha.", "Cada página que lees, registrada.", "Compite con tu sombra."], "fr": ["Fais grandir ton hibou.", "Pose ton téléphone.", "Monte sur le podium.", "Aménage chaque chambre à ton goût.", "À temps pour l'examen ?", "Planifie ta journée en minutes.", "Coupe le bruit, reste calme.", "Garde ta série vivante.", "Chaque page lue, enregistrée.", "Fais la course avec ton ombre."], "ru": ["Вырасти свою сову.", "Отложи телефон.", "Поднимись на пьедестал.", "Обставь каждую комнату по-своему.", "Успеешь к экзамену?", "Спланируй день за пару минут.", "Убери шум, сохрани спокойствие.", "Не теряй свою серию.", "Каждая страница учтена.", "Обгони свою тень."], "pt": ["Faça sua coruja crescer.", "Largue o celular.", "Suba ao pódio.", "Decore cada quarto do seu jeito.", "Vai dar tempo até a prova?", "Planeje seu dia em minutos.", "Corte o barulho, mantenha a calma.", "Não quebre sua sequência.", "Cada página lida fica registrada.", "Corra contra sua sombra."]};
-      var l = document.documentElement.lang || 'en';
-      if (l.indexOf('pt') === 0) l = 'pt';
-      if (L.indexOf(l) < 0) l = 'en';
-      document.querySelectorAll('img[data-store]').forEach(function(img){
-        var n = img.getAttribute('data-store');
-        var next = './shots/store/' + l + '/' + n + '.webp';
-        if (img.getAttribute('src') !== next) img.setAttribute('src', next);
-        img.setAttribute('alt', ALT[l][parseInt(n,10)-1]);
-      });
-    }
-
-    function applyShots() {
-      applyStore();
-      var SHOT_LANGS = ['en','tr','de','es','fr','ru'];
-      var theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-      var l = document.documentElement.lang || 'en';
-      if (SHOT_LANGS.indexOf(l) < 0) l = 'en';
-      // 1.6.5 kareleri (Köy, Odak, Sıralama, oda) mağaza setinin ham çekiminden: tek tema
-      // (lavanta, açık), yedi dil. Tema anahtarı yok, dil yoksa EN.
-      var L165 = ['en','tr','de','es','fr','ru','pt'];
-      var l165 = (document.documentElement.lang || 'en').indexOf('pt') === 0 ? 'pt' : (document.documentElement.lang || 'en');
-      if (L165.indexOf(l165) < 0) l165 = 'en';
-      document.querySelectorAll('img[data-shot165]').forEach(function(img){
-        var next = './shots/' + l165 + '/v165-' + img.getAttribute('data-shot165') + '.webp';
-        if (img.getAttribute('src') !== next) img.setAttribute('src', next);
-      });
-      document.querySelectorAll('img[data-shot]').forEach(function(img){
-        var next = './shots/' + l + '/' + theme + '-' + img.getAttribute('data-shot') + '.webp';
-        if (img.getAttribute('src') !== next) img.setAttribute('src', next);
-      });
-    }
-
-    // Hareket azaltılmışsa köy klibi durur, poster kalır.
-    (function(){
-      var v = document.querySelector('.reel video');
-      if (!v || !window.matchMedia) return;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); }
-    })();
-
-    (function(){
-      applyShots();
-      var toggle = document.getElementById('themeToggle');
-      if (toggle) toggle.addEventListener('click', function(){
-        var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
-        var next = cur === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('sst_theme', next); } catch(e){}
-        applyShots();
-      });
-    })();
-
-    (function(){
-      var els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) { els.forEach(function(e){ e.classList.add('in'); }); return; }
-      var io = new IntersectionObserver(function(entries){
-        entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { threshold: 0.12, rootMargin: '0px 0px -7% 0px' });
-      els.forEach(function(e){ io.observe(e); });
-    })();
-  </script>
+<script src="./assets/site.js"></script>
+<script src="./assets/home.js"></script>
 </body>
 </html>
