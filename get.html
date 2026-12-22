@@ -27,6 +27,19 @@
     var target = /Android/i.test(ua)
       ? 'https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer'
       : 'https://apps.apple.com/app/id6788031531';
+    // Sosyal profil bağlantıları: ?s=<konu>, iPhone'da o konunun özel App Store
+    // sayfasını (ppid) açar. Android ve tanınmayan konu varsayılan sayfada kalır.
+    var pages = {
+      sinav: 'b063a9c1-88f3-490a-a255-e0d9daa4de8c',
+      plan: 'a39dfa5f-b75a-418a-8f6c-7a9f5f768ad5',
+      ses: '93ff6b45-392b-4efe-a5e3-a0fd0aaea96d',
+      kitap: '4d9f49a9-99fd-4d31-87f0-96cf44415a9b',
+      baykus: 'c2a81ed1-92f9-491e-bb9e-bebc97c75a6a'
+    };
+    var topic = (/[?&]s=([a-z]+)/.exec(window.location.search) || [])[1];
+    if (!/Android/i.test(ua) && Object.prototype.hasOwnProperty.call(pages, topic)) {
+      target += '?ppid=' + pages[topic];
+    }
     window.location.replace(target);
   })();
 </script>
