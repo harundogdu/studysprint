@@ -59,10 +59,10 @@
 <p>Ücretsiz sürümde reklamları Google AdMob gösterir. Google bunun için IP adresini, ondan çıkan yaklaşık konumu, telefon modelini, uygulamayı açtığını, reklamla ne yaptığını, açılış süresi ve çökme gibi teknik kayıtları ve telefonun izin veriyorsa reklam kimliğini işler. Premium'dayken ya da reklamları kaldırdıysan reklam istenmez.</p>
 <ul>
 <li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> Kimseye kişiselleştirilmiş reklam gösterilmez. Google reklamı önceki davranışlarına göre değil, uygulamanın içeriğine ve yaklaşık konumuna göre seçer. Reklam kimliğini, aynı reklamı sık göstermemek ve toplu sayım yapmak için yine kullanabilir.</li>
-<li data-version="old"><b>1.6.9 ve önceki sürümler:</b> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamı Google penceresinde sen seçersin. Öteki ülkelerde reklam kişiselleştirilebilir. Baykuş Kartı'nda 15 yaş ve altını seçene, yaşını söylemeyene ve LGS'ye hazırlanana kişiselleştirilmiş reklam gösterilmez.</li>
+<li data-version="old"><b>1.6.9 ve önceki sürümler:</b> Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de kişiselleştirilmiş reklamı Google penceresinde sen seçersin. Öteki ülkelerde reklam kişiselleştirilebilir. Baykuş Kartı'nda 15 yaş ve altını ya da Söylemek istemiyorum'u seçene ve LGS'ye hazırlanana kişiselleştirilmiş reklam gösterilmez.</li>
 <li>Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Google, reklam için ilk açılışta izin ister. Cevabını Ayarlar › Hakkında › Reklam onayı'ndan değiştirebilirsin.</li>
 <li>iPhone'da takip izni vermediysen Google reklam kimliğini göremez. Verdiğin izni Ayarlar › Gizlilik ve Güvenlik › Takip'ten geri alabilirsin. Android'de kimliği telefonunun Google ayarlarındaki Reklamlar bölümünden silebilirsin.</li>
-<li>Baykuş Kartı'nda 15 yaş ve altını seçene, yaşını söylemeyene ve LGS'ye hazırlanana yalnız her yaşa uygun reklam gösterilir.</li>
+<li>Baykuş Kartı'nda 15 yaş ve altını ya da Söylemek istemiyorum'u seçene ve LGS'ye hazırlanana yalnız her yaşa uygun reklam gösterilir.</li>
 </ul>
 <p><b>Neden:</b> uygulamayı ücretsiz sunmak.<br><b>Dayanak:</b> pencerede verdiğin izin (KVKK m.5/1, GDPR m.6/1-a). Pencerenin çıkmadığı ülkelerde uygulamayı ücretsiz sunma menfaatimiz (KVKK m.5/2-f).<br><b>Süre:</b> reklam verisini Google <a href="https://policies.google.com/technologies/ads?hl=tr">kendi kurallarıyla</a> saklar, bizde tutulmaz.</p>
 <h3>Satın alma</h3>
@@ -123,7 +123,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>1.6.9'dan sonraki sürümler:</b> 16 yaşından küçüklerde kullanım ölçümü hep kapalıdır, onlardan ölçüm izni de istemeyiz.</p>
-<p>Odalarda ve Etüt Salonu'nda yazışma yoktur, yalnız hazır cümleler ve tepkiler vardır. Etüt Salonu herkese açıktır. Orada kendi yaş grubundan, tanımadığın öğrencilerle aynı salonda oturursun.</p>
+<p>Odalarda ve Etüt Salonu'nda yazışma yoktur, yalnız hazır cümleler ve tepkiler vardır. Etüt Salonu 1.6.9 sürümüyle gelir ve herkese açıktır. Orada kendi yaş grubundan, tanımadığın öğrencilerle aynı salonda oturursun.</p>
 <p>Veliysen çocuğunun kaydını görmek, düzelttirmek ya da sildirmek için <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> adresine yaz. Uygulamanın Ayarlar ekranındaki destek kodunu eklersen kaydı kolayca buluruz.</p>`,
       priv_rights_h:`Hakların`,
       priv_rights_b:`<p>Şunları isteyebilirsin:</p>
@@ -163,7 +163,7 @@
       term_service_b:`<p>Sayaç, oturum geçmişi, planlar ve kitaplık internetsiz de çalışır. Lider tablosu, arkadaşlar, odalar, Etüt Salonu, Kasaba, davet, kurtarma, Bize yaz, kitap arama ve satın alma internet ister.</p>
 <p>Uygulamayı geliştirmeye devam ediyoruz, bu yüzden özellik ekleyebilir, değiştirebilir ya da kaldırabiliriz. Para ödediğin bir özelliği kaldıracaksak önceden haber veririz. Yasadan gelen iade ve öteki hakların saklı kalır.</p>`,
       term_buy_h:`Abonelik ve satın alma`,
-      term_buy_b:`<p>Premium haftalık ya da yıllık abonelikle satılır. Eskiden satılan aylık, ömür boyu ve iki kişilik planlar, alanlar için geçerlidir. Reklamları kaldırma ve bazı baykuş eşyaları tek seferlik satın almadır. Fiyatı ve süreyi ödemeden önce ekranda görürsün.</p>
+      term_buy_b:`<p>Premium abonelikle satılır. Haftalık, aylık ve yıllık planlardan hangilerinin satışta olduğu uygulamanın sürümüne göre değişir. Aldığın plan satıştan kalksa da senin için geçerli kalır, ömür boyu ve iki kişilik planlar da öyle. Reklamları kaldırma ve bazı baykuş eşyaları tek seferlik satın almadır. Fiyatı ve süreyi ödemeden önce ekranda görürsün.</p>
 <ul>
 <li>Ödeme App Store ya da Google Play hesabından alınır.</li>
 <li>Abonelik, dönemin bitmesine en az 24 saat kala iptal etmezsen aynı süreyle kendiliğinden yenilenir.</li>
@@ -365,7 +365,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Versionen nach 1.6.9:</b> Unter 16 Jahren ist die Nutzungsmessung immer aus, und wir fragen auch nicht danach.</p>
-<p>In Räumen und im Lernsaal gibt es keinen Chat, nur vorgefertigte Sätze und Reaktionen. Der Lernsaal ist für alle offen. Dort sitzt du mit Lernenden deiner Altersgruppe zusammen, die du nicht kennst.</p>
+<p>In Räumen und im Lernsaal gibt es keinen Chat, nur vorgefertigte Sätze und Reaktionen. Der Lernsaal kommt mit Version 1.6.9 und ist für alle offen. Dort sitzt du mit Lernenden deiner Altersgruppe zusammen, die du nicht kennst.</p>
 <p>Wenn du als Elternteil oder Sorgeberechtigte Person die Daten deines Kindes sehen, berichtigen oder löschen lassen willst, schreib an <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Mit dem Support-Code aus den Einstellungen der App finden wir den Eintrag leicht.</p>`,
       priv_rights_h:`Deine Rechte`,
       priv_rights_b:`<p>Du kannst verlangen, dass wir:</p>
@@ -405,7 +405,7 @@
       term_service_b:`<p>Timer, Sitzungsverlauf, Pläne und Bibliothek funktionieren auch ohne Internet. Bestenliste, Freunde, Räume, Lernsaal, Städtchen, Einladungen, Wiederherstellung, Schreib uns, Buchsuche und Käufe brauchen Internet.</p>
 <p>Wir entwickeln die App weiter und können Funktionen hinzufügen, ändern oder entfernen. Bevor wir etwas entfernen, wofür du bezahlt hast, sagen wir dir Bescheid. Dein gesetzliches Recht auf Erstattung und deine anderen Rechte bleiben bestehen.</p>`,
       term_buy_h:`Abos und Käufe`,
-      term_buy_b:`<p>Premium gibt es als Wochen- oder Jahresabo. Früher verkaufte Monats-, Lebenszeit- und Zwei-Personen-Pläne gelten für alle weiter, die sie gekauft haben. Das Entfernen der Werbung und einige Eulen-Gegenstände sind einmalige Käufe. Preis und Laufzeit siehst du vor dem Bezahlen auf dem Bildschirm.</p>
+      term_buy_b:`<p>Premium gibt es als Abo. Ob Wochen-, Monats- oder Jahrespläne angeboten werden, hängt von deiner App-Version ab. Ein gekaufter Plan gilt für dich weiter, auch wenn wir ihn nicht mehr verkaufen, ebenso Lebenszeit- und Zwei-Personen-Pläne. Das Entfernen der Werbung und einige Eulen-Gegenstände sind einmalige Käufe. Preis und Laufzeit siehst du vor dem Bezahlen auf dem Bildschirm.</p>
 <ul>
 <li>Bezahlt wird über dein Konto im App Store oder bei Google Play.</li>
 <li>Ein Abo verlängert sich von selbst um dieselbe Laufzeit, wenn du nicht mindestens 24 Stunden vor Ablauf kündigst.</li>
@@ -607,7 +607,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Versiones posteriores a la 1.6.9:</b> Para menores de 16 años la medición de uso está siempre desactivada y tampoco les pedimos permiso.</p>
-<p>En las salas y en la Sala de estudio no hay chat, solo frases predefinidas y reacciones. La Sala de estudio está abierta a todos. Allí compartes sala con estudiantes de tu grupo de edad que no conoces.</p>
+<p>En las salas y en la Sala de estudio no hay chat, solo frases predefinidas y reacciones. La Sala de estudio llega con la versión 1.6.9 y está abierta a todos. Allí compartes sala con estudiantes de tu grupo de edad que no conoces.</p>
 <p>Si eres madre, padre o tutor y quieres ver, corregir o borrar los datos de tu hijo o hija, escribe a <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Con el código de soporte de los Ajustes de la app encontramos el registro fácilmente.</p>`,
       priv_rights_h:`Tus derechos`,
       priv_rights_b:`<p>Puedes pedirnos que:</p>
@@ -647,7 +647,7 @@
       term_service_b:`<p>El temporizador, el historial de sesiones, los planes y la biblioteca funcionan también sin internet. La clasificación, los amigos, las salas, la Sala de estudio, el Pueblo, las invitaciones, la recuperación, Escríbenos, la búsqueda de libros y las compras necesitan internet.</p>
 <p>Seguimos trabajando en la app, así que podemos añadir, cambiar o quitar funciones. Si vamos a quitar algo que pagaste, te avisamos antes. Tu derecho a reembolso y los demás derechos que te da la ley se mantienen.</p>`,
       term_buy_h:`Suscripciones y compras`,
-      term_buy_b:`<p>Premium se vende como suscripción semanal o anual. Los planes mensual, de por vida y para dos personas que se vendían antes siguen valiendo para quienes los compraron. Quitar los anuncios y algunos objetos del búho son compras únicas. Ves el precio y el periodo en pantalla antes de pagar.</p>
+      term_buy_b:`<p>Premium se vende como suscripción. Que veas planes semanales, mensuales o anuales depende de la versión de la app. El plan que compraste sigue valiendo para ti aunque dejemos de venderlo, también los planes de por vida y para dos personas. Quitar los anuncios y algunos objetos del búho son compras únicas. Ves el precio y el periodo en pantalla antes de pagar.</p>
 <ul>
 <li>El pago se cobra en tu cuenta del App Store o de Google Play.</li>
 <li>La suscripción se renueva sola por el mismo periodo si no la cancelas al menos 24 horas antes de que termine.</li>
@@ -849,7 +849,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Versions après la 1.6.9 :</b> Avant 16 ans, la mesure d'utilisation est toujours désactivée, et nous ne posons pas la question.</p>
-<p>Il n'y a pas de discussion dans les salles ni dans la Salle d'étude, seulement des phrases toutes faites et des réactions. La Salle d'étude est ouverte à tous. Tu y partages la salle avec des élèves de ton groupe d'âge que tu ne connais pas.</p>
+<p>Il n'y a pas de discussion dans les salles ni dans la Salle d'étude, seulement des phrases toutes faites et des réactions. La Salle d'étude arrive avec la version 1.6.9 et est ouverte à tous. Tu y partages la salle avec des élèves de ton groupe d'âge que tu ne connais pas.</p>
 <p>Si tu es parent ou tuteur et que tu veux voir, corriger ou faire supprimer les données de ton enfant, écris à <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Avec le code d'assistance affiché dans les Réglages de l'app, nous retrouvons facilement les données.</p>`,
       priv_rights_h:`Tes droits`,
       priv_rights_b:`<p>Tu peux nous demander de :</p>
@@ -889,7 +889,7 @@
       term_service_b:`<p>Le minuteur, l'historique des sessions, les plans et la bibliothèque fonctionnent aussi sans Internet. Le classement, les amis, les salles, la Salle d'étude, le Bourg, les invitations, la récupération, Écris-nous, la recherche de livres et les achats ont besoin d'Internet.</p>
 <p>Nous continuons à travailler sur l'app et pouvons ajouter, modifier ou retirer des fonctions. Si nous devons retirer quelque chose que tu as payé, nous te prévenons avant. Ton droit au remboursement et tes autres droits légaux restent entiers.</p>`,
       term_buy_h:`Abonnements et achats`,
-      term_buy_b:`<p>Premium se vend en abonnement hebdomadaire ou annuel. Les formules mensuelle, à vie et pour deux personnes vendues autrefois restent valables pour ceux qui les ont achetées. Le retrait des publicités et certains objets du hibou sont des achats uniques. Tu vois le prix et la durée à l'écran avant de payer.</p>
+      term_buy_b:`<p>Premium se vend par abonnement. Les formules proposées, à la semaine, au mois ou à l'année, dépendent de la version de l'app. Une formule que tu as achetée reste valable pour toi même si nous ne la vendons plus, y compris les formules à vie et pour deux personnes. Le retrait des publicités et certains objets du hibou sont des achats uniques. Tu vois le prix et la durée à l'écran avant de payer.</p>
 <ul>
 <li>Le paiement est prélevé sur ton compte App Store ou Google Play.</li>
 <li>L'abonnement se renouvelle tout seul pour la même durée si tu ne le résilies pas au moins 24 heures avant la fin de la période.</li>
@@ -1027,10 +1027,10 @@
 <p>В бесплатной версии рекламу показывает Google AdMob. Для этого Google обрабатывает твой IP-адрес, примерное место по нему, модель телефона, запуск приложения, твои действия с рекламой, технические данные, например время запуска и сбои, и рекламный идентификатор, если телефон это разрешает. С Premium или после покупки отключения рекламы объявления не запрашиваются.</p>
 <ul>
 <li data-version="next"><b>Версии после 1.6.9:</b> Персонализированная реклама не показывается никому. Google подбирает рекламу по содержанию приложения и примерному месту, а не по твоим прежним действиям. Рекламный идентификатор Google может и дальше использовать, чтобы не повторять одно и то же объявление и вести общий подсчёт.</li>
-<li data-version="old"><b>Версия 1.6.9 и более ранние:</b> В Европейской экономической зоне, Великобритании и Швейцарии ты выбираешь в окне Google, будет ли реклама персонализированной. В других странах она может быть персонализированной. Если на Совиной карточке выбрано 15 лет или меньше, возраст не назван или ты готовишься к турецкому экзамену LGS, персонализированной рекламы у тебя не будет.</li>
+<li data-version="old"><b>Версия 1.6.9 и более ранние:</b> В Европейской экономической зоне, Великобритании и Швейцарии ты выбираешь в окне Google, будет ли реклама персонализированной. В других странах она может быть персонализированной. Если на Совиной карточке выбрано 15 лет или меньше либо отказ назвать возраст или ты готовишься к турецкому экзамену LGS, персонализированной рекламы у тебя не будет.</li>
 <li>В Европейской экономической зоне, Великобритании и Швейцарии Google при первом запуске спрашивает разрешение на рекламу. Ответ можно изменить: Настройки › О приложении › Согласие на рекламу.</li>
 <li>На iPhone Google не видит рекламный идентификатор, если отслеживание не разрешено. Отозвать разрешение можно здесь: Настройки › Конфиденциальность и безопасность › Отслеживание. На Android идентификатор можно удалить в разделе «Реклама» настроек Google на телефоне.</li>
-<li>Если на Совиной карточке выбрано 15 лет или меньше, возраст не назван или ты готовишься к турецкому экзамену LGS, показывается только реклама для любого возраста.</li>
+<li>Если на Совиной карточке выбрано 15 лет или меньше либо отказ назвать возраст или ты готовишься к турецкому экзамену LGS, показывается только реклама для любого возраста.</li>
 </ul>
 <p><b>Зачем:</b> чтобы приложение было бесплатным.<br><b>Основание:</b> согласие, которое ты даёшь в окне (ст. 6(1)(a) GDPR, ст. 5/1 KVKK). Там, где окно не показывается, наш законный интерес предлагать приложение бесплатно (ст. 5/2-f KVKK).<br><b>Срок:</b> Google хранит рекламные данные <a href="https://policies.google.com/technologies/ads?hl=ru">по своим правилам</a>. У нас они не хранятся.</p>
 <h3>Покупки</h3>
@@ -1091,7 +1091,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Версии после 1.6.9:</b> До 16 лет измерение использования всегда выключено, и разрешения мы не спрашиваем.</p>
-<p>В комнатах и Учебном зале нет чата, только готовые фразы и реакции. Учебный зал открыт для всех. Там ты сидишь в одном зале с незнакомыми учениками из своей возрастной группы.</p>
+<p>В комнатах и Учебном зале нет чата, только готовые фразы и реакции. Учебный зал появляется в версии 1.6.9 и открыт для всех. Там ты сидишь в одном зале с незнакомыми учениками из своей возрастной группы.</p>
 <p>Если ты родитель или опекун и хочешь увидеть, исправить или удалить данные ребёнка, напиши на <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. С кодом поддержки из Настроек приложения мы легко найдём запись.</p>`,
       priv_rights_h:`Твои права`,
       priv_rights_b:`<p>Ты можешь попросить нас:</p>
@@ -1131,7 +1131,7 @@
       term_service_b:`<p>Таймер, история сессий, планы и библиотека работают и без интернета. Рейтингу, друзьям, комнатам, Учебному залу, Городку, приглашениям, восстановлению, разделу «Написать нам», поиску книг и покупкам нужен интернет.</p>
 <p>Мы продолжаем работать над приложением и можем добавлять, менять или убирать функции. Если мы собираемся убрать то, за что ты заплатил, мы предупредим заранее. Право на возврат денег и другие права по закону сохраняются.</p>`,
       term_buy_h:`Подписки и покупки`,
-      term_buy_b:`<p>Premium продаётся как подписка на неделю или на год. Месячный, пожизненный и двойной планы, которые продавались раньше, действуют для тех, кто их купил. Отключение рекламы и некоторые вещи для совы покупаются один раз. Цену и срок ты видишь на экране до оплаты.</p>
+      term_buy_b:`<p>Premium продаётся как подписка. Какие планы доступны, на неделю, месяц или год, зависит от версии приложения. Купленный план продолжает действовать, даже если мы перестали его продавать. Это касается и пожизненного, и двойного плана. Отключение рекламы и некоторые вещи для совы покупаются один раз. Цену и срок ты видишь на экране до оплаты.</p>
 <ul>
 <li>Деньги списываются с твоего аккаунта App Store или Google Play.</li>
 <li>Подписка сама продлевается на тот же срок, если не отменить её хотя бы за 24 часа до конца периода.</li>
@@ -1333,7 +1333,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Versões depois da 1.6.9:</b> Para menores de 16 anos a medição de uso fica sempre desativada, e também não pedimos essa permissão.</p>
-<p>Não há chat nas salas nem na Sala de estudos, só frases prontas e reações. A Sala de estudos é aberta a todos. Lá você divide a sala com estudantes da sua faixa etária que não conhece.</p>
+<p>Não há chat nas salas nem na Sala de estudos, só frases prontas e reações. A Sala de estudos chega na versão 1.6.9 e é aberta a todos. Lá você divide a sala com estudantes da sua faixa etária que não conhece.</p>
 <p>Se você é pai, mãe ou responsável e quer ver, corrigir ou apagar os dados do seu filho ou da sua filha, escreva para <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Com o código de suporte que aparece nos Ajustes do app, achamos o registro com facilidade.</p>`,
       priv_rights_h:`Seus direitos`,
       priv_rights_b:`<p>Você pode nos pedir para:</p>
@@ -1373,7 +1373,7 @@
       term_service_b:`<p>O timer, o histórico de sessões, os planos e a biblioteca também funcionam sem internet. Ranking, amigos, salas, Sala de estudos, Cidadezinha, convites, recuperação, Escreva para nós, busca de livros e compras precisam de internet.</p>
 <p>Continuamos trabalhando no app, então podemos adicionar, mudar ou retirar recursos. Se formos retirar algo que você pagou, avisamos antes. Seu direito a reembolso e os outros direitos que a lei garante continuam valendo.</p>`,
       term_buy_h:`Assinaturas e compras`,
-      term_buy_b:`<p>O Premium é vendido como assinatura semanal ou anual. Os planos mensal, vitalício e para duas pessoas, vendidos antes, continuam valendo para quem comprou. Remover anúncios e alguns itens da coruja são compras únicas. Você vê o preço e o período na tela antes de pagar.</p>
+      term_buy_b:`<p>O Premium é vendido como assinatura. Os planos oferecidos, semanal, mensal ou anual, dependem da versão do app. O plano que você comprou continua valendo mesmo que a gente pare de vendê-lo, inclusive os planos vitalício e para duas pessoas. Remover anúncios e alguns itens da coruja são compras únicas. Você vê o preço e o período na tela antes de pagar.</p>
 <ul>
 <li>A cobrança vai para sua conta da App Store ou do Google Play.</li>
 <li>A assinatura se renova sozinha pelo mesmo período se você não cancelar pelo menos 24 horas antes do fim.</li>
@@ -1575,7 +1575,7 @@
 </tbody>
 </table>
 <p data-version="next"><b>Versi setelah 1.6.9:</b> Untuk usia di bawah 16 tahun, pengukuran pemakaian selalu mati, dan kami juga tidak meminta izinnya.</p>
-<p>Tidak ada obrolan di ruangan dan Ruang belajar, hanya kalimat siap pakai dan reaksi. Ruang belajar terbuka untuk semua. Di sana kamu duduk satu ruangan dengan pelajar dari kelompok usiamu yang tidak kamu kenal.</p>
+<p>Tidak ada obrolan di ruangan dan Ruang belajar, hanya kalimat siap pakai dan reaksi. Ruang belajar hadir di versi 1.6.9 dan terbuka untuk semua. Di sana kamu duduk satu ruangan dengan pelajar dari kelompok usiamu yang tidak kamu kenal.</p>
 <p>Jika kamu orang tua atau wali dan ingin melihat, memperbaiki, atau menghapus data anakmu, tulis ke <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Dengan kode dukungan di Pengaturan aplikasi, kami bisa menemukan datanya dengan mudah.</p>`,
       priv_rights_h:`Hakmu`,
       priv_rights_b:`<p>Kamu bisa meminta kami untuk:</p>
@@ -1615,7 +1615,7 @@
       term_service_b:`<p>Timer, riwayat sesi, rencana, dan perpustakaan juga berjalan tanpa internet. Papan peringkat, teman, ruangan, Ruang belajar, Kota kecil, undangan, pemulihan, Tulis ke kami, pencarian buku, dan pembelian memerlukan internet.</p>
 <p>Kami terus mengembangkan aplikasi, jadi kami bisa menambah, mengubah, atau menghapus fitur. Jika kami akan menghapus sesuatu yang sudah kamu bayar, kami memberi tahu lebih dulu. Hak atas pengembalian dana dan hak lain menurut hukum tetap berlaku.</p>`,
       term_buy_h:`Langganan dan pembelian`,
-      term_buy_b:`<p>Premium dijual sebagai langganan mingguan atau tahunan. Paket bulanan, seumur hidup, dan untuk dua orang yang dulu dijual tetap berlaku bagi yang sudah membelinya. Penghapusan iklan dan beberapa barang burung hantu adalah pembelian sekali bayar. Harga dan jangka waktunya terlihat di layar sebelum kamu membayar.</p>
+      term_buy_b:`<p>Premium dijual sebagai langganan. Paket yang ditawarkan, mingguan, bulanan, atau tahunan, bergantung pada versi aplikasimu. Paket yang sudah kamu beli tetap berlaku meski tidak kami jual lagi, termasuk paket seumur hidup dan untuk dua orang. Penghapusan iklan dan beberapa barang burung hantu adalah pembelian sekali bayar. Harga dan jangka waktunya terlihat di layar sebelum kamu membayar.</p>
 <ul>
 <li>Pembayaran ditagihkan ke akun App Store atau Google Play milikmu.</li>
 <li>Langganan diperpanjang otomatis untuk jangka waktu yang sama jika tidak kamu batalkan paling lambat 24 jam sebelum masa berakhir.</li>
