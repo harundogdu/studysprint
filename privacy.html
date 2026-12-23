@@ -2,145 +2,76 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Privacy Policy — Study Sprint Timer</title>
-<meta name="description" content="How Study Sprint Timer handles your data: what stays on your device, what profile sync and the optional online features send, and which providers are involved." />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy Policy | Study Sprint Timer</title>
+<meta name="description" content="What Study Sprint Timer keeps, what it sends, and how you can see or delete it." />
 <link rel="canonical" href="https://studysprinttimer.com/privacy.html" />
-<meta name="theme-color" content="#0c0714" />
+<meta name="theme-color" content="#2b1873" />
 <meta name="apple-itunes-app" content="app-id=6788031531" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Study Sprint Timer" />
 <meta property="og:url" content="https://studysprinttimer.com/privacy.html" />
-<meta property="og:title" content="Privacy Policy — Study Sprint Timer" />
-<meta property="og:description" content="How Study Sprint Timer handles your data: what stays on your device, what profile sync and the optional online features send, and which providers are involved." />
-<meta property="og:image" content="https://studysprinttimer.com/og.png" />
+<meta property="og:title" content="Privacy Policy" />
+<meta property="og:description" content="What Study Sprint Timer keeps, what it sends, and how you can see or delete it." />
+<meta property="og:image" content="https://studysprinttimer.com/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Study Sprint Timer on an iPad and two phones, with the app's owl" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Privacy Policy — Study Sprint Timer" />
-<meta name="twitter:description" content="How Study Sprint Timer handles your data: what stays on your device, what profile sync and the optional online features send, and which providers are involved." />
-<meta name="twitter:image" content="https://studysprinttimer.com/og.png" />
+<meta name="twitter:title" content="Privacy Policy" />
+<meta name="twitter:description" content="What Study Sprint Timer keeps, what it sends, and how you can see or delete it." />
+<meta name="twitter:image" content="https://studysprinttimer.com/og.jpg" />
 <link rel="icon" type="image/png" href="./favicon.png" />
 <link rel="apple-touch-icon" href="./icon.png" />
-<script>(function(){try{var t=localStorage.getItem('sst_theme');if(t!=='light'&&t!=='dark'){t='dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-<style>
-  :root { --ease:cubic-bezier(.22,.61,.36,1);    /* Palet uygulamanın varsayılan Lavanta temasından geliyor (ThemeProvider):
-       açık mod = .lavenderPurple, koyu mod = .purpleDark. Dolgu rengi (--accent) iki
-       modda da app'in primary'si #b380ff; açık moddaki metin rengi (--accent-ink) #7429cc
-       mağaza görsellerinin mor yazısı, zeminde 6.7:1. Koyu modun zemin/yüzey tonları
-       app'inkinden bir tık açık: siyaha yakın #0a050f'te kartlar seçilmiyordu. */
- --accent:#b380ff; --accent2:#cc99ff; }
-  :root[data-theme="dark"] {
-    --accent-ink:#c49cff; --accent2-ink:#cc99ff;
-    --accent-rgb:179,128,255; --accent2-rgb:204,153,255;
-    --bg:#0c0714; --soft:#140d1e; --surface:#1b1328; --line:rgba(255,255,255,0.07);
-    --ink:#f8f4ff; --muted:#b4a9c6; --dim:#827895; --prose:#e6def2;
-    --nav-bg:rgba(12,7,20,0.78);
-    --on-accent:#1d0b38;
-    --chip1-bg:rgba(var(--accent-rgb),0.13); --chip2-bg:rgba(var(--accent2-rgb),0.13);
-    --glow:rgba(var(--accent-rgb),0.22);
-  }
-  :root[data-theme="light"] {
-    --accent-ink:#7429cc; --accent2-ink:#6a2bb8;
-    --accent-rgb:116,41,204; --accent2-rgb:106,43,184;
-    --bg:#faf5ff; --soft:#f1e8fc; --surface:#ffffff; --line:rgba(34,25,51,0.09);
-    --ink:#1a1a1a; --muted:#666666; --dim:#8f8f8f; --prose:#2b2b2b;
-    --nav-bg:rgba(250,245,255,0.8);
-    --on-accent:#1d0b38;
-    --chip1-bg:rgba(var(--accent-rgb),0.10); --chip2-bg:rgba(var(--accent2-rgb),0.10);
-    --glow:rgba(var(--accent-rgb),0.16);
-  }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html { scroll-behavior:smooth; overflow-x:hidden; }
-  body { font-family:'Manrope',-apple-system,sans-serif; color:var(--ink); background:var(--bg); -webkit-font-smoothing:antialiased; line-height:1.7; transition:background .3s, color .3s; overflow-x:hidden; }
-  h1,h2,h3,.brand { font-family:'Space Grotesk','Manrope',sans-serif; letter-spacing:-0.02em; }
-  a { color:inherit; text-decoration:none; }
-  .wrap { max-width:1180px; margin:0 auto; padding:0 28px; }
-  .prose-wrap { max-width:820px; }
-  header.nav { position:sticky; top:0; z-index:50; background:var(--nav-bg); backdrop-filter:saturate(160%) blur(14px); border-bottom:1px solid var(--line); }
-  .nav-in { display:flex; align-items:center; justify-content:space-between; height:74px; }
-  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:1.18rem; }
-  .brand img { width:32px; height:32px; border-radius:9px; }
-  nav.links { display:flex; gap:30px; }
-  nav.links a { color:var(--muted); font-weight:600; font-size:0.92rem; transition:color .25s var(--ease); }
-  nav.links a:hover { color:var(--ink); }
-  .nav-right { display:flex; align-items:center; gap:11px; }
-  .btn { display:inline-flex; align-items:center; gap:8px; border-radius:999px; padding:12px 22px; font-weight:700; font-family:inherit; font-size:0.92rem; transition:transform .22s var(--ease), box-shadow .3s var(--ease); cursor:pointer; border:none; }
-  .btn:hover { transform:translateY(-2px); }
-  .btn-primary { background:var(--accent); color:var(--on-accent); box-shadow:0 12px 28px rgba(var(--accent-rgb),0.3); }
-  .btn-ghost { background:transparent; color:var(--ink); border:1px solid var(--line); }
-  .btn-ghost:hover { border-color:var(--accent-ink); }
-  @media (max-width:820px){ nav.links{ display:none; } .nav-right .btn-ghost{ display:none; } }
-  .theme-toggle { width:41px; height:41px; border-radius:50%; background:var(--surface); border:1px solid var(--line); color:var(--ink); display:grid; place-items:center; cursor:pointer; transition:transform .2s var(--ease); }
-  .theme-toggle:hover { transform:translateY(-1px) rotate(12deg); }
-  .theme-toggle svg { width:18px; height:18px; }
-  .theme-toggle .moon { display:none; }
-  :root[data-theme="dark"] .theme-toggle .sun { display:none; }
-  :root[data-theme="dark"] .theme-toggle .moon { display:block; }
-  .lang { position:relative; }
-  .lang-btn { display:inline-flex; align-items:center; gap:7px; background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:9px 14px; font-weight:700; font-size:0.86rem; color:var(--ink); cursor:pointer; font-family:inherit; transition:transform .2s var(--ease); }
-  .lang-btn:hover { transform:translateY(-1px); }
-  .lang-btn svg { width:16px; height:16px; }
-  .lang-btn .chev { transition:transform .2s var(--ease); }
-  .lang.open .lang-btn .chev { transform:rotate(180deg); }
-  .lang-menu { position:absolute; top:calc(100% + 8px); right:0; background:var(--surface); border:1px solid var(--line); border-radius:14px; box-shadow:0 20px 50px rgba(0,0,0,0.35); padding:6px; min-width:158px; opacity:0; visibility:hidden; transform:translateY(-6px); transition:opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; z-index:60; }
-  .lang.open .lang-menu { opacity:1; visibility:visible; transform:none; }
-  .lang-menu button { display:flex; align-items:center; gap:9px; width:100%; background:none; border:none; text-align:left; padding:10px 12px; border-radius:10px; font-family:inherit; font-size:0.9rem; font-weight:600; color:var(--ink); cursor:pointer; transition:background .18s; }
-  .lang-menu button:hover { background:var(--soft); }
-  .lang-menu button.active { color:var(--accent-ink); }
-  .lang-menu button .flag { font-size:1.05rem; }
-
-  .legal-hero { position:relative; text-align:center; padding:72px 0 60px; overflow:hidden; }
-  .legal-hero::before { content:''; position:absolute; top:-160px; left:50%; transform:translateX(-50%); width:560px; height:420px; border-radius:50%; background:radial-gradient(circle, var(--glow), transparent 68%); filter:blur(10px); pointer-events:none; }
-  .legal-hero h1 { position:relative; font-size:clamp(2.1rem,4.4vw,3rem); font-weight:700; }
-  .legal-hero p { position:relative; color:var(--muted); margin-top:12px; }
-  .pill { position:relative; display:inline-block; margin-top:18px; font-size:0.74rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-ink); background:var(--chip1-bg); padding:7px 15px; border-radius:999px; }
-
-  main { padding:26px 0 40px; }
-  .card { background:var(--soft); border:1px solid var(--line); border-radius:22px; padding:32px; margin-bottom:20px; }
-  .card h2 { font-size:1.25rem; margin-bottom:10px; }
-  .card p { color:var(--prose); font-size:0.97rem; }
-  .card ul { margin:10px 0 0 20px; color:var(--prose); font-size:0.97rem; }
-  .card li { margin-bottom:8px; }
-  .card a { color:var(--accent-ink); }
-  .card a:hover { text-decoration:underline; }
-  .q { font-weight:700; margin:18px 0 4px; color:var(--ink); }
-  .q:first-of-type { margin-top:4px; }
-
-  footer.ft { background:var(--soft); color:var(--muted); border-top:1px solid var(--line); margin-top:50px; }
-  .ft-in { display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:36px; padding:58px 0 30px; }
-  .ft .brand { color:var(--ink); display:inline-flex; align-items:center; gap:10px; }
-  .ft p.desc { color:var(--muted); margin-top:15px; max-width:270px; font-size:0.92rem; }
-  .ft h5 { color:var(--ink); font-size:0.76rem; letter-spacing:0.12em; text-transform:uppercase; font-weight:800; margin-bottom:16px; }
-  .ft a { display:block; color:var(--muted); margin-bottom:12px; font-size:0.92rem; transition:color .25s var(--ease); }
-  .ft a:hover { color:var(--ink); }
-  .ft-bar { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--dim); font-size:0.85rem; }
-  @media (max-width:820px){ .ft-in{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:520px){ .ft-in{ grid-template-columns:1fr; } }
-</style>
+<link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+<script>(function(){var d=document.documentElement,t=null;d.classList.add('js');try{t=localStorage.getItem('sst_theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="./assets/site.css" />
 </head>
 <body>
-  <header class="nav">
-    <div class="wrap nav-in">
-      <a class="brand" href="./index.html"><img src="./icon.png" alt="" /> Study Sprint</a>
-      <nav class="links"><a href="./index.html" data-i18n="nav_home">Home</a><a href="./support.html" data-i18n="nav_support">Support</a><a href="./terms.html" data-i18n="nav_terms">Terms</a></nav>
-      <div class="nav-right"><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button><div class="lang" id="lang"><button class="lang-btn" aria-haspopup="true" aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span id="langCode">EN</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="m6 9 6 6 6-6"/></svg></button><div class="lang-menu"><button data-lang="en"><span class="flag">🇬🇧</span> English</button><button data-lang="tr"><span class="flag">🇹🇷</span> Türkçe</button><button data-lang="de"><span class="flag">🇩🇪</span> Deutsch</button><button data-lang="es"><span class="flag">🇪🇸</span> Español</button><button data-lang="fr"><span class="flag">🇫🇷</span> Français</button><button data-lang="ru"><span class="flag">🇷🇺</span> Русский</button><button data-lang="pt"><span class="flag">🇧🇷</span> Português</button></div></div><a class="btn btn-ghost" href="./support.html" data-i18n="nav_help">Get Help</a></div>
-    </div>
-  </header>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
 
-  <div class="legal-hero">
-    <div class="wrap">
-      <h1 data-i18n="priv_hero_title">Privacy Policy</h1>
-      <p data-i18n="priv_hero_sub">How Study Sprint Timer handles your data.</p>
-      <span class="pill" data-i18n="priv_updated">Last updated: December 13, 2026</span>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <div class="nav-in">
+      <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
+      <nav class="links" aria-label="Main" data-i18n-label="nav_label">
+        <a href="./#features" data-i18n="nav_features">Features</a>
+        <a href="./#devices" data-i18n="nav_devices">Devices</a>
+        <a href="./#reviews" data-i18n="nav_reviews">Reviews</a>
+        <a href="./support.html" data-i18n="nav_support">Support</a>
+        <a class="get" href="./#get" data-i18n="nav_get">Get the app</a>
+      </nav>
+      <div class="nav-right">
+        <button type="button" class="icon-btn theme" id="themeToggle" aria-label="Switch between light and dark" data-i18n-label="theme_label"><svg class="sun" aria-hidden="true"><use href="./assets/icons.svg#sun"/></svg><svg class="moon" aria-hidden="true"><use href="./assets/icons.svg#moon"/></svg></button>
+        <div class="lang" id="lang">
+          <button type="button" class="lang-btn" aria-expanded="false" aria-controls="langMenu"><svg class="globe" aria-hidden="true"><use href="./assets/icons.svg#globe"/></svg><span class="vh" data-i18n="lang_label">Language</span><span id="langCode">EN</span><svg class="chev" aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></button>
+          <div class="lang-menu" id="langMenu"></div>
+        </div>
+        <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu" data-i18n-label="menu_label"><svg aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg></button>
+        <a class="btn btn-accent" href="./#get" data-i18n="nav_get">Get the app</a>
+      </div>
     </div>
   </div>
+</header>
 
-  <main>
-    <div class="wrap prose-wrap prose">
+<main id="main">
+
+  <section class="page-hero p-purple">
+    <div class="sky"></div>
+    <div class="wrap">
+      <div class="fit">
+        <h1 data-i18n="priv_hero_title">Privacy Policy</h1>
+        <p data-i18n="priv_hero_sub">How Study Sprint Timer handles your data.</p>
+        <span class="upd" data-i18n="priv_updated">Last updated: December 13, 2026</span>
+      </div>
+      <img class="st owl" src="./assets/stickers/owl-smoke.webp" width="422" height="466" alt="" />
+    </div>
+  </section>
+
+  <div class="wrap page with-toc">
+    <details class="toc" id="toc"><summary data-i18n="toc">On this page</summary></details>
+    <article class="prose">
       <h2 data-i18n="priv_h1">Overview</h2>
       <p data-i18n="priv_p1">Study Sprint Timer ("the app") is an offline-first focus and Pomodoro study timer. We built it to respect your privacy. It needs no account, and the timer and core features never ask for your name, e-mail or other personal details. If you use an optional feature such as the owl card or Write to us, what you give us is kept as the sections below describe.</p>
       <h2 data-i18n="priv_h2">Information We Collect</h2>
@@ -202,20 +133,33 @@
       <p data-i18n="priv_p_rights"><strong>Data controller:</strong> Harun Doğdu, <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Under the GDPR and Turkish law no. 6698 (KVKK) you can ask what data is processed about you, ask for it to be corrected or deleted, object to the processing, and withdraw the consent you gave for ads and measurement. Ads, measurement and subscription checks run on Google, RevenueCat and Apple infrastructure, on servers outside Türkiye and, for users in Europe, outside the EEA. Your session history is never sent to us. The data described under Profile Sync and the optional features above is kept on our servers at Cloudflare, which can be outside Türkiye, and you can ask us to erase it. A Nest can only be deleted by its host. What the room holds is used only to run the shared session and keep the room safe. Your friend list and requests are kept only to run Together; your leaderboard name may also show on the friend card, and turning off Show me on the leaderboard removes it there too. Reports you send are used only to keep offensive names off the leaderboard. Your votes and suggestions are used only to decide what we build next. We answer requests within 30 days.</p>
       <h2 data-i18n="priv_h9">Contact</h2>
       <p data-i18n="priv_p9">Questions? Contact us at <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>
-    </div>
-  </main>
+    </article>
+  </div>
 
-  <footer class="ft">
-    <div class="wrap">
-      <div class="ft-in">
-        <div><a class="brand" href="./index.html"><img src="./icon.png" alt="" style="width:34px;height:34px;border-radius:9px;" /> Study Sprint</a><p class="desc" data-i18n="ft_desc">Focus, Pomodoro &amp; streaks — a simple offline study timer.</p></div>
-        <div><h5 data-i18n="ft_productH">Product</h5><a href="./index.html#features" data-i18n="ft_features">Features</a><a href="./index.html#more" data-i18n="ft_how">How It Works</a><a href="./index.html#reviews" data-i18n="ft_reviews">Reviews</a></div>
-        <div><h5 data-i18n="ft_supportH">Support</h5><a href="./support.html" data-i18n="ft_help">Help Center</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Contact Us</a></div>
-        <div><h5 data-i18n="ft_legalH">Legal</h5><a href="./privacy.html" data-i18n="ft_privacy">Privacy Policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of Service</a><a href="./delete.html" data-i18n="ft_delete">Delete Your Data</a></div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
+        <p class="desc" data-i18n="ft_desc">A study timer with an owl, for iPhone, iPad, Apple Watch and Android.</p>
+        <div class="socials">
+          <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
+          <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
+          <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
+        </div>
       </div>
-      <div class="ft-bar" data-i18n="ft_copy">© 2026 Study Sprint Timer · Harun Doğdu</div>
+      <nav aria-labelledby="ftApp"><h2 id="ftApp" data-i18n="ft_app">App</h2><a href="./#features" data-i18n="nav_features">Features</a><a href="./#devices" data-i18n="nav_devices">Devices</a><a href="./#new" data-i18n="ft_new">What's new</a><a href="./#reviews" data-i18n="nav_reviews">Reviews</a></nav>
+      <nav aria-labelledby="ftHelp"><h2 id="ftHelp" data-i18n="ft_help">Help</h2><a href="./support.html" data-i18n="ft_faq">Questions and answers</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Write to us</a></nav>
+      <nav aria-labelledby="ftLegal"><h2 id="ftLegal" data-i18n="ft_legal">Legal</h2><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
     </div>
-  </footer>
+    <p class="foot-note" data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</p>
+    <div class="foot-bar"><span>© 2026 Study Sprint Timer · Harun Doğdu</span><span data-i18n="ft_version">Latest version 1.6.8</span></div>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
 <script src="./legal.js"></script>
 </body>
 </html>
