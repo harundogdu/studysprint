@@ -26,7 +26,7 @@
 <link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
 <script>(function(){var d=document.documentElement,t=null;d.classList.add('js');try{t=localStorage.getItem('sst_theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}d.setAttribute('data-theme',t);})();</script>
-<link rel="stylesheet" href="./assets/site.css" />
+<link rel="stylesheet" href="./assets/site.css?v=c01b0b83" />
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -61,9 +61,9 @@
     <div class="sky"></div>
     <div class="wrap">
       <div class="fit">
-        <h1 data-i18n="term_hero_title">Terms of Service</h1>
-        <p data-i18n="term_hero_sub">The rules for using Study Sprint Timer.</p>
-        <span class="upd" data-i18n="term_updated">Last updated: August 20, 2026</span>
+        <h1 data-i18n="term_hero_title">Terms of Use</h1>
+        <p data-i18n="term_hero_sub">The rules that apply when you use Study Sprint Timer.</p>
+        <span class="upd" data-i18n="term_updated">Last updated: December 23, 2026</span>
       </div>
       <img class="st owl" src="./assets/stickers/owl-sand.webp" width="411" height="466" alt="" />
     </div>
@@ -72,28 +72,131 @@
   <div class="wrap page with-toc">
     <details class="toc" id="toc"><summary data-i18n="toc">On this page</summary></details>
     <article class="prose">
-      <h2 data-i18n="term_h1">1. Acceptance of Terms</h2>
-      <p data-i18n="term_p1">By downloading or using Study Sprint Timer ("the app"), you agree to these Terms of Service. If you do not agree, please do not use the app.</p>
-      <h2 data-i18n="term_h2">2. The Service</h2>
-      <p data-i18n="term_p2">Study Sprint Timer is an offline focus and Pomodoro study timer. It works without an account and stores your data locally on your device.</p>
-      <h2 data-i18n="term_h3">3. License</h2>
-      <p data-i18n="term_p3">We grant you a personal, non-transferable, non-exclusive license to use the app on Apple devices you own or control, per the <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple End User License Agreement (EULA)</a>.</p>
-      <h2 data-i18n="term_h4">4. Advertising</h2>
-      <p data-i18n="term_p4">The free version displays advertisements provided by Google AdMob. Purchasing Premium removes ads.</p>
-      <h2 data-i18n="term_h5">5. Subscriptions &amp; Purchases</h2>
-      <ul data-i18n="term_l5"><li><strong>Premium</strong> is offered as monthly and yearly auto-renewable subscriptions.</li><li>Payment is charged to your Apple ID at confirmation of purchase.</li><li>Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period.</li><li>You can manage or cancel subscriptions anytime in your Apple ID settings.</li><li>All purchases are processed and managed by Apple.</li><li>On Android, purchases are processed and managed by Google Play, subject to Google's terms.</li></ul>
-      <h2 data-i18n="term_h6">6. Acceptable Use</h2>
-      <p data-i18n="term_p6">You agree to use the app only for lawful, personal purposes and not to misuse, reverse-engineer, or interfere with the app or its security.</p>
-      <h2 data-i18n="term_h7">7. Health Disclaimer</h2>
-      <p data-i18n="term_p7">Study Sprint Timer is a productivity and focus tool. It does not provide medical, psychological, or professional advice.</p>
-      <h2 data-i18n="term_h8">8. Disclaimer of Warranties</h2>
-      <p data-i18n="term_p8">The app is provided "as is" and "as available" without warranties of any kind, to the maximum extent permitted by law.</p>
-      <h2 data-i18n="term_h9">9. Limitation of Liability</h2>
-      <p data-i18n="term_p9">To the maximum extent permitted by law, we are not liable for any indirect, incidental, or consequential damages arising from your use of the app.</p>
-      <h2 data-i18n="term_h10">10. Changes to These Terms</h2>
-      <p data-i18n="term_p10">We may update these Terms from time to time. Continued use of the app after changes constitutes acceptance.</p>
-      <h2 data-i18n="term_h11">11. Contact</h2>
-      <p data-i18n="term_p11">Questions? Contact us at <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>.</p>
+      <section id="parties">
+      <h2 data-i18n="term_parties_h">Who these terms are between</h2>
+      <div data-i18n="term_parties_b">
+        <p>These terms are between you and Harun Doğdu, the developer of the app. Apple and Google are not a party to them. The developer is responsible for maintaining and supporting the app.</p>
+        <p>If you got the app from the App Store, <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple's standard license agreement</a> applies too. If you got it from Google Play, you may use the app on your own devices for personal use. You can't transfer or sell that right to someone else.</p>
+      </div>
+      </section>
+      <section id="eligibility">
+      <h2 data-i18n="term_who_h">Who can use the app</h2>
+      <div data-i18n="term_who_b">
+        <p>The app is for people aged 13 and over. If you are under 18, get permission from a parent or guardian to use it and to buy anything.</p>
+        <p>If the law in your country asks for a higher age for a feature, that age applies. For this reason we may close some features in some countries or for some ages.</p>
+      </div>
+      </section>
+      <section id="service">
+      <h2 data-i18n="term_service_h">The service</h2>
+      <div data-i18n="term_service_b">
+        <p>The timer, session history, plans and library also work offline. The leaderboard, friends, rooms, Study Hall, Town, invites, recovery, Write to us, book search and purchases need the internet.</p>
+        <p>We keep working on the app, so we may add, change or remove features. If we are going to remove something you paid for, we tell you in advance. Refund rights and other rights you have by law stay in place.</p>
+      </div>
+      </section>
+      <section id="purchases">
+      <h2 data-i18n="term_buy_h">Subscriptions and purchases</h2>
+      <div data-i18n="term_buy_b">
+        <p>Premium is sold as a subscription. Whether you see weekly, monthly or yearly plans depends on your app version. A plan you bought stays valid for you even if we stop selling it, including lifetime and two-person plans. Removing ads and some owl items are one-time purchases. You see the price and the period on screen before you pay.</p>
+        <ul>
+        <li>Your App Store or Google Play account is charged.</li>
+        <li>A subscription renews by itself for the same period unless you cancel at least 24 hours before the period ends.</li>
+        <li>To cancel on iPhone, go to Settings › your name › Subscriptions. On Android, go to Google Play › your profile picture › Payments &amp; subscriptions. Deleting the app does not cancel the subscription.</li>
+        <li>After you cancel, Premium stays on until the end of the period you paid for.</li>
+        <li>Premium we give you as a gift or a trial ends when its time is up. You are not charged.</li>
+        <li>If a price changes, the store tells you in advance and asks for your approval where required.</li>
+        </ul>
+        <p><b>Refunds:</b> the store that took the payment handles refunds. For the App Store, use <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For Google Play, use your <a href="https://play.google.com/store/account/orderhistory">order history</a>. For digital content that opens right away, the right of withdrawal may end once you start using it. Your rights under the consumer law of your country stay in place.</p>
+      </div>
+      </section>
+      <section id="coins">
+      <h2 data-i18n="term_coins_h">Coins, XP and items</h2>
+      <div data-i18n="term_coins_b">
+        <p>You earn coins and XP by studying, and through quests and gifts. Premium and the rewarded ads you choose to watch also give coins. We don't sell coins for money.</p>
+        <p>Coins, XP, items, rooms and owl looks are not money. They can't be cashed out, sold or transferred. We may change how much you earn and what items cost, but that never takes away an item you own. We may take back coins that came from cheating or from a bug.</p>
+      </div>
+      </section>
+      <section id="invites">
+      <h2 data-i18n="term_invite_h">Inviting friends</h2>
+      <div data-i18n="term_invite_b">
+        <p>You get the invite reward when your friend installs the app for the first time, enters your code and meets the condition shown on the invite screen. Inviting yourself, or using fake devices or automated tools, cancels the reward.</p>
+        <p>If we suspect abuse, we may hold a reward until we finish checking. We may change or stop the reward for the future. We still give you a reward you have already earned by meeting its condition.</p>
+      </div>
+      </section>
+      <section id="conduct">
+      <h2 data-i18n="term_conduct_h">Leaderboard, names and rooms</h2>
+      <div data-i18n="term_conduct_b">
+        <p>In places other people can see, these are not allowed:</p>
+        <ul>
+        <li>names with insults, hate, threats, sexual content, calls for violence, illegal content or advertising</li>
+        <li>pretending to be another person, a school or an official body</li>
+        <li>putting your own or anyone else's phone number, address or school in a name</li>
+        <li>raising your time, coins or rank by cheating, or connecting to our servers with automated tools</li>
+        <li>harassing someone</li>
+        </ul>
+        <p>You can report and block someone from the app. A person reviews reports, and our goal is to look at them within 24 hours. We ask for a name that breaks the rules to be changed, or we hide it. If it happens again, we may turn off choosing a name and the social features.</p>
+        <p>We may count less time on the leaderboard when we can't verify it or when it is too long to be real. If you think we got it wrong, object through Write to us. A person looks at it again and writes back to you.</p>
+      </div>
+      </section>
+      <section id="your-content">
+      <h2 data-i18n="term_content_h">What you write</h2>
+      <div data-i18n="term_content_b">
+        <p>The names, plans, suggestions and messages you write are yours. To run the app, you allow us to store them and to show the public ones in the app. That permission ends when you delete the content. If we build something you suggested, we don't pay for it.</p>
+      </div>
+      </section>
+      <section id="ownership">
+      <h2 data-i18n="term_ip_h">Rights in the app</h2>
+      <div data-i18n="term_ip_b">
+        <p>The Study Sprint Timer name, owl, drawings, texts and code belong to Harun Doğdu or to those who have licensed them for the app. The open source code, fonts and sounds we use come under their own licenses.</p>
+        <p>You can't copy and distribute the app, sell it, or try to turn it back into source code, except where the law allows it. You are free to share the images the app makes for you and your own screenshots.</p>
+      </div>
+      </section>
+      <section id="exams">
+      <h2 data-i18n="term_exams_h">Exams and institutions</h2>
+      <div data-i18n="term_exams_b">
+        <p>Study Sprint Timer is an independent app. It is not affiliated with, endorsed by or sponsored by ÖSYM, the Turkish Ministry of National Education, College Board, ETS, British Council, IDP, Cambridge or any other exam body. Exam and institution names appear only to show what you are preparing for, and may be trademarks of their owners.</p>
+        <p>We take exam dates from the calendars the institutions publish. A date marked "estimated" has not been announced yet. For applications and for exam day, always check the institution's own website, for example <a href="https://www.osym.gov.tr">osym.gov.tr</a>, <a href="https://www.meb.gov.tr">meb.gov.tr</a> or <a href="https://satsuite.collegeboard.org">collegeboard.org</a>.</p>
+        <p>Pomodoro Technique is the name of the method developed by Francesco Cirillo, who is not affiliated with the app.</p>
+      </div>
+      </section>
+      <section id="health">
+      <h2 data-i18n="term_health_h">Health</h2>
+      <div data-i18n="term_health_b">
+        <p>The app is a study tool. It does not give medical or psychological advice. If you have a health problem, talk to a doctor.</p>
+      </div>
+      </section>
+      <section id="liability">
+      <h2 data-i18n="term_liab_h">Liability</h2>
+      <div data-i18n="term_liab_b">
+        <p>We take care to keep the app working well. Still, we can't promise that it will never be interrupted, that it will be free of errors, or that it will get you a certain exam result. Keep a copy of your important records by exporting them.</p>
+        <p>As far as the law allows, we are not liable for unforeseeable or indirect damage. This limit does not cover damage we cause on purpose or by gross negligence, death or injury, or the rights you have by law as a consumer.</p>
+      </div>
+      </section>
+      <section id="ending">
+      <h2 data-i18n="term_end_h">Ending your use</h2>
+      <div data-i18n="term_end_b">
+        <p>You can delete the app whenever you want, and have your records on the servers deleted by following the steps on the <a href="./delete.html">Delete your data</a> page.</p>
+        <p>If someone breaks these rules seriously or again and again, we may turn off their leaderboard, room and friend features. We say why and listen to the objection. The timer and the records on the phone keep working.</p>
+      </div>
+      </section>
+      <section id="law">
+      <h2 data-i18n="term_law_h">Which law applies</h2>
+      <div data-i18n="term_law_b">
+        <p>The law of the Republic of Türkiye applies to these terms. The mandatory rules that protect consumers in the country you live in apply as well. If you live in the European Union or the United Kingdom, you can also go to the courts of your own country.</p>
+        <p>In Türkiye you can apply to a consumer arbitration committee or a consumer court. If you write to us first, we can solve most problems quickly.</p>
+      </div>
+      </section>
+      <section id="changes">
+      <h2 data-i18n="term_change_h">If the terms change</h2>
+      <div data-i18n="term_change_b">
+        <p>When we change the terms, we update the date at the top. We announce a change that affects your rights or something you paid for in the app at least 15 days before. If you don't agree, you can cancel your subscription and stop using the app.</p>
+      </div>
+      </section>
+      <section id="contact">
+      <h2 data-i18n="term_contact_h">Contact</h2>
+      <div data-i18n="term_contact_b">
+        <p>Terms and support: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Personal data: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>
+      </div>
+      </section>
     </article>
   </div>
 
@@ -120,7 +223,7 @@
   </div>
 </footer>
 
-<script src="./assets/site.js"></script>
-<script src="./legal.js"></script>
+<script src="./assets/site.js?v=d757213c"></script>
+<script src="./legal.js?v=113f599c"></script>
 </body>
 </html>
