@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Deleting your data — Study Sprint Timer</title>
-<meta name="description" content="How to delete your Study Sprint Timer data: in the app, on the server, or by e-mail." />
+<meta name="description" content="How to delete each Study Sprint Timer record and what is left afterwards." />
 <link rel="canonical" href="https://studysprinttimer.com/delete.html" />
 <meta name="theme-color" content="#0c0714" />
 <meta name="apple-itunes-app" content="app-id=6788031531" />
@@ -12,13 +12,13 @@
 <meta property="og:site_name" content="Study Sprint Timer" />
 <meta property="og:url" content="https://studysprinttimer.com/delete.html" />
 <meta property="og:title" content="Deleting your data — Study Sprint Timer" />
-<meta property="og:description" content="How to delete your Study Sprint Timer data: in the app, on the server, or by e-mail." />
+<meta property="og:description" content="How to delete each Study Sprint Timer record and what is left afterwards." />
 <meta property="og:image" content="https://studysprinttimer.com/og.png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Deleting your data — Study Sprint Timer" />
-<meta name="twitter:description" content="How to delete your Study Sprint Timer data: in the app, on the server, or by e-mail." />
+<meta name="twitter:description" content="How to delete each Study Sprint Timer record and what is left afterwards." />
 <meta name="twitter:image" content="https://studysprinttimer.com/og.png" />
 <link rel="icon" type="image/png" href="./favicon.png" />
 <link rel="apple-touch-icon" href="./icon.png" />
@@ -100,10 +100,6 @@
   .pill { position:relative; display:inline-block; margin-top:18px; font-size:0.74rem; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent-ink); background:var(--chip1-bg); padding:7px 15px; border-radius:999px; }
 
   main { padding:26px 0 40px; }
-  .prose ol { list-style:decimal; margin:10px 0 18px 22px; color:var(--prose); }
-  .prose li { margin-bottom:10px; }
-  .prose p { margin-bottom:14px; }
-  .prose a { color:var(--accent-ink); text-decoration:underline; }
   .card { background:var(--soft); border:1px solid var(--line); border-radius:22px; padding:32px; margin-bottom:20px; }
   .card h2 { font-size:1.25rem; margin-bottom:10px; }
   .card p { color:var(--prose); font-size:0.97rem; }
@@ -124,6 +120,28 @@
   .ft-bar { border-top:1px solid var(--line); padding:22px 0 40px; color:var(--dim); font-size:0.85rem; }
   @media (max-width:820px){ .ft-in{ grid-template-columns:1fr 1fr; } }
   @media (max-width:520px){ .ft-in{ grid-template-columns:1fr; } }
+  .prose h2 { font-size:1.4rem; line-height:1.3; margin:0 0 10px; }
+  .prose h3 { font-size:1.08rem; line-height:1.35; margin:24px 0 6px; }
+  .prose section { margin-bottom:38px; scroll-margin-top:92px; }
+  .prose p, .prose li, .prose td { color:var(--prose); }
+  .prose p + p, .prose ul + p, .prose ol + p, .prose table + p, .prose div + p { margin-top:12px; }
+  .prose ul, .prose ol { margin:10px 0 0 22px; }
+  .prose li + li { margin-top:8px; }
+  .prose a { color:var(--accent-ink); text-decoration:underline; text-underline-offset:3px; }
+  .prose table { width:100%; margin:14px 0; border:1px solid var(--line); border-radius:16px; border-collapse:separate; border-spacing:0; background:var(--soft); overflow:hidden; font-size:0.95rem; }
+  .prose th { text-align:left; vertical-align:bottom; padding:12px 16px; background:var(--surface); }
+  .prose td { vertical-align:top; padding:12px 16px; border-top:1px solid var(--line); line-height:1.55; overflow-wrap:break-word; }
+  @media (max-width:640px) {
+    .prose table, .prose tbody, .prose tr, .prose td { display:block; }
+    .prose table { background:none; border:0; border-radius:0; overflow:visible; }
+    .prose thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .prose tr { background:var(--soft); border:1px solid var(--line); border-radius:16px; padding:4px 16px; }
+    .prose tr + tr { margin-top:10px; }
+    .prose td { padding:10px 0; }
+    .prose td:first-child { border-top:0; font-weight:700; color:var(--ink); }
+    .prose td[data-label]:not(:first-child)::before { content:attr(data-label); display:block; font-size:0.8rem; font-weight:700; color:var(--muted); }
+  }
+  .ft-exams { color:var(--dim); font-size:0.85rem; margin-bottom:18px; }
 </style>
 </head>
 <body>
@@ -131,25 +149,61 @@
     <div class="wrap nav-in">
       <a class="brand" href="./index.html"><img src="./icon.png" alt="" /> Study Sprint</a>
       <nav class="links"><a href="./index.html" data-i18n="nav_home">Home</a><a href="./support.html" data-i18n="nav_support">Support</a><a href="./terms.html" data-i18n="nav_terms">Terms</a></nav>
-      <div class="nav-right"><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button><div class="lang" id="lang"><button class="lang-btn" aria-haspopup="true" aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span id="langCode">EN</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="m6 9 6 6 6-6"/></svg></button><div class="lang-menu"><button data-lang="en"><span class="flag">🇬🇧</span> English</button><button data-lang="tr"><span class="flag">🇹🇷</span> Türkçe</button><button data-lang="de"><span class="flag">🇩🇪</span> Deutsch</button><button data-lang="es"><span class="flag">🇪🇸</span> Español</button><button data-lang="fr"><span class="flag">🇫🇷</span> Français</button><button data-lang="ru"><span class="flag">🇷🇺</span> Русский</button><button data-lang="pt"><span class="flag">🇧🇷</span> Português</button></div></div><a class="btn btn-ghost" href="./support.html" data-i18n="nav_help">Get Help</a></div>
+      <div class="nav-right"><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></button><div class="lang" id="lang"><button class="lang-btn" aria-haspopup="true" aria-label="Change language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span id="langCode">EN</span><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px;"><path d="m6 9 6 6 6-6"/></svg></button><div class="lang-menu"><button data-lang="en"><span class="flag">🇬🇧</span> English</button><button data-lang="tr"><span class="flag">🇹🇷</span> Türkçe</button><button data-lang="de"><span class="flag">🇩🇪</span> Deutsch</button><button data-lang="es"><span class="flag">🇪🇸</span> Español</button><button data-lang="fr"><span class="flag">🇫🇷</span> Français</button><button data-lang="ru"><span class="flag">🇷🇺</span> Русский</button><button data-lang="pt"><span class="flag">🇧🇷</span> Português</button><button data-lang="id"><span class="flag">🇮🇩</span> Bahasa Indonesia</button></div></div><a class="btn btn-ghost" href="./support.html" data-i18n="nav_help">Get Help</a></div>
     </div>
   </header>
 
   <div class="legal-hero">
     <div class="wrap">
-      <h1 data-i18n="del_hero_title">Deleting your data</h1>
-      <p data-i18n="del_hero_sub">How to delete your Study Sprint Timer data.</p>
+      <h1 data-i18n="del_hero_title">Delete your data</h1>
+      <p data-i18n="del_hero_sub">How to delete each record, and what remains afterwards.</p>
+      <span class="pill" data-i18n="del_updated">Last updated: December 23, 2026</span>
     </div>
   </div>
 
   <main>
     <div class="wrap prose-wrap prose">
-      <p data-i18n="del_p1">Study Sprint Timer has no accounts or passwords. Your study history lives on your phone. If you turned on online features, a copy also lives on our server.</p>
-      <h2 data-i18n="del_h1">Delete it in the app</h2>
-      <ol data-i18n="del_steps"><li>Settings › Devices and data › Devices &amp; sync › Delete my server data. Your profile is marked for deletion right away and you can undo it for 7 days. After that, your profile and Write to us messages are erased from the server for good.</li><li>To delete your leaderboard entry, owl card and titles: in Progress › Leaderboard, tap Change name › Remove me from the leaderboard.</li><li>For the data on your phone: Clear All Data at the bottom of Settings, or uninstall the app.</li><li>Your friend list and Town membership are not removed by these steps. Remove friends in Together and tap Leave town. Only its owner can delete a Town.</li></ol>
-      <p data-i18n="del_noapp">If you no longer have the app, write to <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Including your leaderboard name helps us find it. We answer within 30 days.</p>
-      <p data-i18n="del_sub">Your subscription is held by the App Store or Google Play. Cancel it in the store's subscription settings.</p>
-      <p data-i18n="del_more">More detail is in the <a href="./privacy.html">Privacy Policy</a>.</p>
+      <section id="app">
+      <h2 data-i18n="del_app_h">Delete from the app</h2>
+      <div data-i18n="del_app_b">
+        <ol>
+        <li><b>Your profile on our server:</b> Settings › Devices and data › Devices &amp; sync › Delete my server data. You can change your mind for 7 days.</li>
+        <li><b>Leaderboard:</b> Progress › Leaderboard › Change name › Remove me from the leaderboard.</li>
+        <li><b>Friends and Town:</b> remove your friends from the list on the Together screen and tap Leave town. If you own the town, you can delete it.</li>
+        <li><b>Records on your phone:</b> Settings › Devices and data, then Clear All Data at the bottom.</li>
+        </ol>
+        <p>Before you delete, you can get a copy with Export my data on the same screen.</p>
+      </div>
+      </section>
+      <section id="what">
+      <h2 data-i18n="del_what_h">What is deleted and what remains</h2>
+      <div data-i18n="del_what_b">
+        <table>
+        <thead><tr><th>Record</th><th>How it is deleted</th><th>What remains</th></tr></thead>
+        <tbody>
+        <tr><td>Profile: coins, XP, books, plans, alarms, mock exam results, owl, your Write to us messages</td><td>Delete my server data. Permanently deleted after 7 days.</td><td>A New Year wish you shared anonymously, until December 31, 2028 at the latest. You can delete it from your wish list before you delete your profile.</td></tr>
+        <tr><td>Leaderboard: name, minutes, streak, titles, Owl Passport, votes and suggestions</td><td>Remove me from the leaderboard. Deleted at once.</td><td>Session times under a random number, the record of a paid name change, and reports others sent about you. None of them contains your name. Write to us to have these deleted too.</td></tr>
+        <tr><td>Friend list and Town</td><td>On the Together screen, or by writing to us</td><td>Room and town reports, 180 days</td></tr>
+        <tr><td>Invite record and subscription sync code</td><td>By writing to us</td><td>Nothing</td></tr>
+        <tr><td>Purchase record at RevenueCat</td><td>By writing to us</td><td>The App Store and Google Play keep their own payment records</td></tr>
+        <tr><td>Measurement and crash data at Google</td><td>By itself: events after 2 months, per-user summaries after 14 months, crash reports after 90 days</td><td>These records don't contain your name, so we can't tell which ones are yours</td></tr>
+        </tbody>
+        </table>
+      </div>
+      </section>
+      <section id="email">
+      <h2 data-i18n="del_mail_h">Delete by email</h2>
+      <div data-i18n="del_mail_b">
+        <p>If you don't have the app anymore, or for the records above that need you to write to us, email <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> with the subject "Delete my data". Add the support code from Settings so we know the record is yours. If you don't have the code, give us your leaderboard name and we will check with a few questions. We delete the data within 30 days at the latest and let you know.</p>
+      </div>
+      </section>
+      <section id="subscription">
+      <h2 data-i18n="del_sub_h">Your subscription</h2>
+      <div data-i18n="del_sub_b">
+        <p>Deleting your data does not cancel your subscription. Cancel it first in the subscription settings of the App Store or Google Play.</p>
+        <p>The details are in the <a href="./privacy.html">privacy policy</a>.</p>
+      </div>
+      </section>
     </div>
   </main>
 
@@ -161,6 +215,7 @@
         <div><h5 data-i18n="ft_supportH">Support</h5><a href="./support.html" data-i18n="ft_help">Help Center</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Contact Us</a></div>
         <div><h5 data-i18n="ft_legalH">Legal</h5><a href="./privacy.html" data-i18n="ft_privacy">Privacy Policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of Service</a><a href="./delete.html" data-i18n="ft_delete">Delete Your Data</a></div>
       </div>
+      <p class="ft-exams" data-i18n="ft_exams">Study Sprint Timer is an independent app. It is not affiliated with ÖSYM, College Board, ETS or any other exam body.</p>
       <div class="ft-bar" data-i18n="ft_copy">© 2026 Study Sprint Timer · Harun Doğdu</div>
     </div>
   </footer>
