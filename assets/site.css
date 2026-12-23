@@ -193,7 +193,7 @@ h1.hl, h2.hl { font-size:min(var(--fs), calc(100cqw / var(--ems, 10.4))); white-
 
 /* ---------- Ana sayfa: renkli paneller ---------- */
 .panels { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:var(--gap); padding-block:84px 0; }
-.panel { position:relative; isolation:isolate; color:#fff; border-radius:44px; scroll-margin-top:104px; }
+.panel { position:relative; isolation:isolate; color:#fff; border-radius:44px; }
 .panel .txt { position:relative; z-index:3; }
 .panel h2 { line-height:1.04; }
 .panel p { margin-top:clamp(18px,2vw,26px); font-size:clamp(1rem, .85rem + .3vw, 1.09rem); line-height:1.55; font-weight:500; max-width:31em; }
@@ -389,7 +389,7 @@ h1.hl, h2.hl { font-size:min(var(--fs), calc(100cqw / var(--ems, 10.4))); white-
 .page { max-width:calc(1040px + 2*var(--pad)); padding-block:84px 96px; }
 .prose { max-width:44em; min-width:0; }
 .prose h2, .prose h3, .toc a { overflow-wrap:break-word; -webkit-hyphens:auto; hyphens:auto; }
-.prose h2 { margin:44px 0 12px; font-size:1.55rem; line-height:1.2; scroll-margin-top:104px; }
+.prose h2 { margin:44px 0 12px; font-size:1.55rem; line-height:1.2; }
 .prose h3 { margin:28px 0 8px; font-size:1.18rem; line-height:1.3; }
 .prose > :first-child, .prose > section:first-child > :first-child { margin-top:0; }
 .prose p, .prose li, .prose td { line-height:1.7; overflow-wrap:break-word; }
@@ -436,7 +436,7 @@ h1.hl, h2.hl { font-size:min(var(--fs), calc(100cqw / var(--ems, 10.4))); white-
 .contact .mail { text-align:center; font-size:.95rem; overflow-wrap:anywhere; }
 .faq section + section { margin-top:44px; }
 .faq h2 { font-size:1.6rem; margin-bottom:16px; }
-.faq details { margin-top:12px; border-radius:24px; background:var(--surface); box-shadow:var(--shadow); scroll-margin-top:104px; }
+.faq details { margin-top:12px; border-radius:24px; background:var(--surface); box-shadow:var(--shadow); }
 .faq summary { display:flex; align-items:center; justify-content:space-between; gap:18px; min-height:64px; padding:16px 24px; font-family:var(--head); font-weight:800; font-size:1.12rem; line-height:1.3; cursor:pointer; list-style:none; border-radius:24px; }
 .faq summary::-webkit-details-marker { display:none; }
 .faq summary svg { width:20px; height:20px; flex:none; color:var(--accent); transition:transform .2s var(--ease); }
