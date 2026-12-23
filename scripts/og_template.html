@@ -1,55 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8" />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<!-- og.jpg şablonu (1200x630). Renkler, yazı tipleri ve sahne sitenin kendi stilinden gelir;
+     ana sayfadaki ekranlar ya da renkler değişince: python3 scripts/gen_og.py -->
+<link rel="stylesheet" href="../assets/site.css" />
 <style>
-  /* og.png sablonu. index.html'deki paletle ayni degerler; renk degisirse
-     burasi da guncellenir ve `python3 scripts/gen_og.py` yeniden uretir. */
-  :root{
-    --accent:#b380ff; --accent2:#cc99ff; --accent-ink:#c49cff;
-    --bg:#0c0714; --surface:#1b1328; --ink:#f8f4ff; --muted:#b4a9c6;
-    --frame:#2c2140; --on-accent:#1d0b38;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{width:1200px;height:630px;background:var(--bg);font-family:'Manrope',sans-serif;
-       color:var(--ink);overflow:hidden;position:relative}
-  .glow{position:absolute;width:900px;height:900px;right:-220px;top:-320px;border-radius:50%;
-        background:radial-gradient(circle,rgba(179,128,255,0.20),transparent 62%)}
-  .pad{position:absolute;inset:0;padding:72px 76px;display:flex;justify-content:space-between}
-  .left{width:640px;display:flex;flex-direction:column}
-  .brand{display:flex;align-items:center;gap:18px;margin-bottom:52px}
-  .brand img{width:52px;height:52px;border-radius:13px;display:block}
-  .brand span{font-family:'Space Grotesk',sans-serif;font-size:29px;font-weight:700;letter-spacing:-0.02em}
-  h1{font-family:'Space Grotesk',sans-serif;font-size:66px;line-height:1.06;font-weight:700;
-     letter-spacing:-0.03em;margin-bottom:26px}
-  h1 em{color:var(--accent-ink);font-style:normal}
-  p{font-size:25px;color:var(--muted);line-height:1.4;margin-bottom:34px}
-  .pills{display:flex;gap:14px}
-  .pill{background:rgba(179,128,255,0.12);border:1px solid rgba(179,128,255,0.28);
-        color:var(--accent-ink);padding:13px 22px;border-radius:999px;font-size:19px;font-weight:700}
-  /* Telefon kadraja tam sigmali: 630px yukseklikte alttan kesilirse yarim
-     cihaz gorunuyor (ilk uretimde oldu). */
-  .phone{width:246px;height:486px;border-radius:38px;background:var(--frame);padding:8px;
-         align-self:center;box-shadow:0 34px 76px rgba(0,0,0,0.55)}
-  .phone img{width:100%;height:100%;object-fit:cover;object-position:top;
-             border-radius:31px;display:block}
+  body { width:1200px; height:630px; overflow:hidden; }
+  .og { position:relative; isolation:isolate; width:1200px; height:630px; overflow:hidden; color:#fff; }
+  .og .sky { --sx:72%; --sy:66%; --rx:560px; --ry:430px; border-radius:0; }
+  .text { position:absolute; z-index:3; left:62px; top:60px; }
+  .text .brand { gap:16px; font-size:31px; }
+  .text .brand img { width:62px; height:62px; border-radius:15px; }
+  .text h1.hl { margin-top:58px; font-size:82px; line-height:1; }
+  .text p { margin-top:46px; font-size:29px; line-height:1.4; font-weight:600; }
+  .og .stage { position:absolute; left:512px; top:128px; width:690px; margin:0; }
 </style>
 </head>
 <body>
-  <div class="glow"></div>
-  <div class="pad">
-    <div class="left">
-      <div class="brand"><img src="../icon.png" alt="" /><span>Study Sprint Timer</span></div>
-      <h1>Focus in timed <em>study sprints.</em></h1>
-      <p>Pomodoro, streaks and an owl village that grows.</p>
-      <div class="pills">
-        <div class="pill">Works offline</div>
-        <div class="pill">8 languages</div>
-        <div class="pill">iPhone &middot; iPad &middot; Android</div>
-      </div>
-    </div>
-    <div class="phone"><img src="../shots/en/v165-village.webp" alt="" /></div>
+<div class="og p-purple">
+  <div class="sky"></div>
+  <div class="text">
+    <div class="brand"><img src="../icon.png" alt="" />Study Sprint Timer</div>
+    <h1 class="hl"><span class="l1">Study with</span> <span class="l2">your owl.</span></h1>
+    <p>For iPhone, iPad,<br />Apple Watch and Android</p>
   </div>
+  <div class="stage scene">
+    <div class="dev ipad d-ipad"><img src="../assets/screens/en/ipad-focus.webp" width="1120" height="1612" alt="" /></div>
+    <div class="dev iphone d-iphone"><img src="../assets/screens/en/home.webp" width="660" height="1428" alt="" /></div>
+    <div class="dev android d-android"><img src="../assets/screens/en/android-town.webp" width="640" height="1422" alt="" /></div>
+    <img class="st owl" src="../assets/stickers/owl-brand.webp" width="535" height="466" alt="" />
+    <img class="st prop" src="../assets/stickers/hourglass.webp" width="207" height="322" alt="" />
+  </div>
+</div>
 </body>
 </html>

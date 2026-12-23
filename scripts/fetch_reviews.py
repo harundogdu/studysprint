@@ -102,6 +102,15 @@ def clean(body: str) -> str:
     return cut.rsplit(" ", 1)[0].strip() + "…"
 
 
+def short_name(nickname: str) -> str:
+    """Soyadın yalnız baş harfi yayımlanır ("Ayşe Kaya" -> "Ayşe K."); tek kelimelik takma ad aynen kalır."""
+    parts = nickname.split()
+    if len(parts) < 2:
+        return nickname.strip()
+    initial = parts[-1][0]
+    return f'{parts[0]} {"İ" if initial == "i" else initial.upper()}.'
+
+
 def load_play() -> list:
     path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                         "play_reviews.json")
@@ -168,7 +177,7 @@ def main() -> int:
         "appStoreReviews": len(apple),
         "playReviews": len(play),
         "averageRating": average,
-        "reviews": [dict(r, body=clean(r["body"])) for r in picked],
+        "reviews": [dict(r, body=clean(r["body"]), nickname=short_name(r["nickname"])) for r in picked],
     }
 
     out = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
