@@ -13,14 +13,14 @@
 <meta property="og:url" content="https://studysprinttimer.com/" />
 <meta property="og:title" content="Study Sprint Timer: study with your owl" />
 <meta property="og:description" content="A study timer for iPhone, iPad, Apple Watch and Android. Build a town with friends, count down to your exam and see every hour you put in." />
-<meta property="og:image" content="https://studysprinttimer.com/og.png" />
+<meta property="og:image" content="https://studysprinttimer.com/og.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="Study Sprint Timer on an iPad and two phones, with the app's owl" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Study Sprint Timer: study with your owl" />
 <meta name="twitter:description" content="A study timer for iPhone, iPad, Apple Watch and Android. Build a town with friends, count down to your exam and see every hour you put in." />
-<meta name="twitter:image" content="https://studysprinttimer.com/og.png" />
+<meta name="twitter:image" content="https://studysprinttimer.com/og.jpg" />
 <link rel="icon" type="image/png" href="./favicon.png" />
 <link rel="apple-touch-icon" href="./icon.png" />
 <link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
@@ -53,17 +53,18 @@
 <header class="nav" id="nav">
   <div class="wrap">
     <div class="nav-in">
-      <a class="brand" href="./"><img src="./icon.png" width="38" height="38" alt="" />Study Sprint Timer</a>
+      <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
       <nav class="links" aria-label="Main" data-i18n-label="nav_label">
         <a href="./#features" data-i18n="nav_features">Features</a>
         <a href="./#devices" data-i18n="nav_devices">Devices</a>
         <a href="./#reviews" data-i18n="nav_reviews">Reviews</a>
         <a href="./support.html" data-i18n="nav_support">Support</a>
+        <a class="get" href="./#get" data-i18n="nav_get">Get the app</a>
       </nav>
       <div class="nav-right">
         <button type="button" class="icon-btn theme" id="themeToggle" aria-label="Switch between light and dark" data-i18n-label="theme_label"><svg class="sun" aria-hidden="true"><use href="./assets/icons.svg#sun"/></svg><svg class="moon" aria-hidden="true"><use href="./assets/icons.svg#moon"/></svg></button>
         <div class="lang" id="lang">
-          <button type="button" class="lang-btn" aria-expanded="false" aria-controls="langMenu" aria-label="Language" data-i18n-label="lang_label"><svg class="globe" aria-hidden="true"><use href="./assets/icons.svg#globe"/></svg><span id="langCode">EN</span><svg class="chev" aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></button>
+          <button type="button" class="lang-btn" aria-expanded="false" aria-controls="langMenu"><svg class="globe" aria-hidden="true"><use href="./assets/icons.svg#globe"/></svg><span class="vh" data-i18n="lang_label">Language</span><span id="langCode">EN</span><svg class="chev" aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></button>
           <div class="lang-menu" id="langMenu"></div>
         </div>
         <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu" data-i18n-label="menu_label"><svg aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg></button>
@@ -112,7 +113,7 @@
       <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="town_l1">Build a town</span> <span class="l2" data-i18n="town_l2">with friends.</span></h2>
-        <p data-i18n="town_p">Everyone gets a house on the square. The days you study together build the fountain, the park and the library. Buildings open through taking part, not with money.</p>
+        <p data-i18n="town_p">Everyone gets a house on the square. The days you study together build the fountain, the park and the library. Nobody can buy a building. They open as you study.</p>
         <ul class="ticks">
           <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t1">In a town for two, you and a friend share one streak.</span></li>
           <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t2">Starting a town for five takes Premium. Joining one by invite is open to everyone.</span></li>
@@ -149,9 +150,9 @@
         <h2 class="hl"><span class="l1" data-i18n="war_l1">Dress up</span> <span class="l2" data-i18n="war_l2">your owl.</span></h2>
         <p data-i18n="war_p">Hats, glasses, scarves, cardigans. Try things on in the mirror, then get what you like with the coins you collect as you study.</p>
         <div class="tries" role="group" aria-label="Try a look on the phone" data-i18n-label="war_try">
-          <button type="button" data-look="wardrobe" aria-pressed="false" data-i18n="war_b1">Saved look</button>
-          <button type="button" data-look="wardrobe-street" aria-pressed="true" data-i18n="war_b2">Street set</button>
-          <button type="button" data-look="wardrobe-sweet" aria-pressed="false" data-i18n="war_b3">Sweet set</button>
+          <button type="button" data-look="wardrobe" aria-pressed="false" data-i18n="war_b1">Saved</button>
+          <button type="button" data-look="wardrobe-street" aria-pressed="true" data-i18n="war_b2">Street</button>
+          <button type="button" data-look="wardrobe-sweet" aria-pressed="false" data-i18n="war_b3">Sweet</button>
         </div>
       </div>
       <div class="art scene">
@@ -244,7 +245,7 @@
       <div class="cards">
         <article class="card wide reveal"><h3 data-i18n="c_exam_h">How many days to your exam?</h3><p data-i18n="c_exam_p">SAT, ACT, AP, A levels and GCSEs come ready to add. When a date turns official, your countdown fixes itself. Keep your mock exam results in the same place.</p><img src="./assets/stickers/medal.webp" width="222" height="322" alt="" loading="lazy" /></article>
         <article class="card wide reveal"><h3 data-i18n="c_books_h">Your books are in here too</h3><p data-i18n="c_books_p">Note your page, your quotes and a daily reading goal. The books you finish line up in your library in the Village.</p><img src="./assets/stickers/books.webp" width="354" height="322" alt="" loading="lazy" /></article>
-        <article class="card reveal"><h3 data-i18n="c_plan_h">Plan your week</h3><p data-i18n="c_plan_p">Spread your subjects over the days. Today's plan is waiting for you in Focus.</p></article>
+        <article class="card reveal"><h3 data-i18n="c_plan_h">Plan your week</h3><p data-i18n="c_plan_p">Spread your subjects over the days. Today's plan shows up in Focus.</p></article>
         <article class="card reveal"><h3 data-i18n="c_sound_h">20 focus sounds</h3><p data-i18n="c_sound_p">Rain, café, fireplace, waves. Ten are open to everyone, ten come with Premium.</p></article>
         <article class="card reveal"><h3 data-i18n="c_look_h">40 themes, 15 timers</h3><p data-i18n="c_look_p">See it live, then pick. 12 themes and 6 timers are open to everyone, the rest come with Premium.</p></article>
         <article class="card reveal"><h3 data-i18n="c_shield_h">Focus Shield</h3><p data-i18n="c_shield_p">The apps you choose stay closed while a session runs. On iPhone and iPad, with Premium.</p></article>
@@ -265,7 +266,7 @@
           <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_1">Towns are here: a shared square with your group, buildings you build together and a weekly Town leaderboard.</span></li>
           <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_2">Start at the same time as a friend from the Start together panel in Focus. No chat.</span></li>
           <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_3">Your owl has a home now; it hops when you tap it, stretches in the morning and sleeps at night.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_4">Change the Focus background, get a stamp for every study day, exam dates ready to add, and My Library in the Village.</span></li>
+          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_4">Change the Focus background and collect a stamp for every study day. Exam dates are ready to add. Finished books sit in My Library in the Village.</span></li>
         </ul>
       </div>
     </div>
@@ -317,7 +318,7 @@
   <div class="wrap">
     <div class="foot-in">
       <div>
-        <a class="brand" href="./"><img src="./icon.png" width="38" height="38" alt="" />Study Sprint Timer</a>
+        <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
         <p class="desc" data-i18n="ft_desc">A study timer with an owl, for iPhone, iPad, Apple Watch and Android.</p>
         <div class="socials">
           <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>

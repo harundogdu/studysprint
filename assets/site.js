@@ -94,17 +94,19 @@
     });
   }
 
-  // İki satırlı renkli başlıkların em cinsinden genişliği (--ems): CSS bununla yazıyı kutuya sığdırır.
+  // Başlığın em cinsinden genişliği (--ems): CSS bununla yazıyı kutuya sığdırır.
+  // Renkli başlıkta en geniş satır, düz sayfa başlığında en uzun kelime ölçülür.
   var pen = document.createElement('canvas').getContext('2d');
   function fit() {
-    var heads = document.querySelectorAll('.hl');
+    var heads = document.querySelectorAll('.hl, .page-hero h1');
     if (!heads.length || !pen) return;
     function measure() {
       pen.font = '900 100px Nunito, sans-serif';
       heads.forEach(function (h) {
         var one = h.querySelector('.l1'), two = h.querySelector('.l2');
-        var w = Math.max(pen.measureText(one.textContent).width, pen.measureText(two.textContent).width + 72) / 100;
-        h.style.setProperty('--ems', (w + .06).toFixed(2));
+        var parts = two ? [pen.measureText(one.textContent).width, pen.measureText(two.textContent).width + 72]
+          : h.textContent.trim().split(/\s+/).map(function (word) { return pen.measureText(word).width; });
+        h.style.setProperty('--ems', (Math.max.apply(null, parts) / 100 + .06).toFixed(2));
       });
     }
     measure();
@@ -137,6 +139,7 @@
     function set(open) { box.classList.toggle('open', open); button.setAttribute('aria-expanded', open ? 'true' : 'false'); }
     button.addEventListener('click', function (e) { e.stopPropagation(); set(!box.classList.contains('open')); });
     document.addEventListener('click', function (e) { if (!box.contains(e.target)) set(false); });
+    box.addEventListener('focusout', function (e) { if (e.relatedTarget && !box.contains(e.relatedTarget)) set(false); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && box.classList.contains('open')) { set(false); button.focus(); } });
     return set;
   }
@@ -147,7 +150,7 @@
     LANGS.forEach(function (l) {
       var b = document.createElement('button');
       b.type = 'button'; b.lang = l[0]; b.textContent = l[1];
-      b.addEventListener('click', function () { store('sst_lang', l[0]); apply(l[0]); setLang(false); });
+      b.addEventListener('click', function () { store('sst_lang', l[0]); apply(l[0]); setLang(false); langBox.querySelector('.lang-btn').focus(); });
       menu.appendChild(b);
     });
   }
