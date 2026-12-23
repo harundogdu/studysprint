@@ -75,14 +75,12 @@
   function contents() {
     var box = document.getElementById('toc');
     if (!box) return;
-    // Liste kutunun içinde kayar; kaydırma çubuğu yuvarlak köşelere binmez.
-    var list = box.querySelector('div') || box.appendChild(document.createElement('div'));
-    list.textContent = '';
+    box.querySelectorAll('a').forEach(function (a) { a.remove(); });
     document.querySelectorAll('.prose h2').forEach(function (h, i) {
       if (!h.id) h.id = (h.getAttribute('data-i18n') || 'part-' + (i + 1)).replace(/_/g, '-');
       var a = document.createElement('a');
       a.href = '#' + h.id; a.textContent = h.textContent;
-      list.appendChild(a);
+      box.appendChild(a);
     });
   }
 

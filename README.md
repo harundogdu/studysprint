@@ -47,8 +47,6 @@ The app and the site are in 8 languages: EN, TR, DE, ES, FR, RU, PT-BR, ID.
 3. Any screen that changed, in `assets/screens/`, then `python3 scripts/gen_og.py`.
 4. Counts such as themes, timers and sounds (`c_look_*`, `c_sound_*`), and the answers in `support.html`.
 
-5. `python3 scripts/stamp_assets.py`, see below.
-
 If the app icon changes: `icon.png`, `favicon.png` and `assets/icon.webp` (132 px).
 If the TikTok name changes, search the repo for `study.sprint.time`.
 
@@ -57,11 +55,6 @@ If the TikTok name changes, search the repo for `study.sprint.time`.
 ```bash
 python3 -m http.server 8000
 ```
-
-After any change to a `.css` or `.js` file, run `python3 scripts/stamp_assets.py` before you commit.
-It writes a short hash into the links (`site.css?v=1a2b3c4d`). Cloudflare tells browsers to keep
-these files for 4 hours, so without a new address a returning visitor gets the new page with the
-old styles and texts.
 
 ## Deployment
 
