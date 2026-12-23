@@ -15,10 +15,11 @@ The app and the site are in 8 languages: EN, TR, DE, ES, FR, RU, PT-BR, ID.
 | --- | --- |
 | `index.html` | Home page. Texts in `assets/home.js`. |
 | `support.html` | Questions and answers. Texts in `assets/support.js`. |
-| `privacy.html`, `terms.html`, `delete.html` | Legal pages. Texts in `legal.js` (no Indonesian yet, English is shown). |
+| `privacy.html`, `terms.html`, `delete.html` | Legal pages. Texts in `legal.js`. |
 | `get.html` | Sends the visitor to the right store. `?s=sinav`, `plan`, `ses`, `kitap` or `baykus` opens the matching App Store page on iPhone. |
 | `404.html` | Opens for any unknown address, however deep, so its paths start with `/`. |
 | `assets/site.css`, `assets/site.js` | Shared by every page: colors, devices, stickers, top bar, footer, language and theme. |
+| `assets/boot.js` | Runs in the head before anything is drawn: theme, language, loading screen. `data-hero` on its tag lists the first screens to download. |
 | `assets/screens/<lang>/` | Real app screens in that language, from 1.6.8. There is no Indonesian iPad set, so the English one is shown. |
 | `assets/stickers/`, `assets/icons.svg`, `assets/fonts/` | Owls and objects from the app, icons, and Nunito + Inter (OFL). |
 | `reviews.json` | Rating and review cards. Refreshed every Monday by `.github/workflows/reviews.yml` with `scripts/fetch_reviews.py`. Last names are cut to an initial. |
