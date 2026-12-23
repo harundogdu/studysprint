@@ -108,7 +108,7 @@
 </table>
 <p>Bir mahkeme ya da yetkili kurum yasaya dayanarak isterse, istediği bilgiyi ona da veririz.</p>`,
       priv_abroad_h:`Yurt dışına aktarım`,
-      priv_abroad_b:`<p>Veritabanlarımız Avrupa'da durur. Yukarıdaki şirketler verini Avrupa Birliği ve ABD dahil başka ülkelerdeki sunucularında da işleyebilir. Türkiye'den kullanıyorsan verin yurt dışına çıkmış olur.</p>
+      priv_abroad_b:`<p>Veritabanlarımız Avrupa'da durur. Haftada bir alınan şifreli yedekleri geliştiricinin Türkiye'deki bilgisayarında durur. Yukarıdaki şirketler verini Avrupa Birliği ve ABD dahil başka ülkelerdeki sunucularında da işleyebilir. Türkiye'den kullanıyorsan verin yurt dışına çıkmış olur.</p>
 <p>Avrupa'dan yapılan aktarımlarda <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> ve <a href="https://www.revenuecat.com/dpa">RevenueCat</a> ile aramızdaki veri işleme koşulları Avrupa Komisyonu'nun standart sözleşme maddelerini içerir.</p>`,
       priv_kids_h:`Çocuklar ve gençler`,
       priv_kids_b:`<p>Study Sprint Timer 13 yaş ve üstü öğrenciler için hazırlanıyor. 18 yaşından küçüksen bu metni velinle birlikte oku.</p>
@@ -143,7 +143,7 @@
       priv_delete_h:`Verini silmek`,
       priv_delete_b:`<p>Sunucudaki profilini Ayarlar › Cihazlar ve veriler › Cihazlar ve eşitleme › Sunucudaki verimi sil yolundan silersin. 7 gün içinde vazgeçebilirsin. Telefonundaki kayıtlara dokunulmaz.</p>
 <p>Bu adım lider tablosunu, arkadaş listeni, Kasaba'yı, davet kaydını ve RevenueCat'teki satın alma kaydını silmez. Her biri için ne yapacağın ve geriye neyin kaldığı <a href="./delete.html">Verini sil</a> sayfasında.</p>
-<p>Sunucularımızdan silinen kayıt, bir arızada veritabanını geri yükleyebilmemiz için Cloudflare'ın tuttuğu yedekte en çok 30 gün daha durur. Sonra oradan da silinir.</p>`,
+<p>Sunucularımızdan silinen kayıt, bir arızada veritabanını geri yükleyebilmemiz için Cloudflare'ın tuttuğu yedekte en çok 30 gün daha durur. Sonra oradan da silinir. Haftada bir aldığımız şifreli yedekte ise yaklaşık 8 hafta daha kalabilir, sonra o yedekle birlikte silinir.</p>`,
       priv_sec_h:`Güvenlik`,
       priv_sec_b:`<p>Verin telefonunla sunucularımız arasında şifreli bağlantıyla gider. Sunuculardaki kayıtlara yalnız geliştirici erişebilir. Bir sızıntı olursa Kişisel Verileri Koruma Kurulu'na en geç 72 saat içinde, etkilenen kullanıcılara da gecikmeden haber veririz.</p>`,
       priv_site_h:`Bu site`,
@@ -237,7 +237,7 @@
 <tr><td>Google'daki ölçüm ve hata kayıtları</td><td>Kendiliğinden: olaylar 2 ay, kullanıcıya bağlı özetler 14 ay, hata kayıtları 90 gün</td><td>Bu kayıtlarda adın olmadığı için hangisinin senin olduğunu bulamayız</td></tr>
 </tbody>
 </table>
-<p>Sunucularımızdan silinen kayıt, bir arızada veritabanını geri yükleyebilmemiz için Cloudflare'ın tuttuğu yedekte en çok 30 gün daha durur. Sonra oradan da silinir.</p>`,
+<p>Sunucularımızdan silinen kayıt, bir arızada veritabanını geri yükleyebilmemiz için Cloudflare'ın tuttuğu yedekte en çok 30 gün daha durur. Sonra oradan da silinir. Haftada bir aldığımız şifreli yedekte ise yaklaşık 8 hafta daha kalabilir, sonra o yedekle birlikte silinir.</p>`,
       del_mail_h:`E-postayla silmek`,
       del_mail_b:`<p>Uygulama elinde değilse ya da yukarıda "bize yaz" dediğimiz kayıtlar için <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> adresine "Verimi sil" yaz. Kaydın sana ait olduğunu anlamamız için Ayarlar'daki destek kodunu ekle. Kodun yoksa lider tablosundaki adını yaz, birkaç soruyla doğrularız. En geç 30 gün içinde siler ve sana haber veririz.</p>`,
       del_sub_h:`Aboneliğin`,
@@ -350,7 +350,7 @@
 </table>
 <p>Wenn ein Gericht oder eine Behörde auf gesetzlicher Grundlage Auskunft verlangt, geben wir die verlangten Angaben heraus.</p>`,
       priv_abroad_h:`Übermittlung in andere Länder`,
-      priv_abroad_b:`<p>Unsere Datenbanken liegen in Europa. Die genannten Firmen können deine Daten auch auf Servern in anderen Ländern verarbeiten, darunter die Europäische Union und die USA. Der Entwickler arbeitet von der Türkei aus.</p>
+      priv_abroad_b:`<p>Unsere Datenbanken liegen in Europa. Ihre wöchentliche verschlüsselte Sicherung liegt auf dem Computer des Entwicklers in der Türkei. Die genannten Firmen können deine Daten auch auf Servern in anderen Ländern verarbeiten, darunter die Europäische Union und die USA. Der Entwickler arbeitet von der Türkei aus.</p>
 <p>Für Übermittlungen aus Europa enthalten unsere Bedingungen zur Datenverarbeitung mit <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> und <a href="https://www.revenuecat.com/dpa">RevenueCat</a> die Standardvertragsklauseln der Europäischen Kommission.</p>`,
       priv_kids_h:`Kinder und Jugendliche`,
       priv_kids_b:`<p>Study Sprint Timer ist für Lernende ab 13 Jahren gemacht. Wenn du unter 18 bist, lies diesen Text bitte mit deinen Eltern oder Sorgeberechtigten.</p>
@@ -385,7 +385,7 @@
       priv_delete_h:`Daten löschen`,
       priv_delete_b:`<p>Dein Profil auf unserem Server löschst du unter Einstellungen › Geräte und Daten › Geräte und Sync › Meine Serverdaten löschen. 7 Tage lang kannst du es dir anders überlegen. Auf deinem Handy ändert sich nichts.</p>
 <p>Dieser Schritt löscht nicht deinen Eintrag in der Bestenliste, deine Freundesliste, dein Städtchen, deine Einladungsdaten und deinen Kaufeintrag bei RevenueCat. Was du dafür tust und was übrig bleibt, steht auf der Seite <a href="./delete.html">Daten löschen</a>.</p>
-<p>Was von unseren Servern gelöscht wird, bleibt noch bis zu 30 Tage in der Sicherung, die Cloudflare aufbewahrt, damit wir die Datenbank nach einem Ausfall wiederherstellen können. Danach wird es auch dort gelöscht.</p>`,
+<p>Was von unseren Servern gelöscht wird, bleibt noch bis zu 30 Tage in der Sicherung, die Cloudflare aufbewahrt, damit wir die Datenbank nach einem Ausfall wiederherstellen können. Danach wird es auch dort gelöscht. In der verschlüsselten Sicherung, die wir einmal pro Woche anlegen, kann es noch etwa 8 Wochen bleiben und wird dann mit dieser Sicherung gelöscht.</p>`,
       priv_sec_h:`Sicherheit`,
       priv_sec_b:`<p>Zwischen deinem Handy und unseren Servern laufen die Daten verschlüsselt. Auf die Daten auf den Servern kann nur der Entwickler zugreifen. Bei einer Datenpanne informieren wir die Behörde innerhalb von 72 Stunden und die betroffenen Personen ohne Verzögerung.</p>`,
       priv_site_h:`Diese Website`,
@@ -479,7 +479,7 @@
 <tr><td>Mess- und Fehlerdaten bei Google</td><td>Von selbst: Ereignisse nach 2 Monaten, Zusammenfassungen je Nutzer nach 14 Monaten, Fehlerberichte nach 90 Tagen</td><td>Diese Daten enthalten deinen Namen nicht, daher können wir nicht erkennen, welche zu dir gehören</td></tr>
 </tbody>
 </table>
-<p>Was von unseren Servern gelöscht wird, bleibt noch bis zu 30 Tage in der Sicherung, die Cloudflare aufbewahrt, damit wir die Datenbank nach einem Ausfall wiederherstellen können. Danach wird es auch dort gelöscht.</p>`,
+<p>Was von unseren Servern gelöscht wird, bleibt noch bis zu 30 Tage in der Sicherung, die Cloudflare aufbewahrt, damit wir die Datenbank nach einem Ausfall wiederherstellen können. Danach wird es auch dort gelöscht. In der verschlüsselten Sicherung, die wir einmal pro Woche anlegen, kann es noch etwa 8 Wochen bleiben und wird dann mit dieser Sicherung gelöscht.</p>`,
       del_mail_h:`Per E-Mail löschen`,
       del_mail_b:`<p>Wenn du die App nicht mehr hast oder für die Daten, bei denen oben „per Nachricht an uns“ steht, schreib an <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> mit dem Betreff „Meine Daten löschen“. Gib den Support-Code aus den Einstellungen an, damit wir wissen, dass der Eintrag dir gehört. Ohne Code nenn uns deinen Namen in der Bestenliste, wir klären es mit ein paar Fragen. Wir löschen spätestens innerhalb von 30 Tagen und geben dir Bescheid.</p>`,
       del_sub_h:`Dein Abo`,
@@ -592,7 +592,7 @@
 </table>
 <p>Si un tribunal o una autoridad pide información con base en la ley, entregamos lo que pide.</p>`,
       priv_abroad_h:`Transferencias a otros países`,
-      priv_abroad_b:`<p>Nuestras bases de datos están en Europa. Las empresas de arriba también pueden procesar tus datos en servidores de otros países, entre ellos la Unión Europea y Estados Unidos. El desarrollador trabaja desde Turquía.</p>
+      priv_abroad_b:`<p>Nuestras bases de datos están en Europa. Su copia cifrada semanal se guarda en el ordenador del desarrollador, en Turquía. Las empresas de arriba también pueden procesar tus datos en servidores de otros países, entre ellos la Unión Europea y Estados Unidos. El desarrollador trabaja desde Turquía.</p>
 <p>Para las transferencias desde Europa, nuestras condiciones de tratamiento de datos con <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> y <a href="https://www.revenuecat.com/dpa">RevenueCat</a> incluyen las cláusulas contractuales tipo de la Comisión Europea.</p>`,
       priv_kids_h:`Niños y adolescentes`,
       priv_kids_b:`<p>Study Sprint Timer está hecho para estudiantes de 13 años o más. Si tienes menos de 18, lee este texto con tu madre, tu padre o tu tutor.</p>
@@ -627,7 +627,7 @@
       priv_delete_h:`Borrar tus datos`,
       priv_delete_b:`<p>Para borrar tu perfil de nuestro servidor, ve a Ajustes › Dispositivos y datos › Dispositivos y sincronización › Eliminar mis datos del servidor. Tienes 7 días para cambiar de idea. En tu teléfono no se toca nada.</p>
 <p>Este paso no borra tu registro de la clasificación, tu lista de amigos, tu pueblo, tus invitaciones ni tu registro de compras en RevenueCat. La página <a href="./delete.html">Borrar tus datos</a> explica qué hacer con cada uno y qué queda.</p>
-<p>Lo que se borra de nuestros servidores sigue hasta 30 días más en la copia que Cloudflare guarda para que podamos restaurar la base de datos si falla. Después también se borra de ahí.</p>`,
+<p>Lo que se borra de nuestros servidores sigue hasta 30 días más en la copia que Cloudflare guarda para que podamos restaurar la base de datos si falla. Después también se borra de ahí. En la copia cifrada que hacemos una vez por semana puede seguir unas 8 semanas más, y luego se borra junto con esa copia.</p>`,
       priv_sec_h:`Seguridad`,
       priv_sec_b:`<p>Los datos viajan cifrados entre tu teléfono y nuestros servidores. Solo el desarrollador puede acceder a los registros de los servidores. Si hay una filtración, avisamos a la autoridad en un máximo de 72 horas y a las personas afectadas sin demora.</p>`,
       priv_site_h:`Este sitio web`,
@@ -721,7 +721,7 @@
 <tr><td>Datos de medición y errores en Google</td><td>Solos: los eventos a los 2 meses, los resúmenes por usuario a los 14 meses, los informes de errores a los 90 días</td><td>Estos registros no llevan tu nombre, por eso no podemos saber cuáles son tuyos</td></tr>
 </tbody>
 </table>
-<p>Lo que se borra de nuestros servidores sigue hasta 30 días más en la copia que Cloudflare guarda para que podamos restaurar la base de datos si falla. Después también se borra de ahí.</p>`,
+<p>Lo que se borra de nuestros servidores sigue hasta 30 días más en la copia que Cloudflare guarda para que podamos restaurar la base de datos si falla. Después también se borra de ahí. En la copia cifrada que hacemos una vez por semana puede seguir unas 8 semanas más, y luego se borra junto con esa copia.</p>`,
       del_mail_h:`Borrar por correo`,
       del_mail_b:`<p>Si ya no tienes la app, o para los registros que arriba dicen "escribiéndonos", escribe a <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> con el asunto "Borrar mis datos". Añade el código de soporte de los Ajustes para que sepamos que el registro es tuyo. Si no tienes el código, danos tu nombre de la clasificación y lo comprobamos con unas preguntas. Borramos en un máximo de 30 días y te avisamos.</p>`,
       del_sub_h:`Tu suscripción`,
@@ -834,7 +834,7 @@
 </table>
 <p>Si un tribunal ou une autorité demande des informations en s'appuyant sur la loi, nous fournissons ce qui est demandé.</p>`,
       priv_abroad_h:`Transferts vers d'autres pays`,
-      priv_abroad_b:`<p>Nos bases de données sont en Europe. Les entreprises citées plus haut peuvent aussi traiter tes données sur leurs serveurs dans d'autres pays, dont l'Union européenne et les États-Unis. Le développeur travaille depuis la Turquie.</p>
+      priv_abroad_b:`<p>Nos bases de données sont en Europe. Leur sauvegarde chiffrée hebdomadaire est conservée sur l'ordinateur du développeur, en Turquie. Les entreprises citées plus haut peuvent aussi traiter tes données sur leurs serveurs dans d'autres pays, dont l'Union européenne et les États-Unis. Le développeur travaille depuis la Turquie.</p>
 <p>Pour les transferts hors d'Europe, nos conditions de traitement des données avec <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> et <a href="https://www.revenuecat.com/dpa">RevenueCat</a> contiennent les clauses contractuelles types de la Commission européenne.</p>`,
       priv_kids_h:`Enfants et adolescents`,
       priv_kids_b:`<p>Study Sprint Timer est faite pour les élèves et étudiants à partir de 13 ans. Si tu as moins de 18 ans, lis ce texte avec un parent ou un tuteur.</p>
@@ -869,7 +869,7 @@
       priv_delete_h:`Supprimer tes données`,
       priv_delete_b:`<p>Pour supprimer ton profil de notre serveur, va dans Réglages › Appareils et données › Appareils et synchro › Supprimer mes données du serveur. Tu as 7 jours pour changer d'avis. Rien ne change sur ton téléphone.</p>
 <p>Cette étape ne supprime ni ton entrée au classement, ni ta liste d'amis, ni ton bourg, ni tes invitations, ni tes données d'achat chez RevenueCat. La page <a href="./delete.html">Supprimer tes données</a> explique quoi faire pour chacun et ce qui reste.</p>
-<p>Ce qui est supprimé de nos serveurs reste encore jusqu'à 30 jours dans la sauvegarde que Cloudflare conserve pour nous permettre de restaurer la base de données après une panne. Ensuite, c'est supprimé de là aussi.</p>`,
+<p>Ce qui est supprimé de nos serveurs reste encore jusqu'à 30 jours dans la sauvegarde que Cloudflare conserve pour nous permettre de restaurer la base de données après une panne. Ensuite, c'est supprimé de là aussi. Dans la sauvegarde chiffrée que nous faisons une fois par semaine, cela peut rester encore environ 8 semaines, puis c'est supprimé avec cette sauvegarde.</p>`,
       priv_sec_h:`Sécurité`,
       priv_sec_b:`<p>Les données circulent chiffrées entre ton téléphone et nos serveurs. Seul le développeur peut accéder aux données des serveurs. En cas de fuite, nous prévenons l'autorité sous 72 heures et les personnes concernées sans tarder.</p>`,
       priv_site_h:`Ce site`,
@@ -963,7 +963,7 @@
 <tr><td>Données de mesure et d'erreur chez Google</td><td>Toutes seules : événements après 2 mois, résumés par utilisateur après 14 mois, rapports d'erreur après 90 jours</td><td>Ces données ne contiennent pas ton nom, nous ne pouvons donc pas savoir lesquelles sont à toi</td></tr>
 </tbody>
 </table>
-<p>Ce qui est supprimé de nos serveurs reste encore jusqu'à 30 jours dans la sauvegarde que Cloudflare conserve pour nous permettre de restaurer la base de données après une panne. Ensuite, c'est supprimé de là aussi.</p>`,
+<p>Ce qui est supprimé de nos serveurs reste encore jusqu'à 30 jours dans la sauvegarde que Cloudflare conserve pour nous permettre de restaurer la base de données après une panne. Ensuite, c'est supprimé de là aussi. Dans la sauvegarde chiffrée que nous faisons une fois par semaine, cela peut rester encore environ 8 semaines, puis c'est supprimé avec cette sauvegarde.</p>`,
       del_mail_h:`Supprimer par e-mail`,
       del_mail_b:`<p>Si tu n'as plus l'app, ou pour les données marquées « en nous écrivant », écris à <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> avec l'objet « Supprimer mes données ». Ajoute le code d'assistance des Réglages pour que nous sachions que ces données sont à toi. Sans code, donne-nous ton nom de classement et nous vérifierons avec quelques questions. Nous supprimons sous 30 jours au plus tard et nous te prévenons.</p>`,
       del_sub_h:`Ton abonnement`,
@@ -1076,7 +1076,7 @@
 </table>
 <p>Если суд или ведомство запрашивает сведения на основании закона, мы передаём то, что запрошено.</p>`,
       priv_abroad_h:`Передача в другие страны`,
-      priv_abroad_b:`<p>Наши базы данных находятся в Европе. Перечисленные компании могут обрабатывать данные и на серверах в других странах, в том числе в Европейском союзе и США. Разработчик работает из Турции.</p>
+      priv_abroad_b:`<p>Наши базы данных находятся в Европе. Их еженедельная зашифрованная копия хранится на компьютере разработчика в Турции. Перечисленные компании могут обрабатывать данные и на серверах в других странах, в том числе в Европейском союзе и США. Разработчик работает из Турции.</p>
 <p>Для передачи из Европы наши условия обработки данных с <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> и <a href="https://www.revenuecat.com/dpa">RevenueCat</a> содержат стандартные договорные положения Европейской комиссии.</p>`,
       priv_kids_h:`Дети и подростки`,
       priv_kids_b:`<p>Study Sprint Timer сделан для учащихся от 13 лет. Если тебе меньше 18, прочитай этот текст вместе с родителем или опекуном.</p>
@@ -1111,7 +1111,7 @@
       priv_delete_h:`Удаление данных`,
       priv_delete_b:`<p>Чтобы удалить профиль с нашего сервера, открой Настройки › Устройства и данные › Устройства и синхронизация › Удалить мои данные с сервера. Передумать можно в течение 7 дней. На телефоне ничего не меняется.</p>
 <p>Этот шаг не удаляет запись в рейтинге, список друзей, городок, данные приглашений и запись о покупках в RevenueCat. Что сделать с каждым и что останется, написано на странице <a href="./delete.html">«Удалить данные»</a>.</p>
-<p>Запись, удалённая с наших серверов, ещё до 30 дней остаётся в резервной копии, которую Cloudflare хранит, чтобы мы могли восстановить базу после сбоя. Потом она удаляется и оттуда.</p>`,
+<p>Запись, удалённая с наших серверов, ещё до 30 дней остаётся в резервной копии, которую Cloudflare хранит, чтобы мы могли восстановить базу после сбоя. Потом она удаляется и оттуда. В зашифрованной копии, которую мы делаем раз в неделю, запись может оставаться ещё около 8 недель, а потом удаляется вместе с этой копией.</p>`,
       priv_sec_h:`Безопасность`,
       priv_sec_b:`<p>Между телефоном и нашими серверами данные идут по зашифрованному соединению. Доступ к записям на серверах есть только у разработчика. При утечке мы сообщим ведомству в течение 72 часов, а затронутым пользователям без промедления.</p>`,
       priv_site_h:`Этот сайт`,
@@ -1205,7 +1205,7 @@
 <tr><td>Данные измерения и ошибок в Google</td><td>Сами: события через 2 месяца, сводки по пользователю через 14 месяцев, отчёты об ошибках через 90 дней</td><td>В этих записях нет твоего имени, поэтому мы не можем узнать, какие из них твои</td></tr>
 </tbody>
 </table>
-<p>Запись, удалённая с наших серверов, ещё до 30 дней остаётся в резервной копии, которую Cloudflare хранит, чтобы мы могли восстановить базу после сбоя. Потом она удаляется и оттуда.</p>`,
+<p>Запись, удалённая с наших серверов, ещё до 30 дней остаётся в резервной копии, которую Cloudflare хранит, чтобы мы могли восстановить базу после сбоя. Потом она удаляется и оттуда. В зашифрованной копии, которую мы делаем раз в неделю, запись может оставаться ещё около 8 недель, а потом удаляется вместе с этой копией.</p>`,
       del_mail_h:`Удалить по почте`,
       del_mail_b:`<p>Если приложения у тебя уже нет или в таблице написано «письмом нам», напиши на <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> с темой «Удалить мои данные». Добавь код поддержки из Настроек, чтобы мы понимали, что запись твоя. Если кода нет, назови имя в рейтинге, и мы проверим это несколькими вопросами. Удалим не позже чем за 30 дней и сообщим тебе.</p>`,
       del_sub_h:`Подписка`,
@@ -1318,7 +1318,7 @@
 </table>
 <p>Se um tribunal ou uma autoridade pedir informações com base na lei, entregamos o que for pedido.</p>`,
       priv_abroad_h:`Transferência para outros países`,
-      priv_abroad_b:`<p>Nossos bancos de dados ficam na Europa. As empresas acima também podem tratar seus dados em servidores de outros países, entre eles a União Europeia e os Estados Unidos. O desenvolvedor trabalha da Turquia. Ou seja, se você está no Brasil, seus dados saem do país.</p>
+      priv_abroad_b:`<p>Nossos bancos de dados ficam na Europa. O backup criptografado semanal deles fica no computador do desenvolvedor, na Turquia. As empresas acima também podem tratar seus dados em servidores de outros países, entre eles a União Europeia e os Estados Unidos. O desenvolvedor trabalha da Turquia. Ou seja, se você está no Brasil, seus dados saem do país.</p>
 <p>Para transferências a partir da Europa, nossos termos de tratamento de dados com <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a> e <a href="https://www.revenuecat.com/dpa">RevenueCat</a> incluem as cláusulas contratuais padrão da Comissão Europeia.</p>`,
       priv_kids_h:`Crianças e adolescentes`,
       priv_kids_b:`<p>O Study Sprint Timer é feito para estudantes de 13 anos ou mais. Se você tem menos de 18, leia este texto com seu pai, sua mãe ou responsável.</p>
@@ -1353,7 +1353,7 @@
       priv_delete_h:`Excluir seus dados`,
       priv_delete_b:`<p>Para apagar seu perfil do nosso servidor, vá em Ajustes › Dispositivos e dados › Dispositivos e sincronização › Excluir meus dados do servidor. Você tem 7 dias para mudar de ideia. Nada muda no seu celular.</p>
 <p>Este passo não apaga seu registro no ranking, sua lista de amigos, sua cidadezinha, seus convites nem o registro de compras na RevenueCat. A página <a href="./delete.html">Excluir seus dados</a> explica o que fazer em cada caso e o que fica.</p>
-<p>O que é apagado dos nossos servidores ainda fica por até 30 dias no backup que a Cloudflare guarda para podermos restaurar o banco de dados depois de uma falha. Depois é apagado de lá também.</p>`,
+<p>O que é apagado dos nossos servidores ainda fica por até 30 dias no backup que a Cloudflare guarda para podermos restaurar o banco de dados depois de uma falha. Depois é apagado de lá também. No backup criptografado que fazemos uma vez por semana, pode ficar por mais cerca de 8 semanas e depois é apagado junto com esse backup.</p>`,
       priv_sec_h:`Segurança`,
       priv_sec_b:`<p>Os dados viajam criptografados entre seu celular e nossos servidores. Só o desenvolvedor pode acessar os registros dos servidores. Se houver um vazamento, avisamos a autoridade em até 72 horas e as pessoas afetadas sem demora.</p>`,
       priv_site_h:`Este site`,
@@ -1447,7 +1447,7 @@
 <tr><td>Dados de medição e de erros no Google</td><td>Sozinhos: eventos em 2 meses, resumos por usuário em 14 meses, relatórios de erro em 90 dias</td><td>Esses registros não trazem seu nome, por isso não temos como saber quais são seus</td></tr>
 </tbody>
 </table>
-<p>O que é apagado dos nossos servidores ainda fica por até 30 dias no backup que a Cloudflare guarda para podermos restaurar o banco de dados depois de uma falha. Depois é apagado de lá também.</p>`,
+<p>O que é apagado dos nossos servidores ainda fica por até 30 dias no backup que a Cloudflare guarda para podermos restaurar o banco de dados depois de uma falha. Depois é apagado de lá também. No backup criptografado que fazemos uma vez por semana, pode ficar por mais cerca de 8 semanas e depois é apagado junto com esse backup.</p>`,
       del_mail_h:`Apagar por e-mail`,
       del_mail_b:`<p>Se você não tem mais o app, ou para os registros marcados com "escrevendo para nós", mande um e-mail para <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> com o assunto "Excluir meus dados". Inclua o código de suporte dos Ajustes para sabermos que o registro é seu. Sem o código, diga seu nome no ranking e conferimos com algumas perguntas. Apagamos em até 30 dias e avisamos você.</p>`,
       del_sub_h:`Sua assinatura`,
@@ -1560,7 +1560,7 @@
 </table>
 <p>Jika pengadilan atau pihak berwenang meminta informasi berdasarkan hukum, kami memberikan apa yang diminta.</p>`,
       priv_abroad_h:`Pengiriman ke negara lain`,
-      priv_abroad_b:`<p>Basis data kami ada di Eropa. Perusahaan di atas juga bisa memproses datamu di server mereka di negara lain, termasuk Uni Eropa dan Amerika Serikat. Pengembang bekerja dari Turki.</p>
+      priv_abroad_b:`<p>Basis data kami ada di Eropa. Cadangan terenkripsi mingguannya disimpan di komputer pengembang di Turki. Perusahaan di atas juga bisa memproses datamu di server mereka di negara lain, termasuk Uni Eropa dan Amerika Serikat. Pengembang bekerja dari Turki.</p>
 <p>Untuk pengiriman dari Eropa, ketentuan pemrosesan data kami dengan <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">Cloudflare</a>, <a href="https://firebase.google.com/terms/data-processing-terms">Google</a>, dan <a href="https://www.revenuecat.com/dpa">RevenueCat</a> memuat klausul kontrak standar Komisi Eropa.</p>`,
       priv_kids_h:`Anak dan remaja`,
       priv_kids_b:`<p>Study Sprint Timer dibuat untuk pelajar berusia 13 tahun ke atas. Jika usiamu di bawah 18 tahun, baca teks ini bersama orang tua atau wali.</p>
@@ -1595,7 +1595,7 @@
       priv_delete_h:`Menghapus datamu`,
       priv_delete_b:`<p>Untuk menghapus profilmu dari server kami, buka Pengaturan › Perangkat dan data › Perangkat dan sinkronisasi › Hapus data saya di server. Kamu punya 7 hari untuk berubah pikiran. Data di ponselmu tidak disentuh.</p>
 <p>Langkah ini tidak menghapus catatan papan peringkat, daftar teman, kota kecil, catatan undangan, dan catatan pembelianmu di RevenueCat. Halaman <a href="./delete.html">Hapus datamu</a> menjelaskan caranya satu per satu dan apa yang tersisa.</p>
-<p>Data yang dihapus dari server kami masih tersimpan hingga 30 hari lagi di cadangan yang disimpan Cloudflare agar kami bisa memulihkan basis data setelah gangguan. Setelah itu data tersebut dihapus juga dari sana.</p>`,
+<p>Data yang dihapus dari server kami masih tersimpan hingga 30 hari lagi di cadangan yang disimpan Cloudflare agar kami bisa memulihkan basis data setelah gangguan. Setelah itu data tersebut dihapus juga dari sana. Di cadangan terenkripsi yang kami buat seminggu sekali, data itu bisa tersimpan sekitar 8 minggu lagi, lalu dihapus bersama cadangan tersebut.</p>`,
       priv_sec_h:`Keamanan`,
       priv_sec_b:`<p>Data berjalan lewat koneksi terenkripsi antara ponselmu dan server kami. Hanya pengembang yang bisa membuka catatan di server. Jika terjadi kebocoran, kami memberi tahu pihak berwenang dalam 72 jam dan memberi tahu pengguna yang terdampak tanpa menunda.</p>`,
       priv_site_h:`Situs ini`,
@@ -1689,7 +1689,7 @@
 <tr><td>Data pengukuran dan kesalahan di Google</td><td>Dengan sendirinya: catatan pemakaian setelah 2 bulan, ringkasan per pengguna setelah 14 bulan, laporan kesalahan setelah 90 hari</td><td>Catatan ini tidak memuat namamu, jadi kami tidak bisa mengetahui mana yang milikmu</td></tr>
 </tbody>
 </table>
-<p>Data yang dihapus dari server kami masih tersimpan hingga 30 hari lagi di cadangan yang disimpan Cloudflare agar kami bisa memulihkan basis data setelah gangguan. Setelah itu data tersebut dihapus juga dari sana.</p>`,
+<p>Data yang dihapus dari server kami masih tersimpan hingga 30 hari lagi di cadangan yang disimpan Cloudflare agar kami bisa memulihkan basis data setelah gangguan. Setelah itu data tersebut dihapus juga dari sana. Di cadangan terenkripsi yang kami buat seminggu sekali, data itu bisa tersimpan sekitar 8 minggu lagi, lalu dihapus bersama cadangan tersebut.</p>`,
       del_mail_h:`Menghapus lewat email`,
       del_mail_b:`<p>Jika aplikasinya sudah tidak ada padamu, atau untuk catatan yang bertanda "dengan menulis kepada kami", kirim email ke <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> dengan subjek "Hapus data saya". Sertakan kode dukungan dari Pengaturan supaya kami tahu catatan itu milikmu. Jika kodenya tidak ada, sebutkan nama papan peringkatmu dan kami memeriksanya dengan beberapa pertanyaan. Kami menghapus paling lama dalam 30 hari dan memberi tahu kamu.</p>`,
       del_sub_h:`Langgananmu`,
