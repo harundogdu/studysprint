@@ -30,7 +30,7 @@
   };
   Object.keys(EXAMS).forEach(function (l) { COMMON[l].ft_exams = EXAMS[l]; });
 
-  var root = document.documentElement;
+  var root = document.documentElement, boot = window.SSTBoot || { lang: 'en' }; // boot.js: dil ve açılış ekranı
   var page = {}, listeners = [], original = {}, lang = 'en';
   var meta = document.querySelector('meta[name="description"]');
   var enTitle = document.title, enDesc = meta ? meta.content : '';
@@ -68,7 +68,7 @@
     document.title = own.title || enTitle;
     if (meta) meta.content = own.desc || enDesc;
     listeners.forEach(function (f) { f(lang, own); });
-    fit(); contents(); columns();
+    fit(); contents(); columns(); watch();
   }
 
   // Uzun sayfalarda içindekiler (#toc) başlıklardan çıkar.
@@ -118,21 +118,29 @@
     }
   }
 
-  // ?lang=tr, sonra kayıtlı seçim, sonra tarayıcının dili.
-  function firstLang() {
-    var asked = (/[?&]lang=([a-z]{2})/i.exec(location.search) || [])[1];
-    var list = [asked, store('sst_lang')].concat(navigator.languages || [navigator.language]);
-    for (var i = 0; i < list.length; i++) {
-      var c = (list[i] || '').slice(0, 2).toLowerCase();
-      if (c === 'in') c = 'id';
-      if (CODES.indexOf(c) >= 0) return c;
-    }
-    return 'en';
+  // Yüklenmekte olan resimler: ekranların yerinde parıltı görünür, çıkartmalar gelince belirir.
+  function watch() {
+    document.querySelectorAll('img').forEach(function (img) {
+      if (!img.getAttribute('src') || (img.complete && img.naturalWidth) || img.classList.contains('load')) return;
+      function done() { img.classList.remove('load'); }
+      img.classList.add('load');
+      img.addEventListener('load', done, { once: true });
+      img.addEventListener('error', done, { once: true });
+    });
   }
+
+  // Sayfa açıldıktan sonra aşağıdaki resimler de sırayla iner; kaydırınca hazır olur.
+  window.addEventListener('load', function () {
+    var net = navigator.connection || {};
+    if (net.saveData || /2g/.test(net.effectiveType || '')) return;
+    setTimeout(function () {
+      document.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+    }, 400);
+  });
 
   window.SST = {
     onLang: function (f) { listeners.push(f); },
-    page: function (dict) { page = dict; apply(firstLang()); },
+    page: function (dict) { page = dict; apply(boot.lang); if (boot.text) boot.text(); },
     lang: function () { return lang; }
   };
 
