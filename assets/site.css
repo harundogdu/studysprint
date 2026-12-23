@@ -372,7 +372,7 @@ h1.hl, h2.hl { font-size:min(var(--fs), calc(100cqw / var(--ems, 10.4))); white-
 .page-hero .fit { width:100%; }
 .page-hero h1 { --fs:clamp(2.2rem, 5vw, 3.6rem); font-size:min(var(--fs), calc(100cqw / var(--ems, 10.4))); text-shadow:0 .06em 0 var(--b1); }
 .page-hero h1.hl { --fs:clamp(2.2rem, 5.6vw, 4rem); line-height:1.04; text-shadow:none; }
-.page-hero p { max-width:27em; margin-top:16px; font-size:1.14rem; line-height:1.5; font-weight:500; }
+.page-hero p { max-width:min(27em, 44vw); margin-top:16px; font-size:1.14rem; line-height:1.5; font-weight:500; }
 .page-hero .hl + p { margin-top:28px; }
 .page-hero .upd { display:inline-block; margin-top:20px; padding:7px 16px 8px; border-radius:999px; background:#fff4c9; color:var(--b1); font-family:var(--head); font-weight:800; font-size:.98rem; line-height:1.35; }
 .page-hero .st { width:auto; height:var(--owl); right:var(--pad); bottom:-96px; }
