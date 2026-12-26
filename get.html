@@ -32,15 +32,15 @@
     }
     // Kaynak etiketi: ?k=<yer>. Android'de Play'in "referrer" alanına, iPhone'da
     // App Store kampanya adına (ct) yazılır. Yalnız listedeki adlar geçer.
-    // Apple, sağlayıcı numarası (pt) olmadan kampanyayı saymaz; numara boşken
-    // iPhone bağlantısı değişmez.
-    var provider = '';
+    // pt, App Store Connect'in kampanya bağlantısındaki sağlayıcı numarası;
+    // Apple onsuz kampanyayı saymaz.
+    var provider = '128907628';
     var sources = ['instagram', 'tiktok', 'youtube', 'facebook', 'hikaye'];
     var source = (/[?&]k=([a-z]+)/.exec(window.location.search) || [])[1];
     if (sources.indexOf(source) !== -1) {
       if (/Android/i.test(ua)) {
         target += '&referrer=' + encodeURIComponent('utm_source=' + source + '&utm_medium=social');
-      } else if (provider) {
+      } else {
         target += (target.indexOf('?') === -1 ? '?' : '&') + 'pt=' + provider + '&ct=' + source + '&mt=8';
       }
     }
