@@ -25,9 +25,9 @@
 <link rel="apple-touch-icon" href="./icon.png" />
 <link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-<script src="./assets/boot.js?v=854a0f1f"></script>
-<link rel="stylesheet" href="./assets/site.css?v=3b8c168f" />
-<link rel="prefetch" href="./legal.js?v=73d2a63d" as="script" />
+<script src="./assets/boot.js?v=a1e36dfd"></script>
+<link rel="stylesheet" href="./assets/site.css?v=be4c199a" />
+<link rel="prefetch" href="./legal.js?v=453d97a8" as="script" />
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -50,7 +50,7 @@
           <div class="lang-menu" id="langMenu"></div>
         </div>
         <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu" data-i18n-label="menu_label"><svg aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg></button>
-        <a class="btn btn-accent" href="./#get" data-i18n="nav_get">Get the app</a>
+        <a class="btn btn-quiet" href="./#get" data-i18n="nav_get">Get the app</a>
       </div>
     </div>
   </div>
@@ -59,11 +59,9 @@
 <main id="main">
 
   <section class="page-hero p-cyan">
-    <div class="sky"></div>
     <div class="wrap">
       <div class="fit">
-        <h1 class="hl"><span class="l1" data-i18n="hero_l1">Answers to</span> <span class="l2" data-i18n="hero_l2">your questions.</span></h1>
-        <p data-i18n="hero_p">Can't find yours? Write to us.</p>
+        <h1 data-i18n="nav_support">Support</h1>
       </div>
       <img class="st owl" src="./assets/stickers/owl-navy.webp" width="456" height="466" alt="" />
     </div>
@@ -72,7 +70,7 @@
   <div class="wrap page help">
     <aside class="contact" aria-labelledby="write">
       <h2 id="write" data-i18n="write_h">Write to us</h2>
-      <p data-i18n="write_p">Found a bug, or have an idea? Tell us. We usually write back within a few days.</p>
+      <p data-i18n="write_p">We usually write back within a few days.</p>
       <p data-i18n="write_app">You can write from the app too: Settings › Contact us. Your support code is there as well. Add it to your message and we'll find you faster.</p>
       <a class="btn btn-accent" href="mailto:support@studysprinttimer.com?subject=Study%20Sprint%20Timer" data-i18n="write_btn">Send an e-mail</a>
       <p class="mail"><a href="mailto:support@studysprinttimer.com?subject=Study%20Sprint%20Timer">support@studysprinttimer.com</a></p>
@@ -80,7 +78,7 @@
     <div class="faq">
         <section aria-labelledby="faq1">
           <h2 id="faq1" data-i18n="g_app">The app</h2>
-          <details id="offline"><summary><span data-i18n="offline_q">Does it work without internet?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="offline_a">Yes. The timer, your sessions, your streak and your books all work offline. Towns, starting together, the leaderboard and syncing between devices need internet.</p></details>
+          <details id="offline"><summary><span data-i18n="offline_q">Does it work without internet?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="offline_a">Yes. The timer, your sessions, your streak and your books all work offline. Towns, the Study Hall, starting together, the leaderboard and syncing between devices need internet.</p></details>
           <details id="devices"><summary><span data-i18n="devices_q">Which phones and tablets does it run on?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="devices_a">iPhone and iPad with iOS 18 or iPadOS 18 and later, and Android phones and tablets with Android 8 and later. The owl, the timer and the town are the same on all of them.</p></details>
           <details id="watch"><summary><span data-i18n="watch_q">Is there an Apple Watch app?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="watch_a">Yes, it comes with the iPhone app. The watch has its own timer, so you can start, pause and finish a session from your wrist. Finished sessions are added on your iPhone.</p></details>
           <details id="theme"><summary><span data-i18n="theme_q">How do I change the theme and the timer?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="theme_a">Open Settings › Appearance. Theme, timer and effect are on one screen, and you see the change live before you pick. 12 themes and 6 timers are open to everyone. The rest come with Premium.</p></details>
@@ -96,8 +94,9 @@
         <section aria-labelledby="faq3">
           <h2 id="faq3" data-i18n="g_friends">With friends</h2>
           <details id="town"><summary><span data-i18n="town_q">How do I set up a town with friends?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="town_a">Open the Village, tap Town at the top, then Set up a Town. Anyone can set up a town for two. A town for five takes Premium to set up, but not to join by invite. Send the invite, and every friend who accepts gets a house on the square.</p></details>
-          <details id="together"><summary><span data-i18n="together_q">How do we start at the same time?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="together_a">In Focus, tap the icon with two people at the top. Start together opens, and you invite your friends from there. When everyone taps I'm ready, the timer starts on every phone at the same moment. Two people need nothing extra. For 3 to 5, someone in the room needs Premium. There's no chat.</p></details>
-          <details id="board"><summary><span data-i18n="board_q">How do I change my leaderboard name, or hide?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="board_a">After your first session of at least 10 minutes, you join the leaderboard with a random name. In Progress › Leaderboard, tap Change name and pick another. On the same page, turn off Show me on the leaderboard if you don't want to be seen. To delete your entry, choose Remove me from the leaderboard.</p></details>
+          <details id="together"><summary><span data-i18n="together_q">How do we start at the same time?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="together_a">In Focus, tap the two owls at the top. Start together opens, and you invite your friends from there. When everyone taps I'm ready, the timer starts on every phone at the same moment. Two people need nothing extra. For 3 to 5, someone in the room needs Premium. There's no chat.</p></details>
+          <details id="hall"><summary><span data-i18n="hall_q">Who sees me in the Study Hall?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="hall_a">People in your age group, up to 24 in one hall. They see your owl, your desk, your leaderboard name and whether you're focusing or on a break. If you have no name, or it's hidden, they see a nickname from our list. There's no chat. If someone bothers you, tap them under People and choose Report or Block. The hall is closed to under-13s.</p></details>
+          <details id="board"><summary><span data-i18n="board_q">How do I change my leaderboard name, or hide?</span><svg aria-hidden="true"><use href="./assets/icons.svg#chev"/></svg></summary><p data-i18n="board_a">After your first session of at least 10 minutes, you join the leaderboard with a random name. Open Leaderboard and switch to General if an exam league is showing. Tap Change name under the list and pick another. On the same page, turn off Show me on the leaderboard if you don't want to be seen. To delete your entry, choose Remove me from the leaderboard.</p></details>
         </section>
         <section aria-labelledby="faq4">
           <h2 id="faq4">Premium</h2>
@@ -118,25 +117,19 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
-      <div>
-        <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
-        <p class="desc" data-i18n="ft_desc">A study timer with an owl, for iPhone, iPad, Apple Watch and Android.</p>
-        <div class="socials">
-          <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
-          <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
-          <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
-        </div>
+      <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
+      <nav aria-label="Pages" data-i18n-label="ft_label"><a href="./support.html" data-i18n="nav_support">Support</a><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
+      <div class="socials">
+        <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
+        <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
+        <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
       </div>
-      <nav aria-labelledby="ftApp"><h2 id="ftApp" data-i18n="ft_app">App</h2><a href="./#features" data-i18n="nav_features">Features</a><a href="./#devices" data-i18n="nav_devices">Devices</a><a href="./#new" data-i18n="ft_new">What's new</a><a href="./#reviews" data-i18n="nav_reviews">Reviews</a></nav>
-      <nav aria-labelledby="ftHelp"><h2 id="ftHelp" data-i18n="ft_help">Help</h2><a href="./support.html" data-i18n="ft_faq">Questions and answers</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Write to us</a></nav>
-      <nav aria-labelledby="ftLegal"><h2 id="ftLegal" data-i18n="ft_legal">Legal</h2><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
     </div>
-    <p class="foot-note" data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</p>
-    <div class="foot-bar"><span>© 2026 Study Sprint Timer · Harun Doğdu</span><span data-i18n="ft_version">Latest version 1.6.8</span></div>
+    <p class="foot-note"><span data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</span> <span>© 2026 Harun Doğdu</span></p>
   </div>
 </footer>
 
-<script src="./assets/site.js?v=67db7790"></script>
-<script src="./assets/support.js?v=45bf205d"></script>
+<script src="./assets/site.js?v=3dd4bc0b"></script>
+<script src="./assets/support.js?v=43cdc2d3"></script>
 </body>
 </html>

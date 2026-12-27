@@ -4,7 +4,6 @@
   var I18N = {
     tr: {
       priv_hero_title:`Gizlilik politikası ve KVKK aydınlatma metni`,
-      priv_hero_sub:`Hangi verini neden işliyoruz, nerede ve ne kadar saklıyoruz.`,
       priv_updated:`Son güncelleme: 27 Aralık 2026`,
       priv_short_h:`Kısaca`,
       priv_short_b:`<ul>
@@ -152,7 +151,6 @@
       priv_change_h:`Bu metin değişirse`,
       priv_change_b:`<p>Metni değiştirince üstteki tarihi güncelleriz. Daha çok verini işlememize yol açan bir değişikliği yürürlüğe girmeden önce uygulamada duyururuz. İznin gereken bir şey eklersek ayrıca sorarız.</p>`,
       term_hero_title:`Kullanım şartları`,
-      term_hero_sub:`Study Sprint Timer'ı kullanırken geçerli olan kurallar.`,
       term_updated:`Son güncelleme: 23 Aralık 2026`,
       term_parties_h:`Taraflar`,
       term_parties_b:`<p>Bu şartlar seninle uygulamanın geliştiricisi Harun Doğdu arasındadır. Apple ve Google bu sözleşmenin tarafı değildir. Uygulamanın bakımından ve desteğinden geliştirici sorumludur.</p>
@@ -216,7 +214,6 @@
       term_contact_h:`İletişim`,
       term_contact_b:`<p>Şartlar ve destek: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Kişisel veriler: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Verini sil`,
-      del_hero_sub:`Hangi kaydı nasıl sileceğin ve geriye ne kaldığı.`,
       del_updated:`Son güncelleme: 23 Aralık 2026`,
       del_app_h:`Uygulamadan silmek`,
       del_app_b:`<ol>
@@ -247,7 +244,6 @@
     },
     de: {
       priv_hero_title:`Datenschutzerklärung`,
-      priv_hero_sub:`Welche Daten wir verarbeiten, warum, wo sie liegen und wie lange.`,
       priv_updated:`Stand: 27. Dezember 2026`,
       priv_short_h:`Kurz gesagt`,
       priv_short_b:`<ul>
@@ -395,7 +391,6 @@
       priv_change_h:`Wenn sich dieser Text ändert`,
       priv_change_b:`<p>Bei Änderungen passen wir das Datum oben an. Führt eine Änderung dazu, dass wir mehr Daten von dir verarbeiten, kündigen wir sie vorher in der App an. Wenn etwas Neues deine Einwilligung braucht, fragen wir dich gesondert.</p>`,
       term_hero_title:`Nutzungsbedingungen`,
-      term_hero_sub:`Die Regeln für die Nutzung von Study Sprint Timer.`,
       term_updated:`Stand: 23. Dezember 2026`,
       term_parties_h:`Zwischen wem sie gelten`,
       term_parties_b:`<p>Diese Bedingungen gelten zwischen dir und Harun Doğdu, dem Entwickler der App. Apple und Google sind keine Vertragspartei. Für Pflege und Support der App ist der Entwickler verantwortlich.</p>
@@ -459,7 +454,6 @@
       term_contact_h:`Kontakt`,
       term_contact_b:`<p>Bedingungen und Support: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Personenbezogene Daten: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Daten löschen`,
-      del_hero_sub:`Wie du welche Daten löschst und was danach übrig bleibt.`,
       del_updated:`Stand: 23. Dezember 2026`,
       del_app_h:`In der App löschen`,
       del_app_b:`<ol>
@@ -490,7 +484,6 @@
     },
     es: {
       priv_hero_title:`Política de privacidad`,
-      priv_hero_sub:`Qué datos usamos, para qué, dónde se guardan y durante cuánto tiempo.`,
       priv_updated:`Última actualización: 27 de diciembre de 2026`,
       priv_short_h:`En resumen`,
       priv_short_b:`<ul>
@@ -638,7 +631,6 @@
       priv_change_h:`Si este texto cambia`,
       priv_change_b:`<p>Cuando cambiamos el texto, actualizamos la fecha de arriba. Si un cambio hace que procesemos más datos tuyos, lo anunciamos en la app antes de que entre en vigor. Si añadimos algo que necesita tu consentimiento, te lo pedimos aparte.</p>`,
       term_hero_title:`Condiciones de uso`,
-      term_hero_sub:`Las reglas que se aplican cuando usas Study Sprint Timer.`,
       term_updated:`Última actualización: 23 de diciembre de 2026`,
       term_parties_h:`Entre quiénes`,
       term_parties_b:`<p>Estas condiciones son entre tú y Harun Doğdu, el desarrollador de la app. Apple y Google no son parte de ellas. El mantenimiento y el soporte de la app son responsabilidad del desarrollador.</p>
@@ -702,7 +694,6 @@
       term_contact_h:`Contacto`,
       term_contact_b:`<p>Condiciones y soporte: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Datos personales: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Borrar tus datos`,
-      del_hero_sub:`Cómo borrar cada registro y qué queda después.`,
       del_updated:`Última actualización: 23 de diciembre de 2026`,
       del_app_h:`Borrar desde la app`,
       del_app_b:`<ol>
@@ -733,7 +724,6 @@
     },
     fr: {
       priv_hero_title:`Politique de confidentialité`,
-      priv_hero_sub:`Quelles données nous utilisons, pourquoi, où elles sont et combien de temps.`,
       priv_updated:`Dernière mise à jour : 27 décembre 2026`,
       priv_short_h:`En bref`,
       priv_short_b:`<ul>
@@ -881,7 +871,6 @@
       priv_change_h:`Si ce texte change`,
       priv_change_b:`<p>Quand nous modifions le texte, nous mettons à jour la date en haut. Si un changement nous fait traiter plus de données te concernant, nous l'annonçons dans l'app avant qu'il s'applique. Si un ajout demande ton consentement, nous te le demandons à part.</p>`,
       term_hero_title:`Conditions d'utilisation`,
-      term_hero_sub:`Les règles qui s'appliquent quand tu utilises Study Sprint Timer.`,
       term_updated:`Dernière mise à jour : 23 décembre 2026`,
       term_parties_h:`Entre qui`,
       term_parties_b:`<p>Ces conditions lient toi et Harun Doğdu, le développeur de l'app. Apple et Google n'en sont pas partie. Le développeur est responsable de la maintenance et de l'assistance.</p>
@@ -945,7 +934,6 @@
       term_contact_h:`Contact`,
       term_contact_b:`<p>Conditions et assistance : <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Données personnelles : <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Supprimer tes données`,
-      del_hero_sub:`Comment supprimer chaque donnée et ce qui reste ensuite.`,
       del_updated:`Dernière mise à jour : 23 décembre 2026`,
       del_app_h:`Supprimer depuis l'app`,
       del_app_b:`<ol>
@@ -976,7 +964,6 @@
     },
     ru: {
       priv_hero_title:`Политика конфиденциальности`,
-      priv_hero_sub:`Какие данные мы используем, зачем, где и сколько их храним.`,
       priv_updated:`Обновлено: 27 декабря 2026 г.`,
       priv_short_h:`Коротко`,
       priv_short_b:`<ul>
@@ -1124,7 +1111,6 @@
       priv_change_h:`Если этот текст изменится`,
       priv_change_b:`<p>Меняя текст, мы обновляем дату вверху. Если из-за изменения мы начнём обрабатывать больше твоих данных, мы заранее объявим об этом в приложении. Если для чего-то нового понадобится согласие, мы спросим отдельно.</p>`,
       term_hero_title:`Условия использования`,
-      term_hero_sub:`Правила, которые действуют, когда ты пользуешься Study Sprint Timer.`,
       term_updated:`Обновлено: 23 декабря 2026 г.`,
       term_parties_h:`Стороны`,
       term_parties_b:`<p>Эти условия действуют между тобой и Harun Doğdu, разработчиком приложения. Apple и Google не являются их стороной. За поддержку приложения отвечает разработчик.</p>
@@ -1188,7 +1174,6 @@
       term_contact_h:`Связь`,
       term_contact_b:`<p>Условия и поддержка: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Персональные данные: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Удалить данные`,
-      del_hero_sub:`Как удалить каждую запись и что останется после этого.`,
       del_updated:`Обновлено: 23 декабря 2026 г.`,
       del_app_h:`Удалить в приложении`,
       del_app_b:`<ol>
@@ -1219,7 +1204,6 @@
     },
     pt: {
       priv_hero_title:`Política de privacidade`,
-      priv_hero_sub:`Quais dados usamos, para quê, onde ficam e por quanto tempo.`,
       priv_updated:`Última atualização: 27 de dezembro de 2026`,
       priv_short_h:`Resumo`,
       priv_short_b:`<ul>
@@ -1367,7 +1351,6 @@
       priv_change_h:`Se este texto mudar`,
       priv_change_b:`<p>Quando mudamos o texto, atualizamos a data no topo. Se uma mudança fizer com que tratemos mais dados seus, avisamos no app antes de ela valer. Se incluirmos algo que precise do seu consentimento, perguntamos à parte.</p>`,
       term_hero_title:`Termos de uso`,
-      term_hero_sub:`As regras que valem quando você usa o Study Sprint Timer.`,
       term_updated:`Última atualização: 23 de dezembro de 2026`,
       term_parties_h:`Entre quem`,
       term_parties_b:`<p>Estes termos são entre você e Harun Doğdu, o desenvolvedor do app. Apple e Google não fazem parte deles. O desenvolvedor é responsável pela manutenção e pelo suporte do app.</p>
@@ -1431,7 +1414,6 @@
       term_contact_h:`Contato`,
       term_contact_b:`<p>Termos e suporte: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Dados pessoais: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Excluir seus dados`,
-      del_hero_sub:`Como apagar cada registro e o que fica depois.`,
       del_updated:`Última atualização: 23 de dezembro de 2026`,
       del_app_h:`Apagar pelo app`,
       del_app_b:`<ol>
@@ -1462,7 +1444,6 @@
     },
     id: {
       priv_hero_title:`Kebijakan Privasi`,
-      priv_hero_sub:`Data apa yang kami pakai, untuk apa, disimpan di mana, dan berapa lama.`,
       priv_updated:`Terakhir diperbarui: 27 Desember 2026`,
       priv_short_h:`Ringkasnya`,
       priv_short_b:`<ul>
@@ -1610,7 +1591,6 @@
       priv_change_h:`Jika teks ini berubah`,
       priv_change_b:`<p>Saat mengubah teks, kami memperbarui tanggal di atas. Jika suatu perubahan membuat kami memproses lebih banyak datamu, kami mengumumkannya di aplikasi sebelum berlaku. Jika kami menambah sesuatu yang memerlukan persetujuanmu, kami bertanya secara terpisah.</p>`,
       term_hero_title:`Ketentuan Penggunaan`,
-      term_hero_sub:`Aturan yang berlaku saat kamu memakai Study Sprint Timer.`,
       term_updated:`Terakhir diperbarui: 23 Desember 2026`,
       term_parties_h:`Antara siapa`,
       term_parties_b:`<p>Ketentuan ini berlaku antara kamu dan Harun Doğdu, pengembang aplikasi. Apple dan Google bukan pihak di dalamnya. Perawatan dan dukungan aplikasi menjadi tanggung jawab pengembang.</p>
@@ -1674,7 +1654,6 @@
       term_contact_h:`Kontak`,
       term_contact_b:`<p>Ketentuan dan dukungan: <a href="mailto:support@studysprinttimer.com">support@studysprinttimer.com</a>. Data pribadi: <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>.</p>`,
       del_hero_title:`Hapus datamu`,
-      del_hero_sub:`Cara menghapus setiap catatan dan apa yang tersisa setelahnya.`,
       del_updated:`Terakhir diperbarui: 23 Desember 2026`,
       del_app_h:`Menghapus dari aplikasi`,
       del_app_b:`<ol>
