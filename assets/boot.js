@@ -27,9 +27,8 @@
   var lang = root.lang = firstLang();
 
   hero.forEach(function (name) {
-    var dir = lang === 'id' && name.indexOf('ipad') === 0 ? 'en' : lang; // iPad çekimi Endonezce yok
     var link = document.createElement('link');
-    link.rel = 'preload'; link.as = 'image'; link.href = './assets/screens/' + dir + '/' + name + '.webp';
+    link.rel = 'preload'; link.as = 'image'; link.href = './assets/screens/' + lang + '/' + name + '.webp';
     link.setAttribute('fetchpriority', 'high');
     document.head.appendChild(link);
   });

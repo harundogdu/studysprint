@@ -25,9 +25,9 @@
 <link rel="apple-touch-icon" href="./icon.png" />
 <link rel="preload" href="./assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="./assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
-<script src="./assets/boot.js?v=854a0f1f" data-hero="ipad-focus home android-town"></script>
-<link rel="stylesheet" href="./assets/site.css?v=3b8c168f" />
-<link rel="prefetch" href="./legal.js?v=73d2a63d" as="script" />
+<script src="./assets/boot.js?v=a1e36dfd" data-hero="ipad-focus home android-town"></script>
+<link rel="stylesheet" href="./assets/site.css?v=be4c199a" />
+<link rel="prefetch" href="./legal.js?v=453d97a8" as="script" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,10 +36,10 @@
   "description": "A study timer with an owl for students: countdown and stopwatch, a town you build with friends, exam countdowns, progress and a weekly leaderboard.",
   "url": "https://studysprinttimer.com/",
   "image": "https://studysprinttimer.com/icon.png",
-  "screenshot": ["https://studysprinttimer.com/assets/screens/en/focus.webp", "https://studysprinttimer.com/assets/screens/en/town.webp", "https://studysprinttimer.com/assets/screens/en/ipad-progress.webp"],
+  "screenshot": ["https://studysprinttimer.com/assets/screens/en/focus.webp", "https://studysprinttimer.com/assets/screens/en/town.webp", "https://studysprinttimer.com/assets/screens/en/ipad-focus.webp"],
   "applicationCategory": "EducationalApplication",
   "operatingSystem": "iOS 18 or later, iPadOS 18 or later, watchOS, Android 8 or later",
-  "softwareVersion": "1.6.8",
+  "softwareVersion": "1.6.9",
   "inLanguage": ["en", "tr", "de", "es", "fr", "ru", "pt-BR", "id"],
   "installUrl": ["https://apps.apple.com/app/id6788031531", "https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer"],
   "sameAs": ["https://apps.apple.com/app/id6788031531", "https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer", "https://www.instagram.com/studysprinttimer/", "https://www.youtube.com/@studysprinttimer", "https://www.tiktok.com/@study.sprint.time"],
@@ -69,7 +69,7 @@
           <div class="lang-menu" id="langMenu"></div>
         </div>
         <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-expanded="false" aria-label="Menu" data-i18n-label="menu_label"><svg aria-hidden="true"><use href="./assets/icons.svg#menu"/></svg></button>
-        <a class="btn btn-accent" href="./#get" data-i18n="nav_get">Get the app</a>
+        <a class="btn btn-quiet" href="./#get" data-i18n="nav_get">Get the app</a>
       </div>
     </div>
   </div>
@@ -78,7 +78,6 @@
 <main id="main">
 
   <section class="hero p-purple" id="get">
-    <div class="sky"></div>
     <div class="wrap hero-txt fit">
       <h1 class="hl"><span class="l1" data-i18n="hero_l1">Study with</span> <span class="l2" data-i18n="hero_l2">your owl.</span></h1>
       <p class="lead" data-i18n="hero_lead">Pick a time and press start. As you study, your owl's home fills up and the town you share with friends grows.</p>
@@ -86,67 +85,46 @@
         <a class="btn store" href="https://apps.apple.com/app/id6788031531"><svg aria-hidden="true"><use href="./assets/icons.svg#apple"/></svg>App Store</a>
         <a class="btn store" href="https://play.google.com/store/apps/details?id=com.harundogdu.studysprinttimer&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb"><svg aria-hidden="true"><use href="./assets/icons.svg#play"/></svg>Google Play</a>
       </div>
-      <ul class="plats"><li>iPhone</li><li>iPad</li><li>Apple Watch</li><li class="br" aria-hidden="true"></li><li data-i18n="plat_android">Android phone</li><li data-i18n="plat_tablet">Android tablet</li></ul>
+      <p class="note" data-i18n="hero_note">No account needed, and the timer works offline.</p>
     </div>
     <div class="stage scene">
       <div class="dev ipad d-ipad"><img data-screen="ipad-focus" width="1120" height="1612" fetchpriority="high" alt="Focus timer running on iPad, 19:52 left" data-i18n-alt="alt_focus" /><noscript><img src="./assets/screens/en/ipad-focus.webp" width="1120" height="1612" alt="Focus timer running on iPad, 19:52 left" loading="lazy" /></noscript></div>
-      <div class="dev iphone d-iphone"><img data-screen="home" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" loading="lazy" /></noscript></div>
+      <div class="dev iphone d-iphone"><img data-screen="home" width="660" height="1428" alt="The owl in its room, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl in its room, on iPhone" loading="lazy" /></noscript></div>
       <div class="dev android d-android"><img data-screen="android-town" width="640" height="1422" alt="A town shared by friends, on an Android phone" data-i18n-alt="alt_town" /><noscript><img src="./assets/screens/en/android-town.webp" width="640" height="1422" alt="A town shared by friends, on an Android phone" loading="lazy" /></noscript></div>
       <img class="st owl" src="./assets/stickers/owl-brand.webp" width="535" height="466" alt="" />
-      <img class="st prop" src="./assets/stickers/hourglass.webp" width="207" height="322" alt="" />
-      <i class="star" style="--x:-70;--y:40;--s:30"></i><i class="star" style="--x:770;--y:24;--s:26;--d:.9s"></i><i class="star" style="--x:1000;--y:120;--s:32;--d:.5s"></i><i class="star" style="--x:-120;--y:330;--s:24;--d:1.4s"></i><i class="star" style="--x:1070;--y:410;--s:26;--d:1.9s"></i><i class="star" style="--x:60;--y:-260;--s:28;--d:1.1s"></i><i class="star" style="--x:910;--y:-210;--s:22;--d:.3s"></i>
     </div>
-    <svg class="wave" viewBox="0 0 1320 130" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0,78 C210,12 430,128 660,70 C890,10 1115,126 1320,62 L1320,131 L0,131Z"/></svg>
   </section>
-
-  <div class="wrap facts">
-    <ul>
-      <li><svg aria-hidden="true"><use href="./assets/icons.svg#star"/></svg><span id="factScore"><b>4.9</b> from 49 reviews</span></li>
-      <li><svg aria-hidden="true"><use href="./assets/icons.svg#languages"/></svg><span data-i18n="fact_langs">In 8 languages</span></li>
-      <li><svg aria-hidden="true"><use href="./assets/icons.svg#offline"/></svg><span data-i18n="fact_offline">The timer works offline</span></li>
-      <li><svg aria-hidden="true"><use href="./assets/icons.svg#no-account"/></svg><span data-i18n="fact_account">No account needed</span></li>
-    </ul>
-  </div>
 
   <div class="wrap panels" id="features">
 
     <section class="panel full p-green" id="town">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="town_l1">Build a town</span> <span class="l2" data-i18n="town_l2">with friends.</span></h2>
-        <p data-i18n="town_p">Everyone gets a house on the square. The days you study together build the fountain, the park and the library. Nobody can buy a building. They open as you study.</p>
-        <ul class="ticks">
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t1">In a town for two, you and a friend share one streak.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t2">Starting a town for five takes Premium. Joining one by invite is open to everyone.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="town_t3">Towns race each other every week.</span></li>
-        </ul>
+        <p data-i18n="town_p">Everyone gets a house on the square. The days you study together build the fountain, the park and the library.</p>
+        <p class="small" data-i18n="town_small">Starting a town for five takes Premium. Joining one by invite is open to everyone.</p>
       </div>
       <div class="art scene">
         <div class="crop">
-          <div class="dev ipad d-ipad"><img data-screen="ipad-town" loading="lazy" width="1120" height="1612" alt="The same kind of town at night, on iPad" data-i18n-alt="alt_town_night" /><noscript><img src="./assets/screens/en/ipad-town.webp" width="1120" height="1612" alt="The same kind of town at night, on iPad" loading="lazy" /></noscript></div>
+          <div class="dev tablet d-tablet"><img data-screen="tablet-town" loading="lazy" width="1120" height="1792" alt="A town at night, on an Android tablet" data-i18n-alt="alt_town_night" /><noscript><img src="./assets/screens/en/tablet-town.webp" width="1120" height="1792" alt="A town at night, on an Android tablet" loading="lazy" /></noscript></div>
           <div class="dev iphone d-iphone"><img data-screen="town" loading="lazy" width="660" height="1428" alt="Town view with friends' houses around a square, on iPhone" data-i18n-alt="alt_town" /><noscript><img src="./assets/screens/en/town.webp" width="660" height="1428" alt="Town view with friends' houses around a square, on iPhone" loading="lazy" /></noscript></div>
         </div>
         <img class="st owl" src="./assets/stickers/owl-terracotta.webp" width="420" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/cottage.webp" width="293" height="322" alt="" loading="lazy" />
       </div>
     </section>
 
     <section class="panel half p-cyan" id="together">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="tog_l1">Invite a friend,</span> <span class="l2" data-i18n="tog_l2">focus together.</span></h2>
         <p data-i18n="tog_p">When everyone taps ready, the timer starts for all of you at once. There's no chat. You can wave, or send over tea and cookies.</p>
         <p class="small" data-i18n="tog_small">In a room of 3 to 5, one of you needs Premium.</p>
       </div>
       <div class="art scene">
-        <div class="crop"><div class="dev iphone"><img data-screen="together" loading="lazy" width="660" height="1061" alt="Start together panel with two friends to invite" data-i18n-alt="alt_together" /><noscript><img src="./assets/screens/en/together.webp" width="660" height="1061" alt="Start together panel with two friends to invite" loading="lazy" /></noscript></div></div>
+        <div class="crop"><div class="dev android"><img data-screen="android-together" loading="lazy" width="640" height="1019" alt="Start together panel with two friends to invite" data-i18n-alt="alt_together" /><noscript><img src="./assets/screens/en/android-together.webp" width="640" height="1019" alt="Start together panel with two friends to invite" loading="lazy" /></noscript></div></div>
         <img class="st owl" src="./assets/stickers/owl-coffee.webp" width="393" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/letter.webp" width="350" height="322" alt="" loading="lazy" />
       </div>
     </section>
 
     <section class="panel half mirror p-pink" id="wardrobe">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="war_l1">Dress up</span> <span class="l2" data-i18n="war_l2">your owl.</span></h2>
         <p data-i18n="war_p">Hats, glasses, scarves, cardigans. Try things on in the mirror, then get what you like with the coins you collect as you study.</p>
@@ -163,76 +141,59 @@
           <img data-screen="wardrobe-sweet" loading="lazy" width="660" height="1428" alt="" />
         </div></div>
         <img class="st owl" src="./assets/stickers/owl-mint.webp" width="478" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/yarn.webp" width="304" height="322" alt="" loading="lazy" />
       </div>
     </section>
 
     <section class="panel full flip p-mint" id="home">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="home_l1">Decorate</span> <span class="l2" data-i18n="home_l2">your home.</span></h2>
-        <p data-i18n="home_p">Your owl lives here. It hops when you tap it, stretches in the morning and sleeps at night.</p>
-        <ul class="ticks">
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t1">You pick every piece, from the desk to the rug.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t2">After a session, you give your owl a treat from the plate.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="home_t3">On Sunday evening your weekly letter lands in the mailbox.</span></li>
-        </ul>
+        <p data-i18n="home_p">Your owl lives here. It hops when you tap it, stretches in the morning and sleeps at night. You pick every piece, from the desk to the rug.</p>
       </div>
       <div class="art scene">
         <div class="crop">
-          <div class="dev android d-android"><img data-screen="android-home" loading="lazy" width="640" height="1422" alt="The owl's room on an Android phone" data-i18n-alt="alt_room" /><noscript><img src="./assets/screens/en/android-home.webp" width="640" height="1422" alt="The owl's room on an Android phone" loading="lazy" /></noscript></div>
-          <div class="dev iphone d-iphone"><img data-screen="home" loading="lazy" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl drinking tea in its home, on iPhone" loading="lazy" /></noscript></div>
+          <div class="dev android d-android"><img data-screen="android-home" loading="lazy" width="640" height="1422" alt="The owl in the Mushroom tea house, on an Android phone" data-i18n-alt="alt_room" /><noscript><img src="./assets/screens/en/android-home.webp" width="640" height="1422" alt="The owl in the Mushroom tea house, on an Android phone" loading="lazy" /></noscript></div>
+          <div class="dev iphone d-iphone"><img data-screen="home" loading="lazy" width="660" height="1428" alt="The owl in its room, on iPhone" data-i18n-alt="alt_home" /><noscript><img src="./assets/screens/en/home.webp" width="660" height="1428" alt="The owl in its room, on iPhone" loading="lazy" /></noscript></div>
         </div>
         <img class="st owl" src="./assets/stickers/owl-lilac.webp" width="313" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/lamp.webp" width="255" height="322" alt="" loading="lazy" />
-        <span class="pill" data-i18n="home_pill">10/20 achievements</span>
       </div>
     </section>
 
     <section class="panel half mirror p-blue" id="progress">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="prog_l1">Track your effort</span> <span class="l2" data-i18n="prog_l2">day by day.</span></h2>
         <p data-i18n="prog_p">See how many hours you studied, which subject got them and when you focus best. Every day with a 10 minute session puts a stamp on your card.</p>
       </div>
       <div class="art scene">
-        <div class="crop"><div class="dev iphone"><img data-screen="progress" loading="lazy" width="660" height="1428" alt="Weekly progress: 11 h 40 min and a chart of the days" data-i18n-alt="alt_progress" /><noscript><img src="./assets/screens/en/progress.webp" width="660" height="1428" alt="Weekly progress: 11 h 40 min and a chart of the days" loading="lazy" /></noscript></div></div>
+        <div class="crop"><div class="dev android"><img data-screen="android-progress" loading="lazy" width="640" height="1422" alt="Weekly progress: 11 h 40 min, goal reached" data-i18n-alt="alt_progress" /><noscript><img src="./assets/screens/en/android-progress.webp" width="640" height="1422" alt="Weekly progress: 11 h 40 min, goal reached" loading="lazy" /></noscript></div></div>
         <img class="st owl" src="./assets/stickers/owl-sand.webp" width="411" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/calendar.webp" width="299" height="322" alt="" loading="lazy" />
-        <span class="pill" data-i18n="prog_pill">11 h 40 min</span>
       </div>
     </section>
 
     <section class="panel half p-gold" id="leaderboard">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="lead_l1">Reach the top</span> <span class="l2" data-i18n="lead_l2">of the week.</span></h2>
         <p data-i18n="lead_p">After your first 10 minute session you join with a random name. Change it or leave whenever you like. Every Monday everyone starts from zero.</p>
-        <p class="small" data-i18n="lead_small">Rather race yourself? Your shadow week tells you if you're ahead of your last four weeks.</p>
       </div>
       <div class="art scene">
-        <div class="crop"><div class="dev iphone"><img data-screen="leaderboard" loading="lazy" width="660" height="1428" alt="Weekly leaderboard with a podium" data-i18n-alt="alt_leaderboard" /><noscript><img src="./assets/screens/en/leaderboard.webp" width="660" height="1428" alt="Weekly leaderboard with a podium" loading="lazy" /></noscript></div></div>
+        <div class="crop"><div class="dev android"><img data-screen="android-leaderboard" loading="lazy" width="640" height="1422" alt="Weekly leaderboard with a podium" data-i18n-alt="alt_leaderboard" /><noscript><img src="./assets/screens/en/android-leaderboard.webp" width="640" height="1422" alt="Weekly leaderboard with a podium" loading="lazy" /></noscript></div></div>
         <img class="st owl" src="./assets/stickers/owl-midnight.webp" width="388" height="466" alt="" loading="lazy" />
-        <img class="st prop" src="./assets/stickers/trophy.webp" width="280" height="322" alt="" loading="lazy" />
-        <span class="pill" data-i18n="lead_pill">You're #14</span>
       </div>
     </section>
 
     <section class="panel full p-orange" id="devices">
-      <div class="sky"></div>
       <div class="txt fit reveal">
         <h2 class="hl"><span class="l1" data-i18n="dev_l1">Phone, tablet</span> <span class="l2" data-i18n="dev_l2">or watch.</span></h2>
-        <p data-i18n="dev_p">The owl and the timer are the same everywhere. On a tablet, Village and Library open in two columns.</p>
+        <p data-i18n="dev_p">Turn a tablet sideways and Village and Library open in two columns. The days left to your exam, your streak and your friend's owl can sit on your home screen as widgets.</p>
         <dl class="rows">
-          <div><svg aria-hidden="true"><use href="./assets/icons.svg#tablet"/></svg><dt data-i18n="dev_ios">iPhone and iPad</dt><dd data-i18n="dev_ios_d">iOS and iPadOS 18 or later. Live Activities, Siri, Apple Calendar and Apple Health.</dd></div>
-          <div><svg aria-hidden="true"><use href="./assets/icons.svg#watch"/></svg><dt>Apple Watch</dt><dd data-i18n="dev_watch_d">Has its own timer, so you can start from your wrist.</dd></div>
-          <div><svg aria-hidden="true"><use href="./assets/icons.svg#phone"/></svg><dt data-i18n="dev_and">Android phone and tablet</dt><dd data-i18n="dev_and_d">Android 8 or later. Exam and streak widgets for the home screen.</dd></div>
+          <div><dt data-i18n="dev_ios">iPhone and iPad</dt><dd data-i18n="dev_ios_d">iOS and iPadOS 18 or later. Live Activities, Siri, Apple Calendar and Apple Health.</dd></div>
+          <div><dt>Apple Watch</dt><dd data-i18n="dev_watch_d">Has its own timer, so you can start from your wrist.</dd></div>
+          <div><dt data-i18n="dev_and">Android phone and tablet</dt><dd data-i18n="dev_and_d">Android 8 or later.</dd></div>
         </dl>
       </div>
       <div class="art scene">
         <div class="crop">
-          <div class="dev ipad d-ipad"><img data-screen="ipad-progress" loading="lazy" width="1120" height="1612" alt="Weekly progress on iPad" data-i18n-alt="alt_ipad_progress" /><noscript><img src="./assets/screens/en/ipad-progress.webp" width="1120" height="1612" alt="Weekly progress on iPad" loading="lazy" /></noscript></div>
-          <div class="dev android d-android"><img data-screen="android-home" loading="lazy" width="640" height="1422" alt="The owl's room on an Android phone" data-i18n-alt="alt_room" /><noscript><img src="./assets/screens/en/android-home.webp" width="640" height="1422" alt="The owl's room on an Android phone" loading="lazy" /></noscript></div>
+          <div class="dev tablet d-tablet"><img data-screen="tablet-progress" loading="lazy" width="1120" height="1792" alt="Weekly progress on an Android tablet" data-i18n-alt="alt_tablet_progress" /><noscript><img src="./assets/screens/en/tablet-progress.webp" width="1120" height="1792" alt="Weekly progress on an Android tablet" loading="lazy" /></noscript></div>
+          <div class="dev iphone d-iphone"><img data-screen="focus" loading="lazy" width="660" height="1428" alt="Focus screen on iPhone, set to 20 minutes" data-i18n-alt="alt_ready" /><noscript><img src="./assets/screens/en/focus.webp" width="660" height="1428" alt="Focus screen on iPhone, set to 20 minutes" loading="lazy" /></noscript></div>
         </div>
         <div class="dev watch d-watch"><img src="./assets/screens/watch.webp" loading="lazy" width="416" height="496" alt="Focus timer on Apple Watch, 19:51 left" data-i18n-alt="alt_watch" /></div>
         <img class="st owl" src="./assets/stickers/owl-navy.webp" width="456" height="466" alt="" loading="lazy" />
@@ -242,16 +203,14 @@
 
   <section class="section" id="more">
     <div class="wrap">
-      <h2 data-i18n="more_h">The studying part is covered too.</h2>
-      <div class="cards">
-        <article class="card wide reveal"><h3 data-i18n="c_exam_h">How many days to your exam?</h3><p data-i18n="c_exam_p">SAT, ACT, AP, A levels and GCSEs come ready to add. When a date turns official, your countdown fixes itself. Keep your mock exam results in the same place.</p><img src="./assets/stickers/medal.webp" width="222" height="322" alt="" loading="lazy" /></article>
-        <article class="card wide reveal"><h3 data-i18n="c_books_h">Your books are in here too</h3><p data-i18n="c_books_p">Note your page, your quotes and a daily reading goal. The books you finish line up in your library in the Village.</p><img src="./assets/stickers/books.webp" width="354" height="322" alt="" loading="lazy" /></article>
-        <article class="card reveal"><h3 data-i18n="c_plan_h">Plan your week</h3><p data-i18n="c_plan_p">Spread your subjects over the days. Today's plan shows up in Focus.</p></article>
-        <article class="card reveal"><h3 data-i18n="c_sound_h">20 focus sounds</h3><p data-i18n="c_sound_p">Rain, café, fireplace, waves. Ten are open to everyone, ten come with Premium.</p></article>
-        <article class="card reveal"><h3 data-i18n="c_look_h">40 themes, 15 timers</h3><p data-i18n="c_look_p">See it live, then pick. 12 themes and 6 timers are open to everyone, the rest come with Premium.</p></article>
-        <article class="card reveal"><h3 data-i18n="c_shield_h">Focus Shield</h3><p data-i18n="c_shield_p">The apps you choose stay closed while a session runs. On iPhone and iPad, with Premium.</p></article>
-        <article class="card reveal"><h3 data-i18n="c_widget_h">On your home screen</h3><p data-i18n="c_widget_p">The days left to your exam and your streak sit there as widgets.</p></article>
-        <article class="card reveal"><h3 data-i18n="c_csv_h">Take your history with you</h3><p data-i18n="c_csv_p">With Premium you can export every session as a CSV file.</p></article>
+      <h2 data-i18n="more_h">Exams, planning and focus</h2>
+      <div class="list">
+        <article class="reveal"><h3 data-i18n="c_exam_h">Exam countdown</h3><p data-i18n="c_exam_p">SAT, ACT, AP, A levels and GCSEs come ready to add. When a date turns official, your countdown fixes itself. Keep your mock exam results in the same place.</p></article>
+        <article class="reveal"><h3 data-i18n="c_books_h">Library</h3><p data-i18n="c_books_p">Note your page, your quotes and a daily reading goal. The books you finish line up in your library in the Village.</p></article>
+        <article class="reveal"><h3 data-i18n="c_plan_h">Plan your week</h3><p data-i18n="c_plan_p">Spread your subjects over the days. Today's plan shows up in Focus.</p></article>
+        <article class="reveal"><h3 data-i18n="c_sound_h">20 focus sounds</h3><p data-i18n="c_sound_p">Rain, café, fireplace, waves. Ten are open to everyone, ten come with Premium.</p></article>
+        <article class="reveal"><h3 data-i18n="c_look_h">40 themes, 15 timers</h3><p data-i18n="c_look_p">See it live, then pick. 12 themes and 6 timers are open to everyone, the rest come with Premium.</p></article>
+        <article class="reveal"><h3 data-i18n="c_shield_h">Focus Shield</h3><p data-i18n="c_shield_p">The apps you choose stay closed while a session runs. On iPhone and iPad, with Premium.</p></article>
       </div>
     </div>
   </section>
@@ -260,14 +219,15 @@
     <div class="wrap">
       <div class="news reveal">
         <div class="news-l">
-          <h2 data-i18n="news_h">New in 1.6.8</h2>
-          <p data-i18n="news_p">The version on the App Store and Google Play today.</p>
+          <h2 data-i18n="news_h">New in 1.6.9</h2>
+          <div class="shot scene"><div class="crop"><div class="dev android"><img data-screen="android-focus" loading="lazy" width="640" height="1422" alt="The Hall button next to Start on the Focus screen" data-i18n-alt="alt_hall" /><noscript><img src="./assets/screens/en/android-focus.webp" width="640" height="1422" alt="The Hall button next to Start on the Focus screen" loading="lazy" /></noscript></div></div></div>
         </div>
         <ul>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_1">Towns are here: a shared square with your group, buildings you build together and a weekly Town leaderboard.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_2">Start at the same time as a friend from the Start together panel in Focus. No chat.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_3">Your owl has a home now; it hops when you tap it, stretches in the morning and sleeps at night.</span></li>
-          <li><svg aria-hidden="true"><use href="./assets/icons.svg#check"/></svg><span data-i18n="news_4">Change the Focus background and collect a stamp for every study day. Exam dates are ready to add. Finished books sit in My Library in the Village.</span></li>
+          <li data-i18n="news_1">The Study Hall is open. Tap Hall in Focus and take a desk among people who are studying right now. There's no chat, and under-13s can't join.</li>
+          <li data-i18n="news_2">Chimneys smoke and windows glow in the Town now. Pinch to zoom in and look around.</li>
+          <li data-i18n="news_3">The leaderboard now has exam leagues. Join yours, and every week you're ranked in a group of 10 by the sessions you finish.</li>
+          <li data-i18n="news_4">Your friend's owl can live on your home screen. The widget shows whether a friend who allows it is focusing or on a break, and how much time they have left.</li>
+          <li data-i18n="news_5">Your Library is now in Plan. Without Premium you can add 10 books and 10 categories of your own.</li>
         </ul>
       </div>
     </div>
@@ -276,20 +236,19 @@
   <section class="section" id="reviews">
     <div class="wrap">
       <div class="rev-head">
-        <div><h2 data-i18n="rev_h">What people say</h2><p class="rev-note" data-i18n="rev_note">Shown in the language they were written in.</p></div>
-        <div class="score"><b id="scoreNum">4.9</b><div><div class="stars" aria-hidden="true"><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg><svg><use href="./assets/icons.svg#star"/></svg></div><span id="scoreText">Average of 49 reviews</span></div></div>
+        <h2 data-i18n="rev_h">What people say</h2>
+        <p class="score"><b id="scoreNum">4.9</b> <span id="scoreText">Average of 49 reviews</span></p>
       </div>
       <!-- Kartların içeriği reviews.json'dan gelir (haftalık iş tazeler); dosya okunamazsa buradakiler kalır. -->
       <div class="revs" id="revs">
-        <figure class="rev"><blockquote lang="tr">yeni güncellemeyle gelen kasaba fikrine bayıldım. çok güzel düşünülmüş ve kurgulanmış. arkadaşlarımla çalışmak beni her zaman daha çok motive etmiştir. kasaba da bunu çok keyifli getiriyor. tavsiye ederim :)</blockquote><figcaption><span class="av" aria-hidden="true">S</span><span><b>Sunay T.</b><small>App Store</small></span></figcaption></figure>
-        <figure class="rev"><blockquote lang="tr">herkes odaktan bahsetmiş ama odaklanmadada yarasada daha birçok faydası var: iki gündür kullanmama rağmen ders çalışma hevesim geliyor ve seni kontrol eden bir şey olduğu için daha düzenli çalışıyorsun uzun…</blockquote><figcaption><span class="av" aria-hidden="true">A</span><span><b>Ayşenur</b><small>Google Play</small></span></figcaption></figure>
-        <figure class="rev"><blockquote lang="tr">Kullanım amacını belirlemek için sunulan filtrelemeler sayesinde kişisel planımı oluşturabildim. Odaklanmamı kolaylaştırıp ders sürecinden verim almamı sağladı. Pratik bir uygulama, ben çok beğendim</blockquote><figcaption><span class="av" aria-hidden="true">E</span><span><b>eminegk</b><small>App Store</small></span></figcaption></figure>
+        <figure class="rev"><blockquote lang="tr">yeni güncellemeyle gelen kasaba fikrine bayıldım. çok güzel düşünülmüş ve kurgulanmış. arkadaşlarımla çalışmak beni her zaman daha çok motive etmiştir. kasaba da bunu çok keyifli getiriyor. tavsiye ederim :)</blockquote><figcaption><span><b>Sunay T.</b><small>App Store</small></span></figcaption></figure>
+        <figure class="rev"><blockquote lang="tr">herkes odaktan bahsetmiş ama odaklanmadada yarasada daha birçok faydası var: iki gündür kullanmama rağmen ders çalışma hevesim geliyor ve seni kontrol eden bir şey olduğu için daha düzenli çalışıyorsun uzun…</blockquote><figcaption><span><b>Ayşenur</b><small>Google Play</small></span></figcaption></figure>
+        <figure class="rev"><blockquote lang="tr">Kullanım amacını belirlemek için sunulan filtrelemeler sayesinde kişisel planımı oluşturabildim. Odaklanmamı kolaylaştırıp ders sürecinden verim almamı sağladı. Pratik bir uygulama, ben çok beğendim</blockquote><figcaption><span><b>eminegk</b><small>App Store</small></span></figcaption></figure>
       </div>
     </div>
   </section>
 
   <section class="outro p-purple">
-    <div class="sky"></div>
     <div class="wrap in fit reveal">
       <h2 class="hl"><span class="l1" data-i18n="out_l1">Study to unlock</span> <span class="l2" data-i18n="out_l2">new owls.</span></h2>
       <p data-i18n="out_p">There are twelve owls and you start with the brown one. Every day you study for 10 minutes brings the next one closer, and the days don't have to be in a row.</p>
@@ -318,25 +277,19 @@
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
-      <div>
-        <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
-        <p class="desc" data-i18n="ft_desc">A study timer with an owl, for iPhone, iPad, Apple Watch and Android.</p>
-        <div class="socials">
-          <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
-          <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
-          <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
-        </div>
+      <a class="brand" href="./"><img src="./assets/icon.webp" width="38" height="38" alt="" />Study Sprint Timer</a>
+      <nav aria-label="Pages" data-i18n-label="ft_label"><a href="./support.html" data-i18n="nav_support">Support</a><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
+      <div class="socials">
+        <a href="https://www.instagram.com/studysprinttimer/" rel="me noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="./assets/icons.svg#instagram"/></svg></a>
+        <a href="https://www.youtube.com/@studysprinttimer" rel="me noopener" aria-label="YouTube"><svg aria-hidden="true"><use href="./assets/icons.svg#youtube"/></svg></a>
+        <a href="https://www.tiktok.com/@study.sprint.time" rel="me noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="./assets/icons.svg#tiktok"/></svg></a>
       </div>
-      <nav aria-labelledby="ftApp"><h2 id="ftApp" data-i18n="ft_app">App</h2><a href="./#features" data-i18n="nav_features">Features</a><a href="./#devices" data-i18n="nav_devices">Devices</a><a href="./#new" data-i18n="ft_new">What's new</a><a href="./#reviews" data-i18n="nav_reviews">Reviews</a></nav>
-      <nav aria-labelledby="ftHelp"><h2 id="ftHelp" data-i18n="ft_help">Help</h2><a href="./support.html" data-i18n="ft_faq">Questions and answers</a><a href="mailto:support@studysprinttimer.com" data-i18n="ft_contact">Write to us</a></nav>
-      <nav aria-labelledby="ftLegal"><h2 id="ftLegal" data-i18n="ft_legal">Legal</h2><a href="./privacy.html" data-i18n="ft_privacy">Privacy policy</a><a href="./terms.html" data-i18n="ft_terms">Terms of service</a><a href="./delete.html" data-i18n="ft_delete">Delete your data</a></nav>
     </div>
-    <p class="foot-note" data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</p>
-    <div class="foot-bar"><span>© 2026 Study Sprint Timer · Harun Doğdu</span><span data-i18n="ft_version">Latest version 1.6.8</span></div>
+    <p class="foot-note"><span data-i18n="ft_exams">Study Sprint Timer is not affiliated with any exam board.</span> <span>© 2026 Harun Doğdu</span></p>
   </div>
 </footer>
 
-<script src="./assets/site.js?v=67db7790"></script>
-<script src="./assets/home.js?v=6815814c"></script>
+<script src="./assets/site.js?v=3dd4bc0b"></script>
+<script src="./assets/home.js?v=7ded28b7"></script>
 </body>
 </html>
