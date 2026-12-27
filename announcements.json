@@ -2,30 +2,30 @@
   "version": 1,
   "announcements": [
     {
-      "id": "1_6_8_guncelle_android",
+      "id": "1_6_9_guncelle",
       "title": {
-        "en": "New version: 1.6.8",
-        "tr": "Yeni sürüm: 1.6.8",
-        "de": "Neue Version: 1.6.8",
-        "es": "Nueva versión: 1.6.8",
-        "fr": "Nouvelle version : 1.6.8",
-        "ru": "Новая версия: 1.6.8",
-        "pt": "Nova versão: 1.6.8",
-        "id": "Versi baru: 1.6.8"
+        "en": "New version: 1.6.9",
+        "tr": "Yeni sürüm: 1.6.9",
+        "de": "Neue Version: 1.6.9",
+        "es": "Nueva versión: 1.6.9",
+        "fr": "Nouvelle version : 1.6.9",
+        "ru": "Новая версия: 1.6.9",
+        "pt": "Nova versão: 1.6.9",
+        "id": "Versi baru: 1.6.9"
       },
       "body": {
-        "en": "Build a shared square with your friends and start studying at the same time. Your owl has a home now, too. Tap to update.",
-        "tr": "Arkadaşlarınla ortak bir meydan kurun, aynı anda çalışmaya başlayın. Baykuşunun da artık bir evi var. Güncellemek için dokun.",
-        "de": "Baut mit Freunden einen gemeinsamen Platz und startet gleichzeitig. Deine Eule hat jetzt auch ein Zuhause. Tippe zum Aktualisieren.",
-        "es": "Construye una plaza compartida con tus amigos y empezad a estudiar a la vez. Tu búho ya tiene casa. Toca para actualizar.",
-        "fr": "Construis une place commune avec tes amis et commencez à réviser en même temps. Ton hibou a aussi une maison. Touche pour mettre à jour.",
-        "ru": "Постройте с друзьями общую площадь и начинайте заниматься одновременно. А у совы теперь есть дом. Нажми, чтобы обновить.",
-        "pt": "Monte uma praça compartilhada com seus amigos e comecem a estudar ao mesmo tempo. Sua coruja também ganhou uma casa. Toque para atualizar.",
-        "id": "Bangun alun-alun bersama teman-temanmu dan mulai belajar di waktu yang sama. Burung hantumu sekarang juga punya rumah. Ketuk untuk memperbarui."
+        "en": "The Study Hall is open: take a desk among people studying right now. The Town came alive too, with smoking chimneys and glowing windows. Tap to update.",
+        "tr": "Etüt Salonu açıldı: o an çalışanlarla aynı salonda bir masaya otur. Kasaba da canlandı, bacalar tütüyor, pencereler ışıldıyor. Güncellemek için dokun.",
+        "de": "Der Lernsaal ist offen: Setz dich zu Leuten, die gerade lernen. Auch das Städtchen lebt jetzt, Schornsteine rauchen und Fenster leuchten. Tippe zum Aktualisieren.",
+        "es": "La Sala de estudio ya está abierta: siéntate junto a quienes estudian ahora. El Pueblo también ha cobrado vida, con chimeneas que echan humo y ventanas que brillan. Toca para actualizar.",
+        "fr": "La Salle d'étude est ouverte : installe-toi parmi ceux qui étudient en ce moment. Le bourg s'est animé aussi, les cheminées fument et les fenêtres brillent. Touche pour mettre à jour.",
+        "ru": "Учебный зал открыт: садись рядом с теми, кто учится прямо сейчас. Городок тоже ожил: из труб идёт дым, в окнах горит свет. Нажми, чтобы обновить.",
+        "pt": "A Sala de estudos abriu: sente-se perto de quem está estudando agora. A cidadezinha também ganhou vida, com chaminés soltando fumaça e janelas brilhando. Toque para atualizar.",
+        "id": "Ruang belajar sudah dibuka: duduk di meja bersama orang-orang yang sedang belajar saat ini. Kota kecil juga jadi hidup, cerobong mengepul dan jendela menyala. Ketuk untuk memperbarui."
       },
       "action": "update",
       "platforms": ["android", "ios"],
-      "maxVersion": "1.6.7"
+      "maxVersion": "1.6.8"
     },
     {
       "id": "1_6_8_oneri",
@@ -53,34 +53,6 @@
       "minVersion": "1.6.6",
       "startsAt": "2026-11-29T00:00:00Z",
       "endsAt": "2026-12-12T12:00:00Z"
-    },
-    {
-      "id": "1_6_7_guncelle",
-      "title": {
-        "en": "New version: 1.6.7",
-        "tr": "Yeni sürüm: 1.6.7",
-        "de": "Neue Version: 1.6.7",
-        "es": "Nueva versión: 1.6.7",
-        "fr": "Nouvelle version : 1.6.7",
-        "ru": "Новая версия: 1.6.7",
-        "pt": "Nova versão: 1.6.7",
-        "id": "Versi baru: 1.6.7"
-      },
-      "body": {
-        "en": "The timer no longer freezes in the background, and iPad and tablets get a new layout. Tap to update.",
-        "tr": "Arka planda donan sayaç düzeldi, iPad ve tablette yeni düzen geldi. Güncellemek için dokun.",
-        "de": "Der Timer hängt im Hintergrund nicht mehr, und iPad und Tablet haben ein neues Layout. Tippe zum Aktualisieren.",
-        "es": "El temporizador ya no se congela en segundo plano, y el iPad y las tabletas tienen un diseño nuevo. Toca para actualizar.",
-        "fr": "Le minuteur ne se fige plus en arrière-plan, et l'iPad et les tablettes ont une nouvelle mise en page. Touche pour mettre à jour.",
-        "ru": "Таймер больше не зависает в фоне, а на iPad и планшетах новый вид. Нажми, чтобы обновить.",
-        "pt": "O cronômetro não congela mais em segundo plano, e o iPad e os tablets ganharam um novo layout. Toque para atualizar.",
-        "id": "Timer tidak lagi macet di latar belakang, dan iPad serta tablet punya tata letak baru. Ketuk untuk memperbarui."
-      },
-      "action": "update",
-      "maxVersion": "1.6.6",
-      "platforms": [
-        "ios"
-      ]
     },
     {
       "id": "1_6_5_degerlendirme",
