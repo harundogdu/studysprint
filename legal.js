@@ -4,7 +4,7 @@
   var I18N = {
     tr: {
       priv_hero_title:`Gizlilik politikası ve KVKK aydınlatma metni`,
-      priv_updated:`Son güncelleme: 27 Aralık 2026`,
+      priv_updated:`Son güncelleme: 28 Aralık 2026`,
       priv_short_h:`Kısaca`,
       priv_short_b:`<ul>
 <li>Hesap açmıyorsun. E-posta adresi, telefon numarası ya da şifre istemiyoruz.</li>
@@ -37,6 +37,8 @@
 <ul>
 <li>platformun, uygulama sürümün, ilk ve son kullanım zamanın</li>
 <li>coin ve XP kazançların ve harcamaların</li>
+<li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> çalışma günlerin, serin, dondurma hakların ve toplamların (dakika, oturum, en iyi gün); kaçan bir günü senin mi yoksa bizim mi tamamladığımız. Serinle ilgili bize yazdığında bunlara bakarız. Baykuş Kartı'nda 12 yaş ve altını seçtiysen bunlar gitmez</li>
+<li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> telefonunun modeli, sistem sürümü ve uygulamada kullandığın dil. Bize yazdığında ve hata ararken bunlara bakarız. Baykuş Kartı'nda 12 yaş ve altını seçtiysen bunlar gitmez</li>
 <li>kitapların, günlük planların, alarmların ve adları, kategorilerin, sınav tarihlerin, deneme sonuçların</li>
 <li>baykuşunun eşyaları, odaları ve görünüşü, arkadaşlarına verdiğin takma adlar, varsa davet ve abonelik kodun</li>
 <li>bildirimlere izin verdiysen bildirim anahtarın, dilin ve saat dilimin</li>
@@ -244,7 +246,7 @@
     },
     de: {
       priv_hero_title:`Datenschutzerklärung`,
-      priv_updated:`Stand: 27. Dezember 2026`,
+      priv_updated:`Stand: 28. Dezember 2026`,
       priv_short_h:`Kurz gesagt`,
       priv_short_b:`<ul>
 <li>Du legst kein Konto an. Wir fragen nie nach E-Mail-Adresse, Telefonnummer oder Passwort.</li>
@@ -277,6 +279,8 @@
 <ul>
 <li>deine Plattform, die App-Version und wann du die App zuerst und zuletzt benutzt hast</li>
 <li>die Münzen und XP, die du verdienst und ausgibst</li>
+<li data-version="next"><b>Versionen nach 1.6.9:</b> deine Lerntage, deine Serie, Serien-Schutz und Summen (Minuten, Sitzungen, bester Tag) und ob du oder wir einen verpassten Tag nachgetragen haben. Wir sehen sie uns an, wenn du uns wegen deiner Serie schreibst. Hast du auf der Eulenkarte 12 oder jünger gewählt, wird nichts davon gesendet</li>
+<li data-version="next"><b>Versionen nach 1.6.9:</b> das Modell deines Handys, die Systemversion und die Sprache, die du in der App benutzt. Wir sehen sie uns an, wenn du uns schreibst und wenn wir einen Fehler suchen. Hast du auf der Eulenkarte 12 oder jünger gewählt, wird nichts davon gesendet</li>
 <li>deine Bücher, Tagespläne, Wecker samt Namen, Kategorien, Prüfungstermine und Ergebnisse von Probeprüfungen</li>
 <li>Gegenstände, Räume und Aussehen deiner Eule, die Spitznamen, die du Freunden gibst, und deine Einladungs- und Abo-Codes, falls vorhanden</li>
 <li>dein Mitteilungsschlüssel, deine Sprache und Zeitzone, falls du Mitteilungen erlaubt hast</li>
@@ -484,7 +488,7 @@
     },
     es: {
       priv_hero_title:`Política de privacidad`,
-      priv_updated:`Última actualización: 27 de diciembre de 2026`,
+      priv_updated:`Última actualización: 28 de diciembre de 2026`,
       priv_short_h:`En resumen`,
       priv_short_b:`<ul>
 <li>No abres ninguna cuenta. Nunca te pedimos correo, número de teléfono ni contraseña.</li>
@@ -517,6 +521,8 @@
 <ul>
 <li>tu plataforma, la versión de la app y cuándo la usaste por primera y última vez</li>
 <li>las monedas y XP que ganas y gastas</li>
+<li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> los días que estudiaste, tu racha, tus congelaciones de racha y tus totales (minutos, sesiones, mejor día), y si un día perdido lo recuperaste tú o lo añadimos nosotros. Los miramos cuando nos escribes sobre tu racha. Nada de esto se envía si elegiste 12 años o menos en la Tarjeta Búho</li>
+<li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> el modelo de tu teléfono, la versión del sistema y el idioma que usas en la app. Los miramos cuando nos escribes y cuando buscamos un error. Nada de esto se envía si elegiste 12 años o menos en la Tarjeta Búho</li>
 <li>tus libros, planes diarios, alarmas y sus nombres, categorías, fechas de examen y resultados de simulacros</li>
 <li>los objetos, habitaciones y aspecto de tu búho, los apodos que pones a tus amigos y tus códigos de invitación y suscripción, si los tienes</li>
 <li>tu clave de notificaciones, idioma y zona horaria, si permitiste las notificaciones</li>
@@ -724,7 +730,7 @@
     },
     fr: {
       priv_hero_title:`Politique de confidentialité`,
-      priv_updated:`Dernière mise à jour : 27 décembre 2026`,
+      priv_updated:`Dernière mise à jour : 28 décembre 2026`,
       priv_short_h:`En bref`,
       priv_short_b:`<ul>
 <li>Tu ne crées pas de compte. Nous ne demandons jamais d'adresse e-mail, de numéro de téléphone ni de mot de passe.</li>
@@ -757,6 +763,8 @@
 <ul>
 <li>ta plateforme, la version de l'app et les dates de ta première et de ta dernière utilisation</li>
 <li>les pièces et l'XP que tu gagnes et dépenses</li>
+<li data-version="next"><b>Versions après la 1.6.9 :</b> tes jours de travail, ta série, tes gels de série et tes totaux (minutes, sessions, meilleur jour), et si un jour manqué a été rattrapé par toi ou ajouté par nous. Nous les consultons quand tu nous écris au sujet de ta série. Rien de tout cela n'est envoyé si tu as choisi 12 ans ou moins sur la Carte Chouette</li>
+<li data-version="next"><b>Versions après la 1.6.9 :</b> le modèle de ton téléphone, la version du système et la langue que tu utilises dans l'app. Nous les consultons quand tu nous écris et quand nous cherchons une erreur. Rien de tout cela n'est envoyé si tu as choisi 12 ans ou moins sur la Carte Chouette</li>
 <li>tes livres, plans du jour, alarmes et leurs noms, catégories, dates d'examen et résultats d'examens blancs</li>
 <li>les objets, les pièces et l'apparence de ton hibou, les surnoms que tu donnes à tes amis, et tes codes d'invitation et d'abonnement si tu en as</li>
 <li>ta clé de notification, ta langue et ton fuseau horaire, si tu as autorisé les notifications</li>
@@ -964,7 +972,7 @@
     },
     ru: {
       priv_hero_title:`Политика конфиденциальности`,
-      priv_updated:`Обновлено: 27 декабря 2026 г.`,
+      priv_updated:`Обновлено: 28 декабря 2026 г.`,
       priv_short_h:`Коротко`,
       priv_short_b:`<ul>
 <li>Аккаунт создавать не нужно. Мы никогда не просим адрес почты, номер телефона или пароль.</li>
@@ -997,6 +1005,8 @@
 <ul>
 <li>платформа, версия приложения, время первого и последнего использования</li>
 <li>монеты и XP, которые ты получаешь и тратишь</li>
+<li data-version="next"><b>Версии после 1.6.9:</b> дни занятий, серия, заморозки серии и итоги (минуты, сессии, лучший день), а также кто восполнил пропущенный день: ты или мы. Мы смотрим их, когда ты пишешь нам о своей серии. Если на Совиной карточке выбрано «12 и младше», ничего из этого не отправляется</li>
+<li data-version="next"><b>Версии после 1.6.9:</b> модель телефона, версия системы и язык, который ты используешь в приложении. Мы смотрим их, когда ты пишешь нам и когда ищем ошибку. Если на Совиной карточке выбрано «12 и младше», ничего из этого не отправляется</li>
 <li>книги, планы на день, будильники и их названия, категории, даты экзаменов и результаты пробных экзаменов</li>
 <li>вещи, комнаты и внешний вид твоей совы, прозвища, которые ты даёшь друзьям, и коды приглашения и подписки, если они есть</li>
 <li>ключ уведомлений, язык и часовой пояс, если уведомления разрешены</li>
@@ -1204,7 +1214,7 @@
     },
     pt: {
       priv_hero_title:`Política de privacidade`,
-      priv_updated:`Última atualização: 27 de dezembro de 2026`,
+      priv_updated:`Última atualização: 28 de dezembro de 2026`,
       priv_short_h:`Resumo`,
       priv_short_b:`<ul>
 <li>Você não cria conta. Nunca pedimos e-mail, telefone ou senha.</li>
@@ -1237,6 +1247,8 @@
 <ul>
 <li>sua plataforma, a versão do app e quando você usou o app pela primeira e pela última vez</li>
 <li>as moedas e o XP que você ganha e gasta</li>
+<li data-version="next"><b>Versões depois da 1.6.9:</b> os dias em que você estudou, sua sequência, seus congelamentos de sequência e seus totais (minutos, sessões, melhor dia), e se um dia perdido foi recuperado por você ou adicionado por nós. Consultamos isso quando você escreve para nós sobre sua sequência. Nada disso é enviado se você escolheu 12 anos ou menos no Cartão Coruja</li>
+<li data-version="next"><b>Versões depois da 1.6.9:</b> o modelo do seu celular, a versão do sistema e o idioma que você usa no app. Consultamos isso quando você escreve para nós e quando procuramos um erro. Nada disso é enviado se você escolheu 12 anos ou menos no Cartão Coruja</li>
 <li>seus livros, planos do dia, alarmes e nomes deles, categorias, datas de prova e resultados de simulados</li>
 <li>itens, cômodos e visual da sua coruja, apelidos que você dá aos amigos e seus códigos de convite e de assinatura, se houver</li>
 <li>sua chave de notificação, idioma e fuso horário, se você permitiu notificações</li>
@@ -1444,7 +1456,7 @@
     },
     id: {
       priv_hero_title:`Kebijakan Privasi`,
-      priv_updated:`Terakhir diperbarui: 27 Desember 2026`,
+      priv_updated:`Terakhir diperbarui: 28 Desember 2026`,
       priv_short_h:`Ringkasnya`,
       priv_short_b:`<ul>
 <li>Kamu tidak perlu membuat akun. Kami tidak pernah meminta alamat email, nomor telepon, atau kata sandi.</li>
@@ -1477,6 +1489,8 @@
 <ul>
 <li>platform, versi aplikasi, dan kapan kamu pertama dan terakhir memakai aplikasi</li>
 <li>koin dan XP yang kamu dapat dan pakai</li>
+<li data-version="next"><b>Versi setelah 1.6.9:</b> hari belajarmu, rentetanmu, pembeku rentetan, dan totalmu (menit, sesi, hari terbaik), serta apakah hari yang terlewat diisi olehmu atau oleh kami. Kami melihatnya saat kamu menulis kepada kami tentang rentetanmu. Semua ini tidak dikirim jika kamu memilih 12 tahun ke bawah di Kartu Burung Hantu</li>
+<li data-version="next"><b>Versi setelah 1.6.9:</b> model ponselmu, versi sistem, dan bahasa yang kamu pakai di aplikasi. Kami melihatnya saat kamu menulis kepada kami dan saat kami mencari penyebab kesalahan. Semua ini tidak dikirim jika kamu memilih 12 tahun ke bawah di Kartu Burung Hantu</li>
 <li>buku, rencana harian, alarm beserta namanya, kategori, tanggal ujian, dan hasil tryout</li>
 <li>barang, ruangan, dan tampilan burung hantumu, julukan yang kamu berikan kepada teman, serta kode undangan dan kode langgananmu jika ada</li>
 <li>kunci notifikasi, bahasa, dan zona waktu, jika kamu mengizinkan notifikasi</li>
