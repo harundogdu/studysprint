@@ -4,13 +4,14 @@
   var I18N = {
     tr: {
       priv_hero_title:`Gizlilik politikası ve KVKK aydınlatma metni`,
-      priv_updated:`Son güncelleme: 28 Aralık 2026`,
+      priv_updated:`Son güncelleme: 29 Aralık 2026`,
       priv_short_h:`Kısaca`,
       priv_short_b:`<ul>
 <li>Hesap açmıyorsun. E-posta adresi, telefon numarası ya da şifre istemiyoruz.</li>
 <li>Oturum notların telefonunda kalır. Coin, XP, kitap, plan ve alarm kayıtların yeni telefona geçebilsin diye sunucumuza da yazılır.</li>
 <li>İlk 10 dakikalık oturumundan sonra lider tablosuna rastgele bir adla girersin. İstediğin an gizlenebilir ya da çıkabilirsin.</li>
 <li>Ücretsiz sürümde reklamları Google gösterir. Verini kimseye satmıyoruz.</li>
+<li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> Baykuş Kartı'na yazdıkların sunucumuzda da durur, öteki kullanıcılar o kopyayı görmez.</li>
 <li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> Uygulamayı nasıl kullandığını yalnız izin verirsen ölçeriz. Reklamlar kişiselleştirilmez.</li>
 <li>Sunucudaki verinin kopyasını alabilir, onu uygulamadan silebilirsin.</li>
 </ul>`,
@@ -20,7 +21,7 @@
 <p>Bu metin iPhone, iPad, Apple Watch ve Android uygulamasını, uygulamanın bağlandığı sunucularımızı ve bu siteyi kapsar.</p>`,
       priv_device_h:`Telefonunda kalanlar`,
       priv_device_b:`<p>Oturum geçmişin, oturum notların, hedeflerin, istatistiklerin ve ayarların telefonunda durur.</p>
-<p>1.6.9 sürümünden itibaren Baykuş Kartı'na yazdığın ad, yaş aralığı, cinsiyet ve hedef de telefonunda durur. Cinsiyetini hiçbir yere göndermiyoruz. Yaş aralığının ve ülkenin nerede kullanıldığı aşağıda yazıyor.</p>
+<p>1.6.9 sürümünden itibaren doldurduğun Baykuş Kartı telefonunda durur. Sonraki sürümlerde bir kopyası sunucumuza da gider, ayrıntısı aşağıda.</p>
 <p>Telefonundaki kayıtların bir yedeği senin kendi hesabına yazılır: iPhone ve iPad'de iCloud hesabına, Android'de yedekleme açıksa Google hesabına. Oturum geçmişin bu yedeğin içindedir. Yedeği biz göremeyiz. Telefonunun ayarlarından kapatabilirsin.</p>
 <h3>Telefonunun izinleri</h3>
 <ul>
@@ -39,12 +40,13 @@
 <li>coin ve XP kazançların ve harcamaların</li>
 <li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> çalışma günlerin, serin, dondurma hakların ve toplamların (dakika, oturum, en iyi gün); kaçan bir günü senin mi yoksa bizim mi tamamladığımız. Serinle ilgili bize yazdığında bunlara bakarız. Baykuş Kartı'nda 12 yaş ve altını seçtiysen bunlar gitmez</li>
 <li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> telefonunun modeli, sistem sürümü ve uygulamada kullandığın dil. Bize yazdığında ve hata ararken bunlara bakarız. Baykuş Kartı'nda 12 yaş ve altını seçtiysen bunlar gitmez</li>
+<li data-version="next"><b>1.6.9'dan sonraki sürümler:</b> Baykuş Kartı'na yazdıkların: adın, yaş aralığın, cinsiyetin, ülken, hazırlandığın sınav ve hedefin. Kart numaran ve katıldığın gün de gider. Uygulamayı kimlerin kullandığını görmek ve bize yazdığında seni tanımak için bakarız. Bu kopyayı öteki kullanıcılar görmez. Yaşın ve cinsiyetin için Söylemek istemiyorum'u seçebilirsin. Kartta 12 yaş ve altını seçtiysen bunlar gitmez</li>
 <li>kitapların, günlük planların, alarmların ve adları, kategorilerin, sınav tarihlerin, deneme sonuçların</li>
 <li>baykuşunun eşyaları, odaları ve görünüşü, arkadaşlarına verdiğin takma adlar, varsa davet ve abonelik kodun</li>
 <li>bildirimlere izin verdiysen bildirim anahtarın, dilin ve saat dilimin</li>
 </ul>
-<p>Oturum notlarının metni gitmez. Oturum geçmişinin ve Baykuş Kartı'nın tam kopyasını sunucuda tutan bir özellik hazırladık, şu anda kapalı. Açmadan önce bu metni güncelleyip uygulamada haber vereceğiz.</p>
-<p><b>Neden:</b> ilerlemen yeni telefona taşınsın, hediyen ve cevabımız sana ulaşsın.<br><b>Dayanak:</b> kullandığın hizmeti sunmak (KVKK m.5/2-c, GDPR m.6/1-b).<br><b>Süre:</b> sen silene kadar.</p>
+<p>Oturum notlarının metni gitmez. Oturum geçmişinin tam kopyasını sunucuda tutan bir özellik hazırladık, şu anda kapalı. Açmadan önce bu metni güncelleyip uygulamada haber vereceğiz.</p>
+<p><b>Neden:</b> ilerlemen yeni telefona taşınsın, hediyen ve cevabımız sana ulaşsın.<br><b>Dayanak:</b> kullandığın hizmeti sunmak (KVKK m.5/2-c, GDPR m.6/1-b). Baykuş Kartı'nın kopyası için uygulamayı kullananları tanıma ve onlara destek olma menfaatimiz (KVKK m.5/2-f, GDPR m.6/1-f), itiraz etmek için bize yazabilirsin.<br><b>Süre:</b> sen silene kadar.</p>
 <h3>Lider tablosu</h3>
 <p>İlk 10 dakikalık oturumunu bitirince lider tablosuna rastgele bir adla eklenirsin. Adı değiştirebilirsin, gerçek adını yazman gerekmez. Sunucuda rastgele bir kullanıcı numarası, profil numaran, adın, platformun, katıldığın ve son etkin olduğun zaman, haftalık, aylık ve toplam odak dakikan, serin, seviyen, sınav ligin, unvanların, Baykuş Pasaportun (seviyesi, odası, kıyafeti ve seçtiğin başarımlar), seçtiysen ülke bayrağın ve süreyi doğrulamak için oturumlarının başlama ve bitiş saati durur.</p>
 <p>Adını, dakikalarını, serini, seviyeni, unvanlarını, bayrağını ve Baykuş Pasaportunu sıralamayı açan herkes görebilir. Her haftanın ve ayın ilk üçü, adı ve dakikasıyla Onur tablosu'nda kalır. Oturum saatlerini kimse göremez. Görünmemek için hesap sayfanda Sıralamada görün'ü kapat. Yalnız pasaportunu gizlemek için Baykuş Vitrini › Profilini kimler görebilir › Hiç kimse'yi seç. Çıkmak için Sıralama › Adını değiştir › Beni lider tablosundan çıkar.</p>
@@ -118,7 +120,7 @@
 <table>
 <thead><tr><th>Seçtiğin yaş</th><th>Ne değişir</th></tr></thead>
 <tbody>
-<tr><td>12 ve altı</td><td>Reklam çocuk ayarında ve kişiselleştirilmeden gelir, ödüllü reklam çıkmaz. Etüt Salonu kapalıdır. Adınla bulunmak kapalı gelir.</td></tr>
+<tr><td>12 ve altı</td><td>Reklam çocuk ayarında ve kişiselleştirilmeden gelir, ödüllü reklam çıkmaz. Etüt Salonu kapalıdır. Adınla bulunmak kapalı gelir. Baykuş Kartı, seri günleri ve telefon bilgisi sunucumuza gitmez.</td></tr>
 <tr><td>13-15</td><td>Reklam kişiselleştirilmeden gelir. Etüt Salonu'nda yalnız 13-17 yaş grubu olur. Adınla bulunmak kapalı gelir.</td></tr>
 <tr><td>16-17</td><td>Etüt Salonu'nda yalnız 13-17 yaş grubu olur. Adınla bulunmak kapalı gelir.</td></tr>
 <tr><td>Söylemek istemiyorum</td><td>Reklam çocuk ayarında gelir. Adınla bulunmak kapalı gelir.</td></tr>
@@ -246,13 +248,14 @@
     },
     de: {
       priv_hero_title:`Datenschutzerklärung`,
-      priv_updated:`Stand: 28. Dezember 2026`,
+      priv_updated:`Stand: 29. Dezember 2026`,
       priv_short_h:`Kurz gesagt`,
       priv_short_b:`<ul>
 <li>Du legst kein Konto an. Wir fragen nie nach E-Mail-Adresse, Telefonnummer oder Passwort.</li>
 <li>Deine Sitzungsnotizen bleiben auf deinem Handy. Münzen, XP, Bücher, Pläne und Wecker liegen zusätzlich auf unserem Server, damit sie auf ein neues Handy umziehen können.</li>
 <li>Nach deiner ersten 10-Minuten-Sitzung kommst du mit einem zufälligen Namen in die Bestenliste. Du kannst dich jederzeit verstecken oder austreten.</li>
 <li>In der kostenlosen Version zeigt Google die Werbung. Wir verkaufen deine Daten an niemanden.</li>
+<li data-version="next"><b>Versionen nach 1.6.9:</b> Was du auf der Eulenkarte einträgst, liegt auch auf unserem Server. Andere Nutzer sehen diese Kopie nicht.</li>
 <li data-version="next"><b>Versionen nach 1.6.9:</b> Wie du die App nutzt, messen wir nur, wenn du es erlaubst. Werbung wird nicht personalisiert.</li>
 <li>Du kannst dir eine Kopie der Daten auf unserem Server holen und sie in der App löschen.</li>
 </ul>`,
@@ -262,7 +265,7 @@
 <p>Diese Erklärung gilt für die App auf iPhone, iPad, Apple Watch und Android, für unsere Server, mit denen sie spricht, und für diese Website.</p>`,
       priv_device_h:`Was auf deinem Handy bleibt`,
       priv_device_b:`<p>Dein Sitzungsverlauf, deine Sitzungsnotizen, Ziele, Statistiken und Einstellungen liegen auf deinem Handy.</p>
-<p>Ab Version 1.6.9 bleiben auch Name, Altersgruppe, Geschlecht und Ziel, die du auf der Eulenkarte einträgst, auf deinem Handy. Dein Geschlecht senden wir nirgendwohin. Wo deine Altersgruppe und dein Land verwendet werden, steht weiter unten.</p>
+<p>Ab Version 1.6.9 liegt die Eulenkarte, die du ausfüllst, auf deinem Handy. In späteren Versionen geht zusätzlich eine Kopie an unseren Server, mehr dazu weiter unten.</p>
 <p>Eine Sicherung der Daten auf deinem Handy geht in dein eigenes Konto: auf iPhone und iPad in iCloud, auf Android in dein Google-Konto, wenn die Sicherung eingeschaltet ist. Dein Sitzungsverlauf ist darin enthalten. Wir können die Sicherung nicht sehen. Abschalten kannst du sie in den Einstellungen deines Handys.</p>
 <h3>Berechtigungen</h3>
 <ul>
@@ -281,12 +284,13 @@
 <li>die Münzen und XP, die du verdienst und ausgibst</li>
 <li data-version="next"><b>Versionen nach 1.6.9:</b> deine Lerntage, deine Serie, Serien-Schutz und Summen (Minuten, Sitzungen, bester Tag) und ob du oder wir einen verpassten Tag nachgetragen haben. Wir sehen sie uns an, wenn du uns wegen deiner Serie schreibst. Hast du auf der Eulenkarte 12 oder jünger gewählt, wird nichts davon gesendet</li>
 <li data-version="next"><b>Versionen nach 1.6.9:</b> das Modell deines Handys, die Systemversion und die Sprache, die du in der App benutzt. Wir sehen sie uns an, wenn du uns schreibst und wenn wir einen Fehler suchen. Hast du auf der Eulenkarte 12 oder jünger gewählt, wird nichts davon gesendet</li>
+<li data-version="next"><b>Versionen nach 1.6.9:</b> was du auf der Eulenkarte einträgst: Name, Altersgruppe, Geschlecht, Land, die Prüfung, auf die du dich vorbereitest, und dein Ziel. Deine Kartennummer und der Tag deines Beitritts gehen mit. Wir sehen es uns an, um zu wissen, wer die App nutzt und mit wem wir sprechen, wenn du uns schreibst. Andere Nutzer sehen diese Kopie nicht. Bei Alter und Geschlecht kannst du „Möchte ich nicht sagen“ wählen. Hast du auf der Karte 12 oder jünger gewählt, wird nichts davon gesendet</li>
 <li>deine Bücher, Tagespläne, Wecker samt Namen, Kategorien, Prüfungstermine und Ergebnisse von Probeprüfungen</li>
 <li>Gegenstände, Räume und Aussehen deiner Eule, die Spitznamen, die du Freunden gibst, und deine Einladungs- und Abo-Codes, falls vorhanden</li>
 <li>dein Mitteilungsschlüssel, deine Sprache und Zeitzone, falls du Mitteilungen erlaubt hast</li>
 </ul>
-<p>Der Text deiner Sitzungsnotizen wird nicht gesendet. Wir haben eine Funktion vorbereitet, die eine vollständige Kopie deines Sitzungsverlaufs und deiner Eulenkarte auf unserem Server hält. Sie ist zurzeit ausgeschaltet. Bevor wir sie einschalten, aktualisieren wir diesen Text und sagen dir in der App Bescheid.</p>
-<p><b>Warum:</b> damit dein Fortschritt auf ein neues Handy umzieht und Geschenke und unsere Antworten bei dir ankommen.<br><b>Rechtsgrundlage:</b> Bereitstellung des Dienstes, den du nutzt (Art. 6 Abs. 1 lit. b DSGVO, Art. 5/2-c des türkischen KVKK).<br><b>Dauer:</b> bis du es löschst.</p>
+<p>Der Text deiner Sitzungsnotizen wird nicht gesendet. Wir haben eine Funktion vorbereitet, die eine vollständige Kopie deines Sitzungsverlaufs auf unserem Server hält. Sie ist zurzeit ausgeschaltet. Bevor wir sie einschalten, aktualisieren wir diesen Text und sagen dir in der App Bescheid.</p>
+<p><b>Warum:</b> damit dein Fortschritt auf ein neues Handy umzieht und Geschenke und unsere Antworten bei dir ankommen.<br><b>Rechtsgrundlage:</b> Bereitstellung des Dienstes, den du nutzt (Art. 6 Abs. 1 lit. b DSGVO, Art. 5/2-c des türkischen KVKK). Für die Kopie der Eulenkarte unser berechtigtes Interesse, zu wissen, wer die App nutzt, und dabei zu helfen (Art. 6 Abs. 1 lit. f DSGVO, Art. 5/2-f KVKK). Du kannst widersprechen, indem du uns schreibst.<br><b>Dauer:</b> bis du es löschst.</p>
 <h3>Bestenliste</h3>
 <p>Wenn du deine erste 10-Minuten-Sitzung beendest, kommst du mit einem zufälligen Namen in die Bestenliste. Du kannst ihn ändern und musst deinen echten Namen nicht verwenden. Auf dem Server liegen eine zufällige Nutzernummer, deine Profilnummer, dein Name, deine Plattform, wann du beigetreten bist und zuletzt aktiv warst, deine Fokusminuten pro Woche, pro Monat und insgesamt, deine Serie, dein Level, deine Prüfungsliga, deine Titel, dein Eulenpass (Level, Raum und Outfit deiner Eule und die Erfolge, die du ausgewählt hast), deine Landesflagge, falls du eine gewählt hast, und Beginn und Ende deiner Sitzungen, mit denen wir die Minuten überprüfen.</p>
 <p>Wer die Bestenliste öffnet, sieht deinen Namen, deine Minuten, Serie, Level, Titel, deine Flagge und deinen Eulenpass. Die ersten drei jeder Woche und jedes Monats bleiben mit Namen und Minuten in der Ehrenliste. Deine Sitzungszeiten sieht niemand. Zum Verstecken schaltest du auf deiner Kontoseite „In der Rangliste zeigen“ aus. Um nur den Eulenpass zu verbergen, wähle Eulen-Vitrine › Wer dein Profil sehen kann › Niemand. Zum Austreten gehst du auf Rangliste › Namen ändern › Mich aus der Bestenliste entfernen.</p>
@@ -360,7 +364,7 @@
 <table>
 <thead><tr><th>Gewähltes Alter</th><th>Was sich ändert</th></tr></thead>
 <tbody>
-<tr><td>12 oder jünger</td><td>Werbung kommt in der Kindereinstellung und ohne Personalisierung, Werbung gegen Belohnung gibt es nicht. Der Lernsaal ist geschlossen. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
+<tr><td>12 oder jünger</td><td>Werbung kommt in der Kindereinstellung und ohne Personalisierung, Werbung gegen Belohnung gibt es nicht. Der Lernsaal ist geschlossen. Per Name gefunden zu werden ist am Anfang aus. Eulenkarte, Serientage und Handydaten gehen nicht an unseren Server.</td></tr>
 <tr><td>13-15</td><td>Werbung kommt ohne Personalisierung. Im Lernsaal gibt es nur die Gruppe 13-17. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
 <tr><td>16-17</td><td>Im Lernsaal gibt es nur die Gruppe 13-17. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
 <tr><td>Möchte ich nicht sagen</td><td>Werbung kommt in der Kindereinstellung. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
@@ -488,13 +492,14 @@
     },
     es: {
       priv_hero_title:`Política de privacidad`,
-      priv_updated:`Última actualización: 28 de diciembre de 2026`,
+      priv_updated:`Última actualización: 29 de diciembre de 2026`,
       priv_short_h:`En resumen`,
       priv_short_b:`<ul>
 <li>No abres ninguna cuenta. Nunca te pedimos correo, número de teléfono ni contraseña.</li>
 <li>Las notas de tus sesiones se quedan en tu teléfono. Tus monedas, XP, libros, planes y alarmas también se guardan en nuestro servidor para que puedan pasar a un teléfono nuevo.</li>
 <li>Después de tu primera sesión de 10 minutos entras en la clasificación con un nombre al azar. Puedes ocultarte o salir cuando quieras.</li>
 <li>En la versión gratuita los anuncios los muestra Google. No vendemos tus datos a nadie.</li>
+<li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> Lo que escribes en la Tarjeta Búho también se guarda en nuestro servidor. Los demás usuarios no ven esa copia.</li>
 <li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> Medimos cómo usas la app solo si lo permites. Los anuncios no son personalizados.</li>
 <li>Puedes obtener una copia de los datos de nuestro servidor y borrarlos desde la app.</li>
 </ul>`,
@@ -504,7 +509,7 @@
 <p>Esta política cubre la app para iPhone, iPad, Apple Watch y Android, los servidores con los que se comunica y este sitio web.</p>`,
       priv_device_h:`Lo que se queda en tu teléfono`,
       priv_device_b:`<p>Tu historial de sesiones, las notas de las sesiones, tus objetivos, estadísticas y ajustes están en tu teléfono.</p>
-<p>Desde la versión 1.6.9, el nombre, la franja de edad, el género y la meta que escribes en la Tarjeta Búho también se quedan en tu teléfono. No enviamos tu género a ningún sitio. Más abajo explicamos dónde se usan tu franja de edad y tu país.</p>
+<p>Desde la versión 1.6.9, la Tarjeta Búho que rellenas se guarda en tu teléfono. En las versiones posteriores también llega una copia a nuestro servidor, como explicamos más abajo.</p>
 <p>Una copia de seguridad de lo que hay en tu teléfono va a tu propia cuenta: a iCloud en iPhone y iPad, y a tu cuenta de Google en Android si la copia está activada. Tu historial de sesiones forma parte de esa copia. Nosotros no podemos verla. Puedes desactivarla en los ajustes de tu teléfono.</p>
 <h3>Permisos del teléfono</h3>
 <ul>
@@ -523,12 +528,13 @@
 <li>las monedas y XP que ganas y gastas</li>
 <li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> los días que estudiaste, tu racha, tus congelaciones de racha y tus totales (minutos, sesiones, mejor día), y si un día perdido lo recuperaste tú o lo añadimos nosotros. Los miramos cuando nos escribes sobre tu racha. Nada de esto se envía si elegiste 12 años o menos en la Tarjeta Búho</li>
 <li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> el modelo de tu teléfono, la versión del sistema y el idioma que usas en la app. Los miramos cuando nos escribes y cuando buscamos un error. Nada de esto se envía si elegiste 12 años o menos en la Tarjeta Búho</li>
+<li data-version="next"><b>Versiones posteriores a la 1.6.9:</b> lo que escribes en la Tarjeta Búho: tu nombre, franja de edad, género, país, el examen que preparas y tu meta. También van tu número de tarjeta y el día en que entraste. Lo miramos para saber quién usa la app y con quién hablamos cuando nos escribes. Los demás usuarios no ven esta copia. En edad y género puedes elegir Prefiero no decirlo. Nada de esto se envía si elegiste 12 años o menos en la tarjeta</li>
 <li>tus libros, planes diarios, alarmas y sus nombres, categorías, fechas de examen y resultados de simulacros</li>
 <li>los objetos, habitaciones y aspecto de tu búho, los apodos que pones a tus amigos y tus códigos de invitación y suscripción, si los tienes</li>
 <li>tu clave de notificaciones, idioma y zona horaria, si permitiste las notificaciones</li>
 </ul>
-<p>El texto de las notas de tus sesiones no se envía. Hemos preparado una función que guarda en nuestro servidor una copia completa de tu historial de sesiones y de tu Tarjeta Búho. Ahora mismo está desactivada. Antes de activarla actualizaremos este texto y te avisaremos en la app.</p>
-<p><b>Para qué:</b> para que tu progreso pase a un teléfono nuevo y para que te lleguen los regalos y nuestras respuestas.<br><b>Base legal:</b> prestar el servicio que usas (art. 6.1.b del RGPD, art. 5/2-c de la ley turca KVKK).<br><b>Se guarda:</b> hasta que lo borres.</p>
+<p>El texto de las notas de tus sesiones no se envía. Hemos preparado una función que guarda en nuestro servidor una copia completa de tu historial de sesiones. Ahora mismo está desactivada. Antes de activarla actualizaremos este texto y te avisaremos en la app.</p>
+<p><b>Para qué:</b> para que tu progreso pase a un teléfono nuevo y para que te lleguen los regalos y nuestras respuestas.<br><b>Base legal:</b> prestar el servicio que usas (art. 6.1.b del RGPD, art. 5/2-c de la ley turca KVKK). Para la copia de la Tarjeta Búho, nuestro interés legítimo en saber quién usa la app y ayudarle (art. 6.1.f del RGPD, art. 5/2-f de la KVKK). Puedes oponerte escribiéndonos.<br><b>Se guarda:</b> hasta que lo borres.</p>
 <h3>Clasificación</h3>
 <p>Al terminar tu primera sesión de 10 minutos entras en la clasificación con un nombre al azar. Puedes cambiarlo y no tienes que usar tu nombre real. El servidor guarda un número de usuario al azar, tu número de perfil, tu nombre, tu plataforma, cuándo entraste y cuándo estuviste activo por última vez, tus minutos de concentración de la semana, del mes y en total, tu racha, nivel, liga de examen, títulos, Pasaporte del búho (el nivel, la habitación y la ropa de tu búho y los logros que elegiste), la bandera de tu país si elegiste una, y la hora de inicio y fin de tus sesiones, que usamos para comprobar los minutos.</p>
 <p>Quien abra la clasificación puede ver tu nombre, minutos, racha, nivel, títulos, bandera y Pasaporte del búho. Los tres primeros de cada semana y de cada mes quedan en el Salón de la fama con su nombre y sus minutos. Nadie puede ver las horas de tus sesiones. Para ocultarte, desactiva Aparecer en la clasificación en la página de tu cuenta. Para ocultar solo el pasaporte, elige Vitrina del búho › Quién puede ver tu perfil › Nadie. Para salir, ve a Clasificación › Cambiar nombre › Quitarme de la clasificación.</p>
@@ -602,7 +608,7 @@
 <table>
 <thead><tr><th>Edad elegida</th><th>Qué cambia</th></tr></thead>
 <tbody>
-<tr><td>12 o menos</td><td>Los anuncios vienen en modo infantil y sin personalizar, y no hay anuncios con recompensa. La Sala de estudio está cerrada. Que te encuentren por tu nombre viene desactivado.</td></tr>
+<tr><td>12 o menos</td><td>Los anuncios vienen en modo infantil y sin personalizar, y no hay anuncios con recompensa. La Sala de estudio está cerrada. Que te encuentren por tu nombre viene desactivado. La Tarjeta Búho, los días de racha y los datos del teléfono no van a nuestro servidor.</td></tr>
 <tr><td>13-15</td><td>Los anuncios no son personalizados. En la Sala de estudio solo está el grupo de 13-17. Que te encuentren por tu nombre viene desactivado.</td></tr>
 <tr><td>16-17</td><td>En la Sala de estudio solo está el grupo de 13-17. Que te encuentren por tu nombre viene desactivado.</td></tr>
 <tr><td>Prefiero no decirlo</td><td>Los anuncios vienen en modo infantil. Que te encuentren por tu nombre viene desactivado.</td></tr>
@@ -730,13 +736,14 @@
     },
     fr: {
       priv_hero_title:`Politique de confidentialité`,
-      priv_updated:`Dernière mise à jour : 28 décembre 2026`,
+      priv_updated:`Dernière mise à jour : 29 décembre 2026`,
       priv_short_h:`En bref`,
       priv_short_b:`<ul>
 <li>Tu ne crées pas de compte. Nous ne demandons jamais d'adresse e-mail, de numéro de téléphone ni de mot de passe.</li>
 <li>Tes notes de session restent sur ton téléphone. Tes pièces, ton XP, tes livres, tes plans et tes alarmes sont aussi enregistrés sur notre serveur pour pouvoir passer sur un nouveau téléphone.</li>
 <li>Après ta première session de 10 minutes, tu entres dans le classement sous un nom tiré au hasard. Tu peux te cacher ou en sortir quand tu veux.</li>
 <li>Dans la version gratuite, les publicités viennent de Google. Nous ne vendons tes données à personne.</li>
+<li data-version="next"><b>Versions après la 1.6.9 :</b> Ce que tu écris sur la Carte Chouette est aussi gardé sur notre serveur. Les autres utilisateurs ne voient pas cette copie.</li>
 <li data-version="next"><b>Versions après la 1.6.9 :</b> Nous mesurons ton utilisation de l'app seulement si tu l'autorises. Les publicités ne sont pas personnalisées.</li>
 <li>Tu peux obtenir une copie des données de notre serveur et les supprimer depuis l'app.</li>
 </ul>`,
@@ -746,7 +753,7 @@
 <p>Ce texte couvre l'app sur iPhone, iPad, Apple Watch et Android, les serveurs avec lesquels elle communique et ce site.</p>`,
       priv_device_h:`Ce qui reste sur ton téléphone`,
       priv_device_b:`<p>Ton historique de sessions, tes notes de session, tes objectifs, tes statistiques et tes réglages sont sur ton téléphone.</p>
-<p>À partir de la version 1.6.9, le prénom, la tranche d'âge, le genre et l'objectif que tu écris sur la Carte Chouette restent aussi sur ton téléphone. Nous n'envoyons ton genre nulle part. L'usage de ta tranche d'âge et de ton pays est expliqué plus bas.</p>
+<p>À partir de la version 1.6.9, la Carte Chouette que tu remplis est gardée sur ton téléphone. Dans les versions suivantes, une copie va aussi sur notre serveur, comme expliqué plus bas.</p>
 <p>Une sauvegarde de ce qui est sur ton téléphone va dans ton propre compte : iCloud sur iPhone et iPad, ton compte Google sur Android si la sauvegarde est activée. Ton historique de sessions en fait partie. Nous ne pouvons pas la voir. Tu peux la désactiver dans les réglages de ton téléphone.</p>
 <h3>Autorisations du téléphone</h3>
 <ul>
@@ -765,12 +772,13 @@
 <li>les pièces et l'XP que tu gagnes et dépenses</li>
 <li data-version="next"><b>Versions après la 1.6.9 :</b> tes jours de travail, ta série, tes gels de série et tes totaux (minutes, sessions, meilleur jour), et si un jour manqué a été rattrapé par toi ou ajouté par nous. Nous les consultons quand tu nous écris au sujet de ta série. Rien de tout cela n'est envoyé si tu as choisi 12 ans ou moins sur la Carte Chouette</li>
 <li data-version="next"><b>Versions après la 1.6.9 :</b> le modèle de ton téléphone, la version du système et la langue que tu utilises dans l'app. Nous les consultons quand tu nous écris et quand nous cherchons une erreur. Rien de tout cela n'est envoyé si tu as choisi 12 ans ou moins sur la Carte Chouette</li>
+<li data-version="next"><b>Versions après la 1.6.9 :</b> ce que tu écris sur la Carte Chouette : ton prénom, ta tranche d'âge, ton genre, ton pays, l'examen que tu prépares et ton objectif. Ton numéro de carte et le jour de ton arrivée partent aussi. Nous les consultons pour savoir qui utilise l'app et à qui nous parlons quand tu nous écris. Les autres utilisateurs ne voient pas cette copie. Pour l'âge et le genre, tu peux choisir de ne pas répondre. Rien de tout cela n'est envoyé si tu as choisi 12 ans ou moins sur la carte</li>
 <li>tes livres, plans du jour, alarmes et leurs noms, catégories, dates d'examen et résultats d'examens blancs</li>
 <li>les objets, les pièces et l'apparence de ton hibou, les surnoms que tu donnes à tes amis, et tes codes d'invitation et d'abonnement si tu en as</li>
 <li>ta clé de notification, ta langue et ton fuseau horaire, si tu as autorisé les notifications</li>
 </ul>
-<p>Le texte de tes notes de session n'est pas envoyé. Nous avons préparé une fonction qui garde une copie complète de ton historique de sessions et de ta Carte Chouette sur notre serveur. Elle est désactivée pour le moment. Avant de l'activer, nous mettrons ce texte à jour et nous te préviendrons dans l'app.</p>
-<p><b>Pourquoi :</b> pour que ta progression passe sur un nouveau téléphone et que les cadeaux et nos réponses t'arrivent.<br><b>Base légale :</b> fournir le service que tu utilises (art. 6, § 1, b du RGPD, art. 5/2-c de la loi turque KVKK).<br><b>Durée :</b> jusqu'à ce que tu les supprimes.</p>
+<p>Le texte de tes notes de session n'est pas envoyé. Nous avons préparé une fonction qui garde une copie complète de ton historique de sessions sur notre serveur. Elle est désactivée pour le moment. Avant de l'activer, nous mettrons ce texte à jour et nous te préviendrons dans l'app.</p>
+<p><b>Pourquoi :</b> pour que ta progression passe sur un nouveau téléphone et que les cadeaux et nos réponses t'arrivent.<br><b>Base légale :</b> fournir le service que tu utilises (art. 6, § 1, b du RGPD, art. 5/2-c de la loi turque KVKK). Pour la copie de la Carte Chouette, notre intérêt légitime à savoir qui utilise l'app et à aider ces personnes (art. 6, § 1, f du RGPD, art. 5/2-f de la KVKK). Tu peux t'y opposer en nous écrivant.<br><b>Durée :</b> jusqu'à ce que tu les supprimes.</p>
 <h3>Classement</h3>
 <p>Quand tu termines ta première session de 10 minutes, tu entres dans le classement sous un nom tiré au hasard. Tu peux le changer et tu n'as pas à utiliser ton vrai nom. Le serveur garde un numéro d'utilisateur au hasard, ton numéro de profil, ton nom, ta plateforme, la date de ton arrivée et de ta dernière activité, tes minutes de concentration de la semaine, du mois et au total, ta série, ton niveau, ta ligue d'examen, tes titres, ton Passeport du hibou (niveau, pièce et tenue de ton hibou, et les succès que tu as choisis), le drapeau de ton pays si tu en as choisi un, et l'heure de début et de fin de tes sessions, qui nous sert à vérifier les minutes.</p>
 <p>Toute personne qui ouvre le classement voit ton nom, tes minutes, ta série, ton niveau, tes titres, ton drapeau et ton Passeport du hibou. Les trois premiers de chaque semaine et de chaque mois restent au Tableau d'honneur avec leur nom et leurs minutes. Personne ne voit les heures de tes sessions. Pour te cacher, désactive Apparaître dans le classement sur la page de ton compte. Pour ne cacher que le passeport, choisis Vitrine du hibou › Qui peut voir ton profil › Personne. Pour sortir, va dans Classement › Changer de nom › Me retirer du classement.</p>
@@ -844,7 +852,7 @@
 <table>
 <thead><tr><th>Âge choisi</th><th>Ce qui change</th></tr></thead>
 <tbody>
-<tr><td>12 ans ou moins</td><td>Les publicités sont en mode enfant et non personnalisées, et il n'y a pas de publicité avec récompense. La Salle d'étude est fermée. Être trouvé par ton nom est désactivé au départ.</td></tr>
+<tr><td>12 ans ou moins</td><td>Les publicités sont en mode enfant et non personnalisées, et il n'y a pas de publicité avec récompense. La Salle d'étude est fermée. Être trouvé par ton nom est désactivé au départ. La Carte Chouette, les jours de série et les infos du téléphone ne vont pas sur notre serveur.</td></tr>
 <tr><td>13-15</td><td>Les publicités ne sont pas personnalisées. La Salle d'étude ne contient que le groupe 13-17. Être trouvé par ton nom est désactivé au départ.</td></tr>
 <tr><td>16-17</td><td>La Salle d'étude ne contient que le groupe 13-17. Être trouvé par ton nom est désactivé au départ.</td></tr>
 <tr><td>Je préfère ne pas le dire</td><td>Les publicités sont en mode enfant. Être trouvé par ton nom est désactivé au départ.</td></tr>
@@ -972,13 +980,14 @@
     },
     ru: {
       priv_hero_title:`Политика конфиденциальности`,
-      priv_updated:`Обновлено: 28 декабря 2026 г.`,
+      priv_updated:`Обновлено: 29 декабря 2026 г.`,
       priv_short_h:`Коротко`,
       priv_short_b:`<ul>
 <li>Аккаунт создавать не нужно. Мы никогда не просим адрес почты, номер телефона или пароль.</li>
 <li>Заметки к сессиям остаются на твоём телефоне. Монеты, XP, книги, планы и будильники хранятся ещё и на нашем сервере, чтобы их можно было перенести на новый телефон.</li>
 <li>После первой 10-минутной сессии ты попадаешь в рейтинг под случайным именем. Скрыться или выйти можно в любой момент.</li>
 <li>Рекламу в бесплатной версии показывает Google. Мы никому не продаём твои данные.</li>
+<li data-version="next"><b>Версии после 1.6.9:</b> То, что ты пишешь на Совиной карточке, хранится и на нашем сервере. Другие пользователи эту копию не видят.</li>
 <li data-version="next"><b>Версии после 1.6.9:</b> Мы измеряем, как ты пользуешься приложением, только если ты это разрешишь. Реклама не персонализируется.</li>
 <li>Ты можешь получить копию данных с нашего сервера и удалить их из приложения.</li>
 </ul>`,
@@ -988,7 +997,7 @@
 <p>Этот текст относится к приложению на iPhone, iPad, Apple Watch и Android, к серверам, с которыми оно связывается, и к этому сайту.</p>`,
       priv_device_h:`Что остаётся на телефоне`,
       priv_device_b:`<p>История сессий, заметки к ним, цели, статистика и настройки хранятся на твоём телефоне.</p>
-<p>Начиная с версии 1.6.9 имя, возрастная группа, пол и цель, которые ты пишешь на Совиной карточке, тоже остаются на телефоне. Твой пол мы никуда не отправляем. Где используются возрастная группа и страна, написано ниже.</p>
+<p>Начиная с версии 1.6.9 заполненная Совиная карточка хранится на телефоне. В более новых версиях её копия отправляется и на наш сервер, подробнее ниже.</p>
 <p>Резервная копия записей с телефона уходит в твой собственный аккаунт: в iCloud на iPhone и iPad, в аккаунт Google на Android, если резервное копирование включено. История сессий входит в эту копию. Мы её не видим. Отключить копирование можно в настройках телефона.</p>
 <h3>Разрешения телефона</h3>
 <ul>
@@ -1007,12 +1016,13 @@
 <li>монеты и XP, которые ты получаешь и тратишь</li>
 <li data-version="next"><b>Версии после 1.6.9:</b> дни занятий, серия, заморозки серии и итоги (минуты, сессии, лучший день), а также кто восполнил пропущенный день: ты или мы. Мы смотрим их, когда ты пишешь нам о своей серии. Если на Совиной карточке выбрано «12 и младше», ничего из этого не отправляется</li>
 <li data-version="next"><b>Версии после 1.6.9:</b> модель телефона, версия системы и язык, который ты используешь в приложении. Мы смотрим их, когда ты пишешь нам и когда ищем ошибку. Если на Совиной карточке выбрано «12 и младше», ничего из этого не отправляется</li>
+<li data-version="next"><b>Версии после 1.6.9:</b> то, что ты пишешь на Совиной карточке: имя, возрастная группа, пол, страна, экзамен, к которому ты готовишься, и цель. Вместе с ними уходят номер карточки и день вступления. Мы смотрим их, чтобы знать, кто пользуется приложением и кому мы отвечаем, когда ты нам пишешь. Другие пользователи эту копию не видят. Возраст и пол можно не называть. Если на карточке выбрано «12 и младше», ничего из этого не отправляется</li>
 <li>книги, планы на день, будильники и их названия, категории, даты экзаменов и результаты пробных экзаменов</li>
 <li>вещи, комнаты и внешний вид твоей совы, прозвища, которые ты даёшь друзьям, и коды приглашения и подписки, если они есть</li>
 <li>ключ уведомлений, язык и часовой пояс, если уведомления разрешены</li>
 </ul>
-<p>Текст заметок к сессиям не отправляется. Мы подготовили функцию, которая хранит на нашем сервере полную копию истории сессий и Совиной карточки. Сейчас она выключена. Прежде чем включить её, мы обновим этот текст и сообщим об этом в приложении.</p>
-<p><b>Зачем:</b> чтобы прогресс переехал на новый телефон, а подарки и наши ответы дошли до тебя.<br><b>Основание:</b> работа сервиса, которым ты пользуешься (ст. 6(1)(b) GDPR, ст. 5/2-c турецкого закона KVKK).<br><b>Срок:</b> пока ты не удалишь.</p>
+<p>Текст заметок к сессиям не отправляется. Мы подготовили функцию, которая хранит на нашем сервере полную копию истории сессий. Сейчас она выключена. Прежде чем включить её, мы обновим этот текст и сообщим об этом в приложении.</p>
+<p><b>Зачем:</b> чтобы прогресс переехал на новый телефон, а подарки и наши ответы дошли до тебя.<br><b>Основание:</b> работа сервиса, которым ты пользуешься (ст. 6(1)(b) GDPR, ст. 5/2-c турецкого закона KVKK). Для копии Совиной карточки: наш законный интерес знать, кто пользуется приложением, и помогать этим людям (ст. 6(1)(f) GDPR, ст. 5/2-f KVKK). Чтобы возразить, напиши нам.<br><b>Срок:</b> пока ты не удалишь.</p>
 <h3>Рейтинг</h3>
 <p>Закончив первую 10-минутную сессию, ты попадаешь в рейтинг под случайным именем. Имя можно поменять, настоящее указывать не нужно. На сервере хранятся случайный номер пользователя, номер профиля, имя, платформа, даты вступления и последней активности, минуты фокуса за неделю, за месяц и всего, серия, уровень, экзаменационная лига, титулы, Паспорт совы (уровень, комната и наряд совы и выбранные тобой достижения), флаг страны, если он выбран, а также время начала и конца сессий, по которому мы проверяем минуты.</p>
 <p>Любой, кто откроет рейтинг, видит имя, минуты, серию, уровень, титулы, флаг и Паспорт совы. Первые трое каждой недели и каждого месяца остаются на Доске почёта с именем и минутами. Время твоих сессий не видит никто. Чтобы скрыться, выключи «Показывать в рейтинге» на странице аккаунта. Чтобы скрыть только паспорт, выбери Витрина совы › Кто видит твой профиль › Никто. Чтобы выйти, открой Рейтинг › Изменить имя › Убрать меня из таблицы лидеров.</p>
@@ -1086,7 +1096,7 @@
 <table>
 <thead><tr><th>Выбранный возраст</th><th>Что меняется</th></tr></thead>
 <tbody>
-<tr><td>12 и младше</td><td>Реклама идёт в детском режиме и без персонализации, рекламы за награду нет. Учебный зал закрыт. Поиск по имени сначала выключен.</td></tr>
+<tr><td>12 и младше</td><td>Реклама идёт в детском режиме и без персонализации, рекламы за награду нет. Учебный зал закрыт. Поиск по имени сначала выключен. Совиная карточка, дни серии и данные о телефоне на наш сервер не отправляются.</td></tr>
 <tr><td>13-15</td><td>Реклама без персонализации. В Учебном зале только группа 13-17. Поиск по имени сначала выключен.</td></tr>
 <tr><td>16-17</td><td>В Учебном зале только группа 13-17. Поиск по имени сначала выключен.</td></tr>
 <tr><td>Не хочу указывать</td><td>Реклама идёт в детском режиме. Поиск по имени сначала выключен.</td></tr>
@@ -1214,13 +1224,14 @@
     },
     pt: {
       priv_hero_title:`Política de privacidade`,
-      priv_updated:`Última atualização: 28 de dezembro de 2026`,
+      priv_updated:`Última atualização: 29 de dezembro de 2026`,
       priv_short_h:`Resumo`,
       priv_short_b:`<ul>
 <li>Você não cria conta. Nunca pedimos e-mail, telefone ou senha.</li>
 <li>As anotações das suas sessões ficam no seu celular. Suas moedas, XP, livros, planos e alarmes também são gravados no nosso servidor para poderem ir para um celular novo.</li>
 <li>Depois da sua primeira sessão de 10 minutos, você entra no ranking com um nome sorteado. Dá para se esconder ou sair quando quiser.</li>
 <li>Na versão gratuita, quem mostra os anúncios é o Google. Não vendemos seus dados para ninguém.</li>
+<li data-version="next"><b>Versões depois da 1.6.9:</b> O que você escreve no Cartão Coruja também fica no nosso servidor. Os outros usuários não veem essa cópia.</li>
 <li data-version="next"><b>Versões depois da 1.6.9:</b> Só medimos como você usa o app se você permitir. Os anúncios não são personalizados.</li>
 <li>Você pode pegar uma cópia dos dados do nosso servidor e apagar tudo pelo app.</li>
 </ul>`,
@@ -1230,7 +1241,7 @@
 <p>Este texto vale para o app no iPhone, iPad, Apple Watch e Android, para os servidores com que ele conversa e para este site.</p>`,
       priv_device_h:`O que fica no seu celular`,
       priv_device_b:`<p>Seu histórico de sessões, as anotações das sessões, metas, estatísticas e ajustes ficam no seu celular.</p>
-<p>A partir da versão 1.6.9, o nome, a faixa de idade, o gênero e a meta que você escreve no Cartão Coruja também ficam no seu celular. Não enviamos seu gênero para lugar nenhum. Mais abaixo explicamos onde sua faixa de idade e seu país são usados.</p>
+<p>A partir da versão 1.6.9, o Cartão Coruja que você preenche fica no seu celular. Nas versões seguintes, uma cópia também vai para o nosso servidor, como explicamos mais abaixo.</p>
 <p>Um backup do que está no celular vai para a sua própria conta: iCloud no iPhone e iPad, conta Google no Android se o backup estiver ligado. Seu histórico de sessões faz parte dele. Nós não vemos esse backup. Você pode desligá-lo nos ajustes do celular.</p>
 <h3>Permissões do celular</h3>
 <ul>
@@ -1249,12 +1260,13 @@
 <li>as moedas e o XP que você ganha e gasta</li>
 <li data-version="next"><b>Versões depois da 1.6.9:</b> os dias em que você estudou, sua sequência, seus congelamentos de sequência e seus totais (minutos, sessões, melhor dia), e se um dia perdido foi recuperado por você ou adicionado por nós. Consultamos isso quando você escreve para nós sobre sua sequência. Nada disso é enviado se você escolheu 12 anos ou menos no Cartão Coruja</li>
 <li data-version="next"><b>Versões depois da 1.6.9:</b> o modelo do seu celular, a versão do sistema e o idioma que você usa no app. Consultamos isso quando você escreve para nós e quando procuramos um erro. Nada disso é enviado se você escolheu 12 anos ou menos no Cartão Coruja</li>
+<li data-version="next"><b>Versões depois da 1.6.9:</b> o que você escreve no Cartão Coruja: nome, faixa de idade, gênero, país, a prova para a qual você se prepara e sua meta. O número do cartão e o dia em que você entrou vão junto. Consultamos isso para saber quem usa o app e com quem estamos falando quando você escreve para nós. Os outros usuários não veem essa cópia. Em idade e gênero você pode escolher Prefiro não dizer. Nada disso é enviado se você escolheu 12 anos ou menos no cartão</li>
 <li>seus livros, planos do dia, alarmes e nomes deles, categorias, datas de prova e resultados de simulados</li>
 <li>itens, cômodos e visual da sua coruja, apelidos que você dá aos amigos e seus códigos de convite e de assinatura, se houver</li>
 <li>sua chave de notificação, idioma e fuso horário, se você permitiu notificações</li>
 </ul>
-<p>O texto das anotações das sessões não é enviado. Preparamos um recurso que guarda no servidor uma cópia completa do seu histórico de sessões e do seu Cartão Coruja. Ele está desligado agora. Antes de ligar, vamos atualizar este texto e avisar no app.</p>
-<p><b>Para quê:</b> para seu progresso ir para um celular novo e para presentes e respostas nossas chegarem até você.<br><b>Base legal:</b> prestar o serviço que você usa (LGPD art. 7º, V; GDPR art. 6(1)(b); lei turca KVKK art. 5/2-c).<br><b>Por quanto tempo:</b> até você apagar.</p>
+<p>O texto das anotações das sessões não é enviado. Preparamos um recurso que guarda no servidor uma cópia completa do seu histórico de sessões. Ele está desligado agora. Antes de ligar, vamos atualizar este texto e avisar no app.</p>
+<p><b>Para quê:</b> para seu progresso ir para um celular novo e para presentes e respostas nossas chegarem até você.<br><b>Base legal:</b> prestar o serviço que você usa (LGPD art. 7º, V; GDPR art. 6(1)(b); lei turca KVKK art. 5/2-c). Para a cópia do Cartão Coruja, nosso legítimo interesse em saber quem usa o app e ajudar essas pessoas (LGPD art. 7º, IX; GDPR art. 6(1)(f); KVKK art. 5/2-f). Para se opor, escreva para nós.<br><b>Por quanto tempo:</b> até você apagar.</p>
 <h3>Ranking</h3>
 <p>Ao concluir sua primeira sessão de 10 minutos, você entra no ranking com um nome sorteado. Você pode trocar e não precisa usar seu nome real. O servidor guarda um número de usuário aleatório, seu número de perfil, seu nome, sua plataforma, quando você entrou e quando esteve ativo pela última vez, seus minutos de foco da semana, do mês e no total, sua sequência, nível, liga de prova, títulos, Passaporte da coruja (nível, cômodo e roupa da sua coruja e as conquistas que você escolheu), a bandeira do seu país se você escolheu uma, e o horário de início e fim das suas sessões, que usamos para conferir os minutos.</p>
 <p>Quem abre o ranking vê seu nome, minutos, sequência, nível, títulos, bandeira e Passaporte da coruja. Os três primeiros de cada semana e de cada mês ficam no Hall da fama com nome e minutos. Ninguém vê os horários das suas sessões. Para se esconder, desligue Aparecer no ranking na página da sua conta. Para esconder só o passaporte, escolha Vitrine da coruja › Quem pode ver seu perfil › Ninguém. Para sair, vá em Ranking › Mudar nome › Me remover do ranking.</p>
@@ -1328,7 +1340,7 @@
 <table>
 <thead><tr><th>Idade escolhida</th><th>O que muda</th></tr></thead>
 <tbody>
-<tr><td>12 ou menos</td><td>Os anúncios vêm no modo infantil e sem personalização, e não há anúncios com recompensa. A Sala de estudos fica fechada. Ser encontrado pelo nome vem desligado.</td></tr>
+<tr><td>12 ou menos</td><td>Os anúncios vêm no modo infantil e sem personalização, e não há anúncios com recompensa. A Sala de estudos fica fechada. Ser encontrado pelo nome vem desligado. O Cartão Coruja, os dias de sequência e os dados do celular não vão para o nosso servidor.</td></tr>
 <tr><td>13-15</td><td>Os anúncios não são personalizados. Na Sala de estudos só há o grupo de 13-17. Ser encontrado pelo nome vem desligado.</td></tr>
 <tr><td>16-17</td><td>Na Sala de estudos só há o grupo de 13-17. Ser encontrado pelo nome vem desligado.</td></tr>
 <tr><td>Prefiro não dizer</td><td>Os anúncios vêm no modo infantil. Ser encontrado pelo nome vem desligado.</td></tr>
@@ -1456,13 +1468,14 @@
     },
     id: {
       priv_hero_title:`Kebijakan Privasi`,
-      priv_updated:`Terakhir diperbarui: 28 Desember 2026`,
+      priv_updated:`Terakhir diperbarui: 29 Desember 2026`,
       priv_short_h:`Ringkasnya`,
       priv_short_b:`<ul>
 <li>Kamu tidak perlu membuat akun. Kami tidak pernah meminta alamat email, nomor telepon, atau kata sandi.</li>
 <li>Catatan sesimu tetap di ponselmu. Koin, XP, buku, rencana, dan alarmmu juga disimpan di server kami supaya bisa pindah ke ponsel baru.</li>
 <li>Setelah sesi 10 menit pertamamu, kamu masuk papan peringkat dengan nama acak. Kamu bisa bersembunyi atau keluar kapan saja.</li>
 <li>Di versi gratis, iklan ditampilkan oleh Google. Kami tidak menjual datamu kepada siapa pun.</li>
+<li data-version="next"><b>Versi setelah 1.6.9:</b> Yang kamu tulis di Kartu Burung Hantu juga disimpan di server kami. Pengguna lain tidak bisa melihat salinan itu.</li>
 <li data-version="next"><b>Versi setelah 1.6.9:</b> Kami mengukur cara kamu memakai aplikasi hanya jika kamu mengizinkannya. Iklan tidak dipersonalisasi.</li>
 <li>Kamu bisa mengambil salinan data di server kami dan menghapusnya dari aplikasi.</li>
 </ul>`,
@@ -1472,7 +1485,7 @@
 <p>Kebijakan ini berlaku untuk aplikasi di iPhone, iPad, Apple Watch, dan Android, untuk server yang dihubunginya, dan untuk situs ini.</p>`,
       priv_device_h:`Yang tetap di ponselmu`,
       priv_device_b:`<p>Riwayat sesi, catatan sesi, target, statistik, dan pengaturanmu ada di ponselmu.</p>
-<p>Mulai versi 1.6.9, nama, rentang usia, jenis kelamin, dan target yang kamu tulis di Kartu Burung Hantu juga tetap di ponselmu. Jenis kelaminmu tidak kami kirim ke mana pun. Di mana rentang usia dan negaramu dipakai dijelaskan di bawah.</p>
+<p>Mulai versi 1.6.9, Kartu Burung Hantu yang kamu isi disimpan di ponselmu. Di versi berikutnya, salinannya juga dikirim ke server kami, seperti dijelaskan di bawah.</p>
 <p>Cadangan data di ponselmu masuk ke akunmu sendiri: iCloud di iPhone dan iPad, akun Google di Android jika pencadangan aktif. Riwayat sesimu termasuk di dalamnya. Kami tidak bisa melihat cadangan itu. Kamu bisa mematikannya di pengaturan ponsel.</p>
 <h3>Izin di ponsel</h3>
 <ul>
@@ -1491,12 +1504,13 @@
 <li>koin dan XP yang kamu dapat dan pakai</li>
 <li data-version="next"><b>Versi setelah 1.6.9:</b> hari belajarmu, rentetanmu, pembeku rentetan, dan totalmu (menit, sesi, hari terbaik), serta apakah hari yang terlewat diisi olehmu atau oleh kami. Kami melihatnya saat kamu menulis kepada kami tentang rentetanmu. Semua ini tidak dikirim jika kamu memilih 12 tahun ke bawah di Kartu Burung Hantu</li>
 <li data-version="next"><b>Versi setelah 1.6.9:</b> model ponselmu, versi sistem, dan bahasa yang kamu pakai di aplikasi. Kami melihatnya saat kamu menulis kepada kami dan saat kami mencari penyebab kesalahan. Semua ini tidak dikirim jika kamu memilih 12 tahun ke bawah di Kartu Burung Hantu</li>
+<li data-version="next"><b>Versi setelah 1.6.9:</b> yang kamu tulis di Kartu Burung Hantu: nama, rentang usia, jenis kelamin, negara, ujian yang kamu siapkan, dan targetmu. Nomor kartu dan hari kamu bergabung ikut dikirim. Kami melihatnya untuk tahu siapa yang memakai aplikasi dan dengan siapa kami berbicara saat kamu menulis kepada kami. Pengguna lain tidak bisa melihat salinan ini. Untuk usia dan jenis kelamin, kamu bisa memilih untuk tidak menjawab. Semua ini tidak dikirim jika kamu memilih 12 tahun ke bawah di kartu</li>
 <li>buku, rencana harian, alarm beserta namanya, kategori, tanggal ujian, dan hasil tryout</li>
 <li>barang, ruangan, dan tampilan burung hantumu, julukan yang kamu berikan kepada teman, serta kode undangan dan kode langgananmu jika ada</li>
 <li>kunci notifikasi, bahasa, dan zona waktu, jika kamu mengizinkan notifikasi</li>
 </ul>
-<p>Isi catatan sesimu tidak dikirim. Kami sudah menyiapkan fitur yang menyimpan salinan lengkap riwayat sesi dan Kartu Burung Hantumu di server. Saat ini fitur itu dimatikan. Sebelum menyalakannya, kami akan memperbarui teks ini dan memberi tahu kamu di aplikasi.</p>
-<p><b>Untuk apa:</b> supaya kemajuanmu bisa pindah ke ponsel baru, dan hadiah serta balasan kami sampai kepadamu.<br><b>Dasar hukum:</b> menyediakan layanan yang kamu pakai (GDPR Pasal 6(1)(b), KVKK Turki Pasal 5/2-c).<br><b>Berapa lama:</b> sampai kamu menghapusnya.</p>
+<p>Isi catatan sesimu tidak dikirim. Kami sudah menyiapkan fitur yang menyimpan salinan lengkap riwayat sesimu di server. Saat ini fitur itu dimatikan. Sebelum menyalakannya, kami akan memperbarui teks ini dan memberi tahu kamu di aplikasi.</p>
+<p><b>Untuk apa:</b> supaya kemajuanmu bisa pindah ke ponsel baru, dan hadiah serta balasan kami sampai kepadamu.<br><b>Dasar hukum:</b> menyediakan layanan yang kamu pakai (GDPR Pasal 6(1)(b), KVKK Turki Pasal 5/2-c). Untuk salinan Kartu Burung Hantu, kepentingan sah kami untuk tahu siapa yang memakai aplikasi dan membantu mereka (GDPR Pasal 6(1)(f), KVKK Pasal 5/2-f). Kamu bisa menolak dengan menulis kepada kami.<br><b>Berapa lama:</b> sampai kamu menghapusnya.</p>
 <h3>Papan peringkat</h3>
 <p>Setelah menyelesaikan sesi 10 menit pertama, kamu masuk papan peringkat dengan nama acak. Kamu bisa menggantinya dan tidak perlu memakai nama asli. Server menyimpan nomor pengguna acak, nomor profil, nama, platform, kapan kamu bergabung dan terakhir aktif, menit fokus mingguan, bulanan, dan total, rentetan, level, liga ujian, gelar, Paspor Burung Hantu (level, ruangan, dan pakaian burung hantumu serta pencapaian yang kamu pilih), bendera negara jika kamu memilihnya, serta jam mulai dan selesai sesimu yang kami pakai untuk memeriksa menitnya.</p>
 <p>Siapa pun yang membuka papan peringkat bisa melihat nama, menit, rentetan, level, gelar, bendera, dan Paspor Burung Hantumu. Tiga teratas setiap minggu dan setiap bulan tetap ada di Daftar kehormatan dengan nama dan menitnya. Jam sesimu tidak bisa dilihat siapa pun. Untuk bersembunyi, matikan Tampil di papan peringkat di halaman akunmu. Untuk menyembunyikan paspornya saja, pilih Etalase Burung Hantu › Siapa yang bisa melihat profilmu › Tidak ada. Untuk keluar, buka Peringkat › Ganti nama › Keluarkan aku dari papan peringkat.</p>
@@ -1570,7 +1584,7 @@
 <table>
 <thead><tr><th>Usia yang dipilih</th><th>Yang berubah</th></tr></thead>
 <tbody>
-<tr><td>12 atau kurang</td><td>Iklan memakai mode anak dan tidak dipersonalisasi, dan tidak ada iklan berhadiah. Ruang belajar ditutup. Ditemukan lewat nama awalnya mati.</td></tr>
+<tr><td>12 atau kurang</td><td>Iklan memakai mode anak dan tidak dipersonalisasi, dan tidak ada iklan berhadiah. Ruang belajar ditutup. Ditemukan lewat nama awalnya mati. Kartu Burung Hantu, hari rentetan, dan info ponsel tidak dikirim ke server kami.</td></tr>
 <tr><td>13-15</td><td>Iklan tidak dipersonalisasi. Di Ruang belajar hanya ada kelompok 13-17. Ditemukan lewat nama awalnya mati.</td></tr>
 <tr><td>16-17</td><td>Di Ruang belajar hanya ada kelompok 13-17. Ditemukan lewat nama awalnya mati.</td></tr>
 <tr><td>Tidak ingin menyebutkan</td><td>Iklan memakai mode anak. Ditemukan lewat nama awalnya mati.</td></tr>
