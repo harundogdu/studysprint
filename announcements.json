@@ -2,30 +2,63 @@
   "version": 1,
   "announcements": [
     {
-      "id": "1_6_9_guncelle",
+      "id": "1_6_9_etut_salonu_guncelle",
       "title": {
-        "en": "New version: 1.6.9",
-        "tr": "Yeni sürüm: 1.6.9",
-        "de": "Neue Version: 1.6.9",
-        "es": "Nueva versión: 1.6.9",
-        "fr": "Nouvelle version : 1.6.9",
-        "ru": "Новая версия: 1.6.9",
-        "pt": "Nova versão: 1.6.9",
-        "id": "Versi baru: 1.6.9"
+        "en": "The Study Hall is here",
+        "tr": "Etüt Salonu geldi",
+        "de": "Der Lernsaal ist da",
+        "es": "Ya está aquí la Sala de estudio",
+        "fr": "La Salle d’étude est arrivée",
+        "ru": "Учебный зал уже здесь",
+        "pt": "A Sala de estudos chegou",
+        "id": "Ruang belajar sudah hadir"
       },
       "body": {
-        "en": "The Study Hall is open: take a desk among people studying right now. The Town came alive too, with smoking chimneys and glowing windows. Tap to update.",
-        "tr": "Etüt Salonu açıldı: o an çalışanlarla aynı salonda bir masaya otur. Kasaba da canlandı, bacalar tütüyor, pencereler ışıldıyor. Güncellemek için dokun.",
-        "de": "Der Lernsaal ist offen: Setz dich zu Leuten, die gerade lernen. Auch das Städtchen lebt jetzt, Schornsteine rauchen und Fenster leuchten. Tippe zum Aktualisieren.",
-        "es": "La Sala de estudio ya está abierta: siéntate junto a quienes estudian ahora. El Pueblo también ha cobrado vida, con chimeneas que echan humo y ventanas que brillan. Toca para actualizar.",
-        "fr": "La Salle d'étude est ouverte : installe-toi parmi ceux qui étudient en ce moment. Le bourg s'est animé aussi, les cheminées fument et les fenêtres brillent. Touche pour mettre à jour.",
-        "ru": "Учебный зал открыт: садись рядом с теми, кто учится прямо сейчас. Городок тоже ожил: из труб идёт дым, в окнах горит свет. Нажми, чтобы обновить.",
-        "pt": "A Sala de estudos abriu: sente-se perto de quem está estudando agora. A cidadezinha também ganhou vida, com chaminés soltando fumaça e janelas brilhando. Toque para atualizar.",
-        "id": "Ruang belajar sudah dibuka: duduk di meja bersama orang-orang yang sedang belajar saat ini. Kota kecil juga jadi hidup, cerobong mengepul dan jendela menyala. Ketuk untuk memperbarui."
+        "en": "Take a desk in the shared hall, start your timer and see who else is studying at that moment. Update the app to get in.",
+        "tr": "Ortak salonda bir masaya otur, sayacını başlat, o an kim çalışıyorsa gör. Girmek için uygulamayı güncelle.",
+        "de": "Setz dich im gemeinsamen Saal an einen Tisch, starte deinen Timer und sieh, wer gerade noch lernt. Aktualisiere die App, um reinzukommen.",
+        "es": "Siéntate en una mesa de la sala compartida, pon en marcha tu temporizador y mira quién más está estudiando en ese momento. Actualiza la app para entrar.",
+        "fr": "Installe-toi à une table de la salle commune, lance ton minuteur et vois qui d’autre étudie à ce moment-là. Mets l’app à jour pour entrer.",
+        "ru": "Садись за стол в общем зале, запускай таймер и смотри, кто ещё занимается в этот момент. Чтобы войти, обнови приложение.",
+        "pt": "Sente-se a uma mesa na sala compartilhada, inicie seu timer e veja quem mais está estudando naquele momento. Atualize o app para entrar.",
+        "id": "Duduk di salah satu meja di ruang bersama, mulai timer-mu, dan lihat siapa lagi yang sedang belajar saat itu. Perbarui aplikasi untuk masuk."
       },
       "action": "update",
-      "platforms": ["android", "ios"],
+      "platforms": [
+        "android",
+        "ios"
+      ],
       "maxVersion": "1.6.8"
+    },
+    {
+      "id": "1_6_9_etut_salonu_davet",
+      "title": {
+        "en": "Have you been to the Study Hall yet?",
+        "tr": "Etüt Salonu'na uğradın mı?",
+        "de": "Warst du schon im Lernsaal?",
+        "es": "¿Ya pasaste por la Sala de estudio?",
+        "fr": "La Salle d’étude, tu connais déjà ?",
+        "ru": "Загляни в Учебный зал",
+        "pt": "Já passou pela Sala de estudos?",
+        "id": "Sudah mampir ke Ruang belajar?"
+      },
+      "body": {
+        "en": "Tap the Hall button on Focus, take a desk and start your timer. You'll see who else is studying at that moment.",
+        "tr": "Odak'taki Salon düğmesine dokun, bir masaya otur ve sayacını başlat. O an kim çalışıyorsa onu da görürsün.",
+        "de": "Tippe im Fokus auf den Saal-Knopf, setz dich an einen Tisch und starte deinen Timer. Du siehst, wer gerade noch lernt.",
+        "es": "Toca el botón Sala en Concentración, siéntate en una mesa y pon en marcha tu temporizador. Verás quién más está estudiando en ese momento.",
+        "fr": "Touche le bouton Salle dans Concentration, installe-toi à une table et lance ton minuteur. Tu verras qui d’autre étudie à ce moment-là.",
+        "ru": "Нажми кнопку «Зал» на экране «Фокус», садись за стол и запускай таймер. Ты увидишь, кто ещё занимается в этот момент.",
+        "pt": "Toque no botão Sala no Foco, sente-se a uma mesa e inicie seu timer. Você verá quem mais está estudando naquele momento.",
+        "id": "Ketuk tombol Aula di Fokus, duduk di salah satu meja, lalu mulai timer-mu. Kamu akan melihat siapa lagi yang sedang belajar saat itu."
+      },
+      "action": "none",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "minVersion": "1.6.9",
+      "endsAt": "2027-01-11T21:00:00Z"
     },
     {
       "id": "2027_01_masan",
