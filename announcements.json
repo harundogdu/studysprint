@@ -28,6 +28,33 @@
       "maxVersion": "1.6.8"
     },
     {
+      "id": "2027_01_masan",
+      "title": {
+        "en": "What does your desk look like?",
+        "tr": "Masan nasıl görünüyor?",
+        "de": "Wie sieht dein Schreibtisch aus?",
+        "es": "¿Cómo es tu escritorio?",
+        "fr": "À quoi ressemble ton bureau ?",
+        "ru": "Как выглядит твой стол?",
+        "pt": "Como é a sua mesa?",
+        "id": "Seperti apa meja belajarmu?"
+      },
+      "body": {
+        "en": "We're thinking about a corner in the app for study desks. If you're over 18, send a photo of yours to support@studysprinttimer.com, without your face in it. We won't show it anywhere without asking you.",
+        "tr": "Uygulamada çalışma masalarının asılacağı bir köşe düşünüyoruz. 18 yaşından büyüksen masanın fotoğrafını support@studysprinttimer.com adresine at, yüzün görünmesin. Sana sormadan hiçbir yerde göstermeyiz.",
+        "de": "Wir überlegen, in der App eine Ecke für Lernplätze einzurichten. Wenn du über 18 bist, schick ein Foto von deinem an support@studysprinttimer.com, ohne dein Gesicht. Wir zeigen es nirgends, ohne dich zu fragen.",
+        "es": "Estamos pensando en un rincón de la app para escritorios de estudio. Si tienes más de 18 años, envía una foto del tuyo a support@studysprinttimer.com, sin que salga tu cara. No la mostraremos en ningún sitio sin preguntarte.",
+        "fr": "On réfléchit à un coin de l'app pour les bureaux de travail. Si tu as plus de 18 ans, envoie une photo du tien à support@studysprinttimer.com, sans ton visage. On ne la montrera nulle part sans te demander.",
+        "ru": "Мы думаем сделать в приложении уголок с рабочими столами. Если тебе больше 18, пришли фото своего на support@studysprinttimer.com, без лица в кадре. Без твоего согласия мы его нигде не покажем.",
+        "pt": "Estamos pensando em um cantinho no app para mesas de estudo. Se você tem mais de 18 anos, envie uma foto da sua para support@studysprinttimer.com, sem mostrar o rosto. Não vamos mostrar em lugar nenhum sem perguntar a você.",
+        "id": "Kami sedang memikirkan sudut khusus meja belajar di aplikasi. Kalau kamu berusia di atas 18 tahun, kirim foto mejamu ke support@studysprinttimer.com, tanpa wajahmu. Kami tidak akan menampilkannya di mana pun tanpa bertanya padamu."
+      },
+      "action": "url",
+      "url": "https://studysprinttimer.com/support.html",
+      "startsAt": "2027-01-04T06:00:00Z",
+      "endsAt": "2027-01-18T21:00:00Z"
+    },
+    {
       "id": "1_6_8_oneri",
       "title": {
         "tr": "Yeni güncelleme yolda 🦉",
