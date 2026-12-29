@@ -80,7 +80,7 @@
 <thead><tr><th>Özellik</th><th>Ne işlenir, kim görür</th><th>Ne kadar durur</th></tr></thead>
 <tbody>
 <tr><td>Arkadaşlar</td><td>Arkadaş listen (en çok 50 kişi), isteklerin ve engellediklerin. Arkadaşların oda adını ve baykuşunu görür, açıksa sıralama adını da görür. 18 yaş ve üstünü seçtiysen ve kendi yazdığın bir ad varsa, adını tam yazan biri seni bulup istek gönderebilir. Bunu Gizlilik sayfandan kapatabilirsin.</td><td>Sen çıkarana kadar. Cevapsız istek 30 gün.</td></tr>
-<tr><td>Odalar ve Etüt Salonu</td><td>Odadaki adın, baykuşun, konun, hazır durum cümlen ve tepkilerin. Odadakiler görür. Ayarlar'dan açılan Odak İkilisi'nde adın yerine telefonunun modeli ve kısa bir kod görünür. Etüt Salonu'nda, görünüyorsa sıralamadaki adını da görürler. Yazışma yoktur. Oda bağlantısı elinde olan herkes kişi sayısını, süreyi ve ev sahibinin oda adını görebilir. Etüt Salonu yaş grubunu da alır (13-17 ya da 18+) ve iki grubu ayrı salonlara koyar.</td><td>Oda boşalana kadar</td></tr>
+<tr><td>Odalar ve Etüt Salonu</td><td>Odadaki adın, baykuşun, konun, hazır durum cümlen ve tepkilerin. Odadakiler görür. Ayarlar'dan açılan Odak İkilisi'nde adın yerine telefonunun modeli ve kısa bir kod görünür. Etüt Salonu'nda, görünüyorsa sıralamadaki adını da görürler. Yazışma yoktur. Oda bağlantısı elinde olan herkes kişi sayısını, süreyi ve ev sahibinin oda adını görebilir. Etüt Salonu'nda her yaştan kişi birlikte oturur. Bazı sürümler girerken yaş grubunu da yollar (13-17 ya da 18+), bunu kimseye göstermeyiz.</td><td>Oda boşalana kadar</td></tr>
 <tr><td>Kasaba</td><td>Kasaba'nın adı, üyelerin oda adı, katılma tarihi, haftalık plan ve kattıkları dakika. Üyeler görür. Sahibi birini çıkarırsa o kişinin cihaz numarası, yeniden giremesin diye saklanır.</td><td>Sahibi Kasaba'yı silene kadar</td></tr>
 <tr><td>Bildirme ve engelleme</td><td>Senin ve onun numarası, seçtiğin sebep ve zaman. Bildirimi yalnız biz okuruz, karşı taraf kimin bildirdiğini öğrenmez.</td><td>Oda bildirimi 180 gün. Sıralamadaki bildirim ve engel, sen lider tablosundan çıkana kadar.</td></tr>
 <tr><td>Arkadaşlarını davet et</td><td>Davet kodun, telefon kimliğinin geri çevrilemeyen özeti, kimin kodunu ne zaman girdiğin, kodunla gelenlerin hangi günler çalıştığı, satın alma numaran ve varsa lider tablosu hesabının geri çevrilemeyen özeti</td><td>Silinmesini isteyene kadar</td></tr>
@@ -121,13 +121,13 @@
 <thead><tr><th>Seçtiğin yaş</th><th>Ne değişir</th></tr></thead>
 <tbody>
 <tr><td>12 ve altı</td><td>Reklam çocuk ayarında ve kişiselleştirilmeden gelir, ödüllü reklam çıkmaz. Etüt Salonu kapalıdır. Adınla bulunmak kapalı gelir. Baykuş Kartı, seri günleri ve telefon bilgisi sunucumuza gitmez.</td></tr>
-<tr><td>13-15</td><td>Reklam kişiselleştirilmeden gelir. Etüt Salonu'nda yalnız 13-17 yaş grubu olur. Adınla bulunmak kapalı gelir.</td></tr>
-<tr><td>16-17</td><td>Etüt Salonu'nda yalnız 13-17 yaş grubu olur. Adınla bulunmak kapalı gelir.</td></tr>
+<tr><td>13-15</td><td>Reklam kişiselleştirilmeden gelir. Adınla bulunmak kapalı gelir.</td></tr>
+<tr><td>16-17</td><td>Adınla bulunmak kapalı gelir.</td></tr>
 <tr><td>Söylemek istemiyorum</td><td>Reklam çocuk ayarında gelir. Adınla bulunmak kapalı gelir.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>1.6.9'dan sonraki sürümler:</b> 16 yaşından küçüklerde kullanım ölçümü hep kapalıdır, onlardan ölçüm izni de istemeyiz.</p>
-<p>Odalarda ve Etüt Salonu'nda yazışma yoktur, yalnız hazır cümleler ve tepkiler vardır. Etüt Salonu 1.6.9 sürümüyle gelir ve herkese açıktır. Orada kendi yaş grubundan, tanımadığın öğrencilerle aynı salonda oturursun.</p>
+<p>Odalarda ve Etüt Salonu'nda yazışma yoktur, yalnız hazır cümleler ve tepkiler vardır. Etüt Salonu 1.6.9 sürümüyle gelir ve herkese açıktır. Orada her yaştan, tanımadığın kişilerle aynı salonda oturursun.</p>
 <p>Veliysen çocuğunun kaydını görmek, düzelttirmek ya da sildirmek için <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a> adresine yaz. Uygulamanın Ayarlar ekranındaki destek kodunu eklersen kaydı kolayca buluruz.</p>`,
       priv_rights_h:`Hakların`,
       priv_rights_b:`<p>Şunları isteyebilirsin:</p>
@@ -324,7 +324,7 @@
 <thead><tr><th>Funktion</th><th>Was verarbeitet wird und wer es sieht</th><th>Wie lange</th></tr></thead>
 <tbody>
 <tr><td>Freunde</td><td>Deine Freundesliste (bis zu 50 Personen), Anfragen und Blockierungen. Deine Freunde sehen deinen Raumnamen und deine Eule und deinen Bestenlisten-Namen, wenn er sichtbar ist. Wenn du 18 oder älter gewählt und einen eigenen Namen eingetragen hast, kann dich jemand finden, der genau diesen Namen eingibt, und dir eine Anfrage schicken. Das kannst du auf deiner Datenschutzseite abschalten.</td><td>Bis du sie entfernst. Unbeantwortete Anfragen 30 Tage.</td></tr>
-<tr><td>Räume und Lernsaal</td><td>Dein Raumname, deine Eule, dein Thema, dein vorgefertigter Statussatz und deine Reaktionen. Das sehen die Personen im Raum. Im Fokus-Duo, das du in den Einstellungen öffnest, stehen statt eines Namens dein Handymodell und ein kurzer Code. Im Lernsaal sehen sie auch deinen Namen aus der Bestenliste, wenn er sichtbar ist. Einen Chat gibt es nicht. Wer den Raumlink hat, sieht die Personenzahl, die Dauer und den Raumnamen des Gastgebers. Der Lernsaal erhält außerdem deine Altersgruppe (13-17 oder 18+) und trennt beide Gruppen in eigene Säle.</td><td>Bis der Raum leer ist</td></tr>
+<tr><td>Räume und Lernsaal</td><td>Dein Raumname, deine Eule, dein Thema, dein vorgefertigter Statussatz und deine Reaktionen. Das sehen die Personen im Raum. Im Fokus-Duo, das du in den Einstellungen öffnest, stehen statt eines Namens dein Handymodell und ein kurzer Code. Im Lernsaal sehen sie auch deinen Namen aus der Bestenliste, wenn er sichtbar ist. Einen Chat gibt es nicht. Wer den Raumlink hat, sieht die Personenzahl, die Dauer und den Raumnamen des Gastgebers. Im Lernsaal sitzen Menschen jeden Alters zusammen. Manche Versionen senden beim Betreten auch deine Altersgruppe (13-17 oder 18+). Wir zeigen sie niemandem.</td><td>Bis der Raum leer ist</td></tr>
 <tr><td>Städtchen</td><td>Der Name des Städtchens, die Raumnamen der Mitglieder, ihr Beitrittsdatum, der Wochenplan und ihre Minuten. Das sehen die Mitglieder. Entfernt der Besitzer jemanden, bleibt die Gerätenummer dieser Person gespeichert, damit sie nicht wieder beitreten kann.</td><td>Bis der Besitzer das Städtchen löscht</td></tr>
 <tr><td>Melden und blockieren</td><td>Deine Nummer und die der anderen Person, der gewählte Grund und die Uhrzeit. Nur wir lesen Meldungen. Die andere Person erfährt nie, wer sie gemeldet hat.</td><td>Meldungen aus Räumen 180 Tage. Meldungen und Blockierungen in der Bestenliste, bis du austrittst.</td></tr>
 <tr><td>Freunde einladen</td><td>Dein Einladungscode, ein nicht umkehrbarer Prüfwert der Kennung deines Handys, wessen Code du wann eingegeben hast, an welchen Tagen Eingeladene gelernt haben, deine Kaufnummer und, falls vorhanden, ein nicht umkehrbarer Prüfwert deines Ranglisten-Kontos</td><td>Bis du die Löschung verlangst</td></tr>
@@ -365,13 +365,13 @@
 <thead><tr><th>Gewähltes Alter</th><th>Was sich ändert</th></tr></thead>
 <tbody>
 <tr><td>12 oder jünger</td><td>Werbung kommt in der Kindereinstellung und ohne Personalisierung, Werbung gegen Belohnung gibt es nicht. Der Lernsaal ist geschlossen. Per Name gefunden zu werden ist am Anfang aus. Eulenkarte, Serientage und Handydaten gehen nicht an unseren Server.</td></tr>
-<tr><td>13-15</td><td>Werbung kommt ohne Personalisierung. Im Lernsaal gibt es nur die Gruppe 13-17. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
-<tr><td>16-17</td><td>Im Lernsaal gibt es nur die Gruppe 13-17. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
+<tr><td>13-15</td><td>Werbung kommt ohne Personalisierung. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
+<tr><td>16-17</td><td>Per Name gefunden zu werden ist am Anfang aus.</td></tr>
 <tr><td>Möchte ich nicht sagen</td><td>Werbung kommt in der Kindereinstellung. Per Name gefunden zu werden ist am Anfang aus.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Versionen nach 1.6.9:</b> Unter 16 Jahren ist die Nutzungsmessung immer aus, und wir fragen auch nicht danach.</p>
-<p>In Räumen und im Lernsaal gibt es keinen Chat, nur vorgefertigte Sätze und Reaktionen. Der Lernsaal kommt mit Version 1.6.9 und ist für alle offen. Dort sitzt du mit Lernenden deiner Altersgruppe zusammen, die du nicht kennst.</p>
+<p>In Räumen und im Lernsaal gibt es keinen Chat, nur vorgefertigte Sätze und Reaktionen. Der Lernsaal kommt mit Version 1.6.9 und ist für alle offen. Dort sitzt du mit Menschen jeden Alters zusammen, die du nicht kennst.</p>
 <p>Wenn du als Elternteil oder Sorgeberechtigte Person die Daten deines Kindes sehen, berichtigen oder löschen lassen willst, schreib an <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Mit dem Support-Code aus den Einstellungen der App finden wir den Eintrag leicht.</p>`,
       priv_rights_h:`Deine Rechte`,
       priv_rights_b:`<p>Du kannst verlangen, dass wir:</p>
@@ -568,7 +568,7 @@
 <thead><tr><th>Función</th><th>Qué se procesa y quién lo ve</th><th>Cuánto se guarda</th></tr></thead>
 <tbody>
 <tr><td>Amigos</td><td>Tu lista de amigos (hasta 50 personas), solicitudes y bloqueos. Tus amigos ven tu nombre de sala y tu búho, y tu nombre de la clasificación si está visible. Si elegiste 18 años o más y escribiste un nombre propio, quien escriba ese nombre exacto puede encontrarte y enviarte una solicitud. Puedes desactivarlo en tu página de Privacidad.</td><td>Hasta que los quites. Solicitudes sin respuesta, 30 días.</td></tr>
-<tr><td>Salas y Sala de estudio</td><td>Tu nombre de sala, búho, tema, frase de estado predefinida y reacciones. Lo ven quienes están en la sala. En Dúo de Enfoque, que se abre desde Ajustes, se ve el modelo de tu teléfono y un código corto en lugar del nombre. En la Sala de estudio también ven tu nombre de la clasificación, si está visible. No hay chat. Quien tenga el enlace de la sala puede ver cuántas personas hay, la duración y el nombre de sala del anfitrión. La Sala de estudio también recibe tu grupo de edad (13-17 o 18+) y mantiene a los dos grupos en salas distintas.</td><td>Hasta que la sala se vacía</td></tr>
+<tr><td>Salas y Sala de estudio</td><td>Tu nombre de sala, búho, tema, frase de estado predefinida y reacciones. Lo ven quienes están en la sala. En Dúo de Enfoque, que se abre desde Ajustes, se ve el modelo de tu teléfono y un código corto en lugar del nombre. En la Sala de estudio también ven tu nombre de la clasificación, si está visible. No hay chat. Quien tenga el enlace de la sala puede ver cuántas personas hay, la duración y el nombre de sala del anfitrión. La Sala de estudio reúne a personas de todas las edades. Algunas versiones también envían tu grupo de edad (13-17 o 18+) al entrar. No se lo mostramos a nadie.</td><td>Hasta que la sala se vacía</td></tr>
 <tr><td>Pueblo</td><td>El nombre del pueblo, los nombres de sala de los miembros, cuándo entraron, el plan semanal y los minutos que aportan. Lo ven los miembros. Si el dueño saca a alguien, se guarda el número de dispositivo de esa persona para que no vuelva a entrar.</td><td>Hasta que el dueño borre el pueblo</td></tr>
 <tr><td>Denunciar y bloquear</td><td>Tu número y el de la otra persona, el motivo elegido y la hora. Las denuncias solo las leemos nosotros. La otra persona nunca sabe quién la denunció.</td><td>Denuncias de salas, 180 días. Denuncias y bloqueos de la clasificación, hasta que salgas de ella.</td></tr>
 <tr><td>Invitar a amigos</td><td>Tu código de invitación, un resumen irreversible del identificador de tu teléfono, qué código introdujiste y cuándo, qué días estudiaron tus invitados, tu número de compra y, si tienes, un resumen irreversible de tu cuenta de la clasificación</td><td>Hasta que pidas que lo borremos</td></tr>
@@ -609,13 +609,13 @@
 <thead><tr><th>Edad elegida</th><th>Qué cambia</th></tr></thead>
 <tbody>
 <tr><td>12 o menos</td><td>Los anuncios vienen en modo infantil y sin personalizar, y no hay anuncios con recompensa. La Sala de estudio está cerrada. Que te encuentren por tu nombre viene desactivado. La Tarjeta Búho, los días de racha y los datos del teléfono no van a nuestro servidor.</td></tr>
-<tr><td>13-15</td><td>Los anuncios no son personalizados. En la Sala de estudio solo está el grupo de 13-17. Que te encuentren por tu nombre viene desactivado.</td></tr>
-<tr><td>16-17</td><td>En la Sala de estudio solo está el grupo de 13-17. Que te encuentren por tu nombre viene desactivado.</td></tr>
+<tr><td>13-15</td><td>Los anuncios no son personalizados. Que te encuentren por tu nombre viene desactivado.</td></tr>
+<tr><td>16-17</td><td>Que te encuentren por tu nombre viene desactivado.</td></tr>
 <tr><td>Prefiero no decirlo</td><td>Los anuncios vienen en modo infantil. Que te encuentren por tu nombre viene desactivado.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Versiones posteriores a la 1.6.9:</b> Para menores de 16 años la medición de uso está siempre desactivada y tampoco les pedimos permiso.</p>
-<p>En las salas y en la Sala de estudio no hay chat, solo frases predefinidas y reacciones. La Sala de estudio llega con la versión 1.6.9 y está abierta a todos. Allí compartes sala con estudiantes de tu grupo de edad que no conoces.</p>
+<p>En las salas y en la Sala de estudio no hay chat, solo frases predefinidas y reacciones. La Sala de estudio llega con la versión 1.6.9 y está abierta a todos. Allí compartes sala con personas de todas las edades que no conoces.</p>
 <p>Si eres madre, padre o tutor y quieres ver, corregir o borrar los datos de tu hijo o hija, escribe a <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Con el código de soporte de los Ajustes de la app encontramos el registro fácilmente.</p>`,
       priv_rights_h:`Tus derechos`,
       priv_rights_b:`<p>Puedes pedirnos que:</p>
@@ -812,7 +812,7 @@
 <thead><tr><th>Fonction</th><th>Ce qui est traité et qui le voit</th><th>Durée</th></tr></thead>
 <tbody>
 <tr><td>Amis</td><td>Ta liste d'amis (50 personnes au plus), tes demandes et tes blocages. Tes amis voient ton nom de salle et ton hibou, et ton nom de classement s'il est visible. Si tu as choisi 18 ans ou plus et écrit un nom à toi, une personne qui tape exactement ce nom peut te trouver et t'envoyer une demande. Tu peux désactiver cela sur ta page Confidentialité.</td><td>Jusqu'à ce que tu les retires. Demandes sans réponse, 30 jours.</td></tr>
-<tr><td>Salles et Salle d'étude</td><td>Ton nom de salle, ton hibou, ton sujet, ta phrase de statut toute faite et tes réactions. Les personnes de la salle les voient. Dans le Duo de concentration, ouvert depuis les Réglages, le modèle de ton téléphone et un code court remplacent le nom. Dans la Salle d'étude, elles voient aussi ton nom du classement s'il est visible. Il n'y a pas de discussion. Toute personne qui a le lien de la salle peut voir le nombre de participants, la durée et le nom de salle de l'hôte. La Salle d'étude reçoit aussi ton groupe d'âge (13-17 ou 18+) et sépare les deux groupes.</td><td>Jusqu'à ce que la salle soit vide</td></tr>
+<tr><td>Salles et Salle d'étude</td><td>Ton nom de salle, ton hibou, ton sujet, ta phrase de statut toute faite et tes réactions. Les personnes de la salle les voient. Dans le Duo de concentration, ouvert depuis les Réglages, le modèle de ton téléphone et un code court remplacent le nom. Dans la Salle d'étude, elles voient aussi ton nom du classement s'il est visible. Il n'y a pas de discussion. Toute personne qui a le lien de la salle peut voir le nombre de participants, la durée et le nom de salle de l'hôte. La Salle d'étude réunit des personnes de tous âges. Certaines versions envoient aussi ton groupe d'âge (13-17 ou 18+) à l'entrée. Nous ne le montrons à personne.</td><td>Jusqu'à ce que la salle soit vide</td></tr>
 <tr><td>Bourg</td><td>Le nom du bourg, les noms de salle des membres, leur date d'arrivée, le plan de la semaine et les minutes qu'ils apportent. Les membres les voient. Si le propriétaire retire quelqu'un, le numéro d'appareil de cette personne est gardé pour qu'elle ne puisse pas revenir.</td><td>Jusqu'à ce que le propriétaire supprime le bourg</td></tr>
 <tr><td>Signaler et bloquer</td><td>Ton numéro et celui de l'autre personne, le motif choisi et l'heure. Nous seuls lisons les signalements. L'autre personne ne sait jamais qui l'a signalée.</td><td>Signalements de salle, 180 jours. Signalements et blocages du classement, jusqu'à ta sortie du classement.</td></tr>
 <tr><td>Inviter des amis</td><td>Ton code d'invitation, une empreinte irréversible de l'identifiant de ton téléphone, le code que tu as saisi et quand, les jours où tes invités ont étudié, ton numéro d'achat et, si tu en as un, une empreinte irréversible de ton compte de classement</td><td>Jusqu'à ta demande de suppression</td></tr>
@@ -853,13 +853,13 @@
 <thead><tr><th>Âge choisi</th><th>Ce qui change</th></tr></thead>
 <tbody>
 <tr><td>12 ans ou moins</td><td>Les publicités sont en mode enfant et non personnalisées, et il n'y a pas de publicité avec récompense. La Salle d'étude est fermée. Être trouvé par ton nom est désactivé au départ. La Carte Chouette, les jours de série et les infos du téléphone ne vont pas sur notre serveur.</td></tr>
-<tr><td>13-15</td><td>Les publicités ne sont pas personnalisées. La Salle d'étude ne contient que le groupe 13-17. Être trouvé par ton nom est désactivé au départ.</td></tr>
-<tr><td>16-17</td><td>La Salle d'étude ne contient que le groupe 13-17. Être trouvé par ton nom est désactivé au départ.</td></tr>
+<tr><td>13-15</td><td>Les publicités ne sont pas personnalisées. Être trouvé par ton nom est désactivé au départ.</td></tr>
+<tr><td>16-17</td><td>Être trouvé par ton nom est désactivé au départ.</td></tr>
 <tr><td>Je préfère ne pas le dire</td><td>Les publicités sont en mode enfant. Être trouvé par ton nom est désactivé au départ.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Versions après la 1.6.9 :</b> Avant 16 ans, la mesure d'utilisation est toujours désactivée, et nous ne posons pas la question.</p>
-<p>Il n'y a pas de discussion dans les salles ni dans la Salle d'étude, seulement des phrases toutes faites et des réactions. La Salle d'étude arrive avec la version 1.6.9 et est ouverte à tous. Tu y partages la salle avec des élèves de ton groupe d'âge que tu ne connais pas.</p>
+<p>Il n'y a pas de discussion dans les salles ni dans la Salle d'étude, seulement des phrases toutes faites et des réactions. La Salle d'étude arrive avec la version 1.6.9 et est ouverte à tous. Tu y partages la salle avec des personnes de tous âges que tu ne connais pas.</p>
 <p>Si tu es parent ou tuteur et que tu veux voir, corriger ou faire supprimer les données de ton enfant, écris à <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Avec le code d'assistance affiché dans les Réglages de l'app, nous retrouvons facilement les données.</p>`,
       priv_rights_h:`Tes droits`,
       priv_rights_b:`<p>Tu peux nous demander de :</p>
@@ -1056,7 +1056,7 @@
 <thead><tr><th>Функция</th><th>Что обрабатывается и кто это видит</th><th>Сколько хранится</th></tr></thead>
 <tbody>
 <tr><td>Друзья</td><td>Список друзей (до 50 человек), заявки и блокировки. Друзья видят твоё имя в комнате, сову и имя в рейтинге, если оно открыто. Если ты выбрал 18 лет или больше и написал своё имя, человек, который введёт его точно, сможет найти тебя и отправить заявку. Это можно выключить на странице конфиденциальности.</td><td>Пока ты их не удалишь. Заявки без ответа 30 дней.</td></tr>
-<tr><td>Комнаты и Учебный зал</td><td>Имя в комнате, сова, тема, готовая фраза о статусе и реакции. Их видят люди в комнате. В «Дуэте фокуса», который открывается из настроек, вместо имени видны модель телефона и короткий код. В Учебном зале они видят и твоё имя в рейтинге, если оно открыто. Чата нет. Любой, у кого есть ссылка на комнату, видит число участников, длительность и имя хозяина. Учебный зал получает ещё возрастную группу (13-17 или 18+) и держит группы в разных залах.</td><td>Пока комната не опустеет</td></tr>
+<tr><td>Комнаты и Учебный зал</td><td>Имя в комнате, сова, тема, готовая фраза о статусе и реакции. Их видят люди в комнате. В «Дуэте фокуса», который открывается из настроек, вместо имени видны модель телефона и короткий код. В Учебном зале они видят и твоё имя в рейтинге, если оно открыто. Чата нет. Любой, у кого есть ссылка на комнату, видит число участников, длительность и имя хозяина. В Учебном зале люди всех возрастов сидят вместе. Некоторые версии при входе отправляют и возрастную группу (13-17 или 18+). Мы никому её не показываем.</td><td>Пока комната не опустеет</td></tr>
 <tr><td>Городок</td><td>Название городка, имена участников, дата вступления, план на неделю и минуты каждого. Это видят участники. Если владелец кого-то убирает, номер устройства этого человека сохраняется, чтобы он не вошёл снова.</td><td>Пока владелец не удалит городок</td></tr>
 <tr><td>Жалобы и блокировки</td><td>Твой номер и номер другого человека, выбранная причина и время. Жалобы читаем только мы. Другой человек не узнает, кто пожаловался.</td><td>Жалобы из комнат 180 дней. Жалобы и блокировки в рейтинге, пока ты из него не выйдешь.</td></tr>
 <tr><td>Пригласить друзей</td><td>Код приглашения, необратимый отпечаток идентификатора телефона, чей код и когда ты ввёл, в какие дни занимались приглашённые, номер покупателя и, если есть, необратимый отпечаток аккаунта в рейтинге</td><td>Пока ты не попросишь удалить</td></tr>
@@ -1097,13 +1097,13 @@
 <thead><tr><th>Выбранный возраст</th><th>Что меняется</th></tr></thead>
 <tbody>
 <tr><td>12 и младше</td><td>Реклама идёт в детском режиме и без персонализации, рекламы за награду нет. Учебный зал закрыт. Поиск по имени сначала выключен. Совиная карточка, дни серии и данные о телефоне на наш сервер не отправляются.</td></tr>
-<tr><td>13-15</td><td>Реклама без персонализации. В Учебном зале только группа 13-17. Поиск по имени сначала выключен.</td></tr>
-<tr><td>16-17</td><td>В Учебном зале только группа 13-17. Поиск по имени сначала выключен.</td></tr>
+<tr><td>13-15</td><td>Реклама без персонализации. Поиск по имени сначала выключен.</td></tr>
+<tr><td>16-17</td><td>Поиск по имени сначала выключен.</td></tr>
 <tr><td>Не хочу указывать</td><td>Реклама идёт в детском режиме. Поиск по имени сначала выключен.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Версии после 1.6.9:</b> До 16 лет измерение использования всегда выключено, и разрешения мы не спрашиваем.</p>
-<p>В комнатах и Учебном зале нет чата, только готовые фразы и реакции. Учебный зал появляется в версии 1.6.9 и открыт для всех. Там ты сидишь в одном зале с незнакомыми учениками из своей возрастной группы.</p>
+<p>В комнатах и Учебном зале нет чата, только готовые фразы и реакции. Учебный зал появляется в версии 1.6.9 и открыт для всех. Там ты сидишь в одном зале с незнакомыми людьми любого возраста.</p>
 <p>Если ты родитель или опекун и хочешь увидеть, исправить или удалить данные ребёнка, напиши на <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. С кодом поддержки из Настроек приложения мы легко найдём запись.</p>`,
       priv_rights_h:`Твои права`,
       priv_rights_b:`<p>Ты можешь попросить нас:</p>
@@ -1300,7 +1300,7 @@
 <thead><tr><th>Recurso</th><th>O que é tratado e quem vê</th><th>Por quanto tempo</th></tr></thead>
 <tbody>
 <tr><td>Amigos</td><td>Sua lista de amigos (até 50 pessoas), pedidos e bloqueios. Seus amigos veem seu nome de sala e sua coruja, e seu nome no ranking se estiver visível. Se você escolheu 18 anos ou mais e escreveu um nome próprio, quem digitar exatamente esse nome pode encontrar você e enviar um pedido. Dá para desligar isso na sua página de Privacidade.</td><td>Até você remover. Pedidos sem resposta, 30 dias.</td></tr>
-<tr><td>Salas e Sala de estudos</td><td>Seu nome de sala, coruja, tema, frase de status pronta e reações. Quem está na sala vê. Na Dupla de Foco, aberta nos Ajustes, aparecem o modelo do celular e um código curto no lugar do nome. Na Sala de estudos, também vê seu nome no ranking se ele estiver visível. Não há chat. Quem tem o link da sala vê quantas pessoas estão nela, a duração e o nome de sala do anfitrião. A Sala de estudos também recebe seu grupo de idade (13-17 ou 18+) e mantém os dois grupos em salas separadas.</td><td>Até a sala ficar vazia</td></tr>
+<tr><td>Salas e Sala de estudos</td><td>Seu nome de sala, coruja, tema, frase de status pronta e reações. Quem está na sala vê. Na Dupla de Foco, aberta nos Ajustes, aparecem o modelo do celular e um código curto no lugar do nome. Na Sala de estudos, também vê seu nome no ranking se ele estiver visível. Não há chat. Quem tem o link da sala vê quantas pessoas estão nela, a duração e o nome de sala do anfitrião. A Sala de estudos reúne pessoas de todas as idades. Algumas versões também enviam seu grupo de idade (13-17 ou 18+) na entrada. Não o mostramos a ninguém.</td><td>Até a sala ficar vazia</td></tr>
 <tr><td>Cidadezinha</td><td>O nome da cidadezinha, os nomes de sala dos membros, quando entraram, o plano da semana e os minutos que somam. Os membros veem. Se o dono remove alguém, o número do aparelho dessa pessoa fica guardado para ela não entrar de novo.</td><td>Até o dono apagar a cidadezinha</td></tr>
 <tr><td>Denunciar e bloquear</td><td>Seu número e o da outra pessoa, o motivo escolhido e o horário. Só nós lemos as denúncias. A outra pessoa nunca fica sabendo quem denunciou.</td><td>Denúncias de salas, 180 dias. Denúncias e bloqueios do ranking, até você sair dele.</td></tr>
 <tr><td>Convidar amigos</td><td>Seu código de convite, um resumo irreversível do identificador do seu celular, qual código você digitou e quando, em que dias seus convidados estudaram, seu número de compra e, se houver, um resumo irreversível da sua conta no ranking</td><td>Até você pedir a exclusão</td></tr>
@@ -1341,13 +1341,13 @@
 <thead><tr><th>Idade escolhida</th><th>O que muda</th></tr></thead>
 <tbody>
 <tr><td>12 ou menos</td><td>Os anúncios vêm no modo infantil e sem personalização, e não há anúncios com recompensa. A Sala de estudos fica fechada. Ser encontrado pelo nome vem desligado. O Cartão Coruja, os dias de sequência e os dados do celular não vão para o nosso servidor.</td></tr>
-<tr><td>13-15</td><td>Os anúncios não são personalizados. Na Sala de estudos só há o grupo de 13-17. Ser encontrado pelo nome vem desligado.</td></tr>
-<tr><td>16-17</td><td>Na Sala de estudos só há o grupo de 13-17. Ser encontrado pelo nome vem desligado.</td></tr>
+<tr><td>13-15</td><td>Os anúncios não são personalizados. Ser encontrado pelo nome vem desligado.</td></tr>
+<tr><td>16-17</td><td>Ser encontrado pelo nome vem desligado.</td></tr>
 <tr><td>Prefiro não dizer</td><td>Os anúncios vêm no modo infantil. Ser encontrado pelo nome vem desligado.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Versões depois da 1.6.9:</b> Para menores de 16 anos a medição de uso fica sempre desativada, e também não pedimos essa permissão.</p>
-<p>Não há chat nas salas nem na Sala de estudos, só frases prontas e reações. A Sala de estudos chega na versão 1.6.9 e é aberta a todos. Lá você divide a sala com estudantes da sua faixa etária que não conhece.</p>
+<p>Não há chat nas salas nem na Sala de estudos, só frases prontas e reações. A Sala de estudos chega na versão 1.6.9 e é aberta a todos. Lá você divide a sala com pessoas de todas as idades que não conhece.</p>
 <p>Se você é pai, mãe ou responsável e quer ver, corrigir ou apagar os dados do seu filho ou da sua filha, escreva para <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Com o código de suporte que aparece nos Ajustes do app, achamos o registro com facilidade.</p>`,
       priv_rights_h:`Seus direitos`,
       priv_rights_b:`<p>Você pode nos pedir para:</p>
@@ -1544,7 +1544,7 @@
 <thead><tr><th>Fitur</th><th>Apa yang diproses dan siapa yang melihat</th><th>Berapa lama</th></tr></thead>
 <tbody>
 <tr><td>Teman</td><td>Daftar teman (paling banyak 50 orang), permintaan, dan blokir. Temanmu melihat nama ruangan dan burung hantumu, juga nama papan peringkatmu jika terlihat. Jika kamu memilih 18 tahun ke atas dan menulis namamu sendiri, orang yang mengetik nama itu persis sama bisa menemukanmu dan mengirim permintaan. Kamu bisa mematikannya di halaman Privasi.</td><td>Sampai kamu menghapusnya. Permintaan tanpa jawaban 30 hari.</td></tr>
-<tr><td>Ruangan dan Ruang belajar</td><td>Nama ruangan, burung hantu, topik, kalimat status siap pakai, dan reaksimu. Orang di dalam ruangan melihatnya. Di Duo Fokus, yang dibuka dari Pengaturan, yang terlihat adalah model ponsel dan kode pendek, bukan nama. Di Ruang belajar mereka juga melihat nama papan peringkatmu jika terlihat. Tidak ada obrolan. Siapa pun yang punya tautan ruangan bisa melihat jumlah orang, lamanya, dan nama tuan rumah. Ruang belajar juga menerima kelompok usiamu (13-17 atau 18+) dan memisahkan kedua kelompok.</td><td>Sampai ruangan kosong</td></tr>
+<tr><td>Ruangan dan Ruang belajar</td><td>Nama ruangan, burung hantu, topik, kalimat status siap pakai, dan reaksimu. Orang di dalam ruangan melihatnya. Di Duo Fokus, yang dibuka dari Pengaturan, yang terlihat adalah model ponsel dan kode pendek, bukan nama. Di Ruang belajar mereka juga melihat nama papan peringkatmu jika terlihat. Tidak ada obrolan. Siapa pun yang punya tautan ruangan bisa melihat jumlah orang, lamanya, dan nama tuan rumah. Ruang belajar diisi orang dari segala usia. Beberapa versi juga mengirim kelompok usiamu (13-17 atau 18+) saat kamu masuk. Kami tidak menampilkannya kepada siapa pun.</td><td>Sampai ruangan kosong</td></tr>
 <tr><td>Kota kecil</td><td>Nama kota, nama ruangan para anggota, kapan mereka bergabung, rencana mingguan, dan menit yang mereka sumbangkan. Para anggota melihatnya. Jika pemilik mengeluarkan seseorang, nomor perangkat orang itu disimpan supaya tidak bisa masuk lagi.</td><td>Sampai pemiliknya menghapus kota</td></tr>
 <tr><td>Melaporkan dan memblokir</td><td>Nomormu dan nomor orang itu, alasan yang dipilih, dan waktunya. Hanya kami yang membaca laporan. Orang itu tidak pernah tahu siapa yang melaporkannya.</td><td>Laporan ruangan 180 hari. Laporan dan blokir di papan peringkat, sampai kamu keluar dari papan peringkat.</td></tr>
 <tr><td>Undang teman</td><td>Kode undanganmu, sidik ID ponsel yang tidak bisa dikembalikan, kode siapa yang kamu masukkan dan kapan, hari-hari orang yang kamu undang belajar, nomor pembelianmu, dan jika ada, sidik akun papan peringkatmu yang tidak bisa dikembalikan</td><td>Sampai kamu meminta penghapusan</td></tr>
@@ -1585,13 +1585,13 @@
 <thead><tr><th>Usia yang dipilih</th><th>Yang berubah</th></tr></thead>
 <tbody>
 <tr><td>12 atau kurang</td><td>Iklan memakai mode anak dan tidak dipersonalisasi, dan tidak ada iklan berhadiah. Ruang belajar ditutup. Ditemukan lewat nama awalnya mati. Kartu Burung Hantu, hari rentetan, dan info ponsel tidak dikirim ke server kami.</td></tr>
-<tr><td>13-15</td><td>Iklan tidak dipersonalisasi. Di Ruang belajar hanya ada kelompok 13-17. Ditemukan lewat nama awalnya mati.</td></tr>
-<tr><td>16-17</td><td>Di Ruang belajar hanya ada kelompok 13-17. Ditemukan lewat nama awalnya mati.</td></tr>
+<tr><td>13-15</td><td>Iklan tidak dipersonalisasi. Ditemukan lewat nama awalnya mati.</td></tr>
+<tr><td>16-17</td><td>Ditemukan lewat nama awalnya mati.</td></tr>
 <tr><td>Tidak ingin menyebutkan</td><td>Iklan memakai mode anak. Ditemukan lewat nama awalnya mati.</td></tr>
 </tbody>
 </table>
 <p data-version="next"><b>Versi setelah 1.6.9:</b> Untuk usia di bawah 16 tahun, pengukuran pemakaian selalu mati, dan kami juga tidak meminta izinnya.</p>
-<p>Tidak ada obrolan di ruangan dan Ruang belajar, hanya kalimat siap pakai dan reaksi. Ruang belajar hadir di versi 1.6.9 dan terbuka untuk semua. Di sana kamu duduk satu ruangan dengan pelajar dari kelompok usiamu yang tidak kamu kenal.</p>
+<p>Tidak ada obrolan di ruangan dan Ruang belajar, hanya kalimat siap pakai dan reaksi. Ruang belajar hadir di versi 1.6.9 dan terbuka untuk semua. Di sana kamu duduk satu ruangan dengan orang dari segala usia yang tidak kamu kenal.</p>
 <p>Jika kamu orang tua atau wali dan ingin melihat, memperbaiki, atau menghapus data anakmu, tulis ke <a href="mailto:privacy@studysprinttimer.com">privacy@studysprinttimer.com</a>. Dengan kode dukungan di Pengaturan aplikasi, kami bisa menemukan datanya dengan mudah.</p>`,
       priv_rights_h:`Hakmu`,
       priv_rights_b:`<p>Kamu bisa meminta kami untuk:</p>
