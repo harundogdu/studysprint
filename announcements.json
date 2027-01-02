@@ -2,6 +2,22 @@
   "version": 1,
   "announcements": [
     {
+      "id": "2027_01_sosyal_medya",
+      "title": {
+        "tr": "Fazlası sosyal medyada 🦉"
+      },
+      "body": {
+        "tr": "Ders notları ve baykuşun halleri için bizi takip edebilirsin. TikTok: @study.sprint.time, Instagram: @studysprinttimer"
+      },
+      "action": "url",
+      "url": "https://www.tiktok.com/@study.sprint.time",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "endsAt": "2027-01-16T21:00:00Z"
+    },
+    {
       "id": "1_6_9_etut_salonu_guncelle",
       "title": {
         "en": "The Study Hall is here",
